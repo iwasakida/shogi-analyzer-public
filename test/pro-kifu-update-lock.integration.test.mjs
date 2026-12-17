@@ -1,0 +1,28 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {execFile} from 'node:child_process';
+import {promisify} from 'node:util';
+import {mkdtemp,mkdir,readFile,writeFile,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+const run=promisify(execFile);
+test('CLI inherits the scheduler lock, rejects a foreign owner and releases its own lock',async(t)=>{
+ const root=await mkdtemp(join(tmpdir(),'pro-lock-'));t.after(()=>rm(root,{recursive:true,force:true}));
+ const source=join(root,'source'),output=join(root,'pro-kifu.json'),lock=join(root,'pro-kifu-update.lock');
+ await mkdir(source);
+ await writeFile(join(source,'game.txt'),'[Name "Fixture"]\n[Sente "Black"]\n[Gote "White"]\n[Proam "Professional"]\n[Date "20000101"]\nP7g-7f P3c-3d\n');
+ const args=['scripts/import-gsdb.mjs',source,output];
+ await writeFile(lock,JSON.stringify({pid:process.pid}));
+ await run(process.execPath,args);
+ assert.equal(JSON.parse(await readFile(lock)).pid,process.pid);
+ assert.equal(JSON.parse(await readFile(output)).length,1);
+ const saved=await readFile(output,'utf8');
+ await writeFile(lock,JSON.stringify({pid:process.ppid}));
+ await assert.rejects(run(process.execPath,args),error=>error.stderr.includes('既に実行中'));
+ await assert.rejects(run(process.execPath,['scripts/import-shogidb.mjs',output,'1']),error=>error.stderr.includes('既に実行中'));
+ assert.equal(await readFile(output,'utf8'),saved);
+ await rm(lock);
+ await run(process.execPath,args);
+ await assert.rejects(readFile(lock),error=>error.code==='ENOENT');
+ assert.equal(JSON.parse(await readFile(output)).length,1);
+});

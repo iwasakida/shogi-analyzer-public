@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230" role="img" aria-labelledby="title"><title id="title">うさぎと桂馬</title>
+<g fill="#bd674c"><path d="M75 80Q53 48 55 20Q57 6 68 18Q83 36 87 68Q88 33 99 14Q109 1 111 19Q115 48 97 81Q115 87 124 103Q126 114 112 120L97 122Q111 141 119 165L125 193H51Q27 191 32 165Q35 143 53 131Q55 123 56 113Q57 91 75 80Z"/><circle cx="36" cy="173" r="13"/><path d="M81 175Q99 171 115 184L126 195H74Z"/></g>
+<path d="M232 127 252 139 260 192H204L212 139Z" fill="#f1e2cd" stroke="#b98050" stroke-width="2" stroke-linejoin="round"/>
+<text x="232" y="177" text-anchor="middle" font-family="Yu Mincho,Hiragino Mincho ProN,serif" font-size="32" fill="#805232">桂</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 230" role="img" aria-labelledby="title"><title id="title">猫と歩</title>
+<g fill="#bd674c"><path d="M57 64 55 39Q66 43 76 54Q87 50 95 54L113 42 110 71Q119 83 115 94Q112 104 100 108Q112 133 121 160Q129 185 112 195H52Q31 190 36 171Q41 145 53 124Q62 107 55 94Q46 80 57 64Z"/><path d="M52 180Q24 181 25 159Q26 145 17 146Q5 149 10 171Q17 204 58 206Q100 210 121 196Q96 198 79 192Q65 186 52 180Z"/></g>
+<path d="M232 127 252 139 260 192H204L212 139Z" fill="#f1e2cd" stroke="#b98050" stroke-width="2" stroke-linejoin="round"/>
+<text x="232" y="177" text-anchor="middle" font-family="Yu Mincho,Hiragino Mincho ProN,serif" font-size="32" fill="#805232">歩</text>
+</svg>

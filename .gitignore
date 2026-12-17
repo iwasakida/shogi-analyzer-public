@@ -1,0 +1,15 @@
+/.data/
+/.cluster/
+/engines/
+/work/
+/node_modules/
+/.next/
+/.next-*/
+/next-env.d.ts
+/tsconfig.tsbuildinfo
+/.env*
+!/.env.example
+.DS_Store
+*.sqlite
+*.sqlite-*
+*.log

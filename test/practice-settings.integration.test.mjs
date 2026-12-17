@@ -1,0 +1,50 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {startServer} from './helpers/server.mjs';
+import {PLAYER_NAMES_KEY,validatePracticeSettings} from '../lib/practice-settings.mjs';
+import {NORMAL_KIFU_STATE_KEY as normal} from '../lib/normal-kifu-state.mjs';
+const selection=name=>JSON.stringify({version:1,text:'先手：'+name,blackName:name,mainline:[{sfen:'4k4/9/9/9/9/9/9/9/4K4 b - 1',move:'開始局面'}],positions:[{sfen:'4k4/9/9/9/9/9/9/9/4K4 b - 1',move:'開始局面'}],index:0,isVariation:false});
+const pc = 'shogi-pc-match-settings-v1', dojo = 'shogi-endgame-dojo-settings-v1';
+const settings = seconds => JSON.stringify({initialSfen:'custom',customSfen:'4k4/9/9/9/9/9/9/9/4K4 b - 1',playerSide:'white',seconds});
+test('shared practice settings validate keys and values',()=>{
+  for(const seconds of [1,2,3,5,10,30,60]) for(const key of [pc,dojo]) assert.doesNotThrow(()=>validatePracticeSettings({[key]:settings(seconds)}));
+  for(const value of [null,[],{password:'secret'},{[pc]:settings(4)},{'shogi-analyzer:tsume:mate-plies':'[2]'},{'shogi-analyzer:tsume:progress-filter':'unknown'},{[normal]:'{}'},{[normal]:selection('x'.repeat(1_000_000))}])assert.throws(()=>validatePracticeSettings(value));
+  assert.doesNotThrow(()=>validatePracticeSettings({[pc]:settings(10),'shogi-analyzer:tsume:mate-plies':'[]','shogi-analyzer:tsume:progress-filter':'wrong'}));
+});
+test('settings are per account, patched without lost keys, protected from stale backup snapshots and included in backups',{timeout:60_000},async t=>{
+  const {form,data,request}=await startServer(t);
+  const owner=await form('/login',{id:'owner',password:'Owner-secret'});
+  const guest=await form('/register',{id:'settings-guest',name:'設定確認',password:'Owner-secret',passphrase:'fixture-invite-code'});
+  const save=async(user,patch,initialize=false)=>{const r=await request(user,'/api/practice-settings','POST',{settings:patch,initialize});assert.equal(r.status,200,await r.clone().text());return r.json();};
+  assert.deepEqual(await data(owner,'/api/practice-settings'),{});
+  await save(owner,{[pc]:settings(10),[normal]:selection('新しい棋譜')});
+  await save(owner,{[PLAYER_NAMES_KEY]:'オーナー\nSampleWarsName'});
+  assert.deepEqual(await data(guest,'/api/practice-settings'),{});
+  await Promise.all([save(owner,{[dojo]:settings(30)}),save(owner,{'shogi-next-move-status-filter':'incorrect'})]);
+  const values=await data(owner,'/api/practice-settings');assert.equal(values[pc],settings(10));assert.equal(values[dojo],settings(30));assert.equal(values['shogi-next-move-status-filter'],'incorrect');
+  await save(owner,{[pc]:settings(3)},true);assert.equal((await data(owner,'/api/practice-settings'))[pc],settings(10),'old device migration must not overwrite account settings');
+  assert.equal((await request(owner,'/api/backups/settings','POST',{[pc]:settings(3),[normal]:selection('古い端末'),'shogi-settings':'{}'})).status,200);
+  assert.equal((await data(owner,'/api/practice-settings'))[PLAYER_NAMES_KEY],'オーナー\nSampleWarsName','stale backup cannot reset player names');
+  await save(owner,{[PLAYER_NAMES_KEY]:''},true);
+  assert.equal((await data(owner,'/api/practice-settings'))[PLAYER_NAMES_KEY],'オーナー\nSampleWarsName','stale device cannot initialize over saved names');
+  assert.equal((await data(owner,'/api/practice-settings'))[pc],settings(10),'background snapshot cannot overwrite newer practice settings');
+  assert.equal((await data(owner,'/api/practice-settings'))[normal],selection('新しい棋譜'),'stale backups cannot replace selected kifu');
+  await save(owner,{[normal]:selection('移行元')},true);assert.equal((await data(owner,'/api/practice-settings'))[normal],selection('新しい棋譜'));
+  assert.equal((await data(guest,'/api/practice-settings'))[normal],undefined);
+  await save(guest,{[pc]:settings(60),[normal]:selection('別ユーザー')});assert.equal((await data(owner,'/api/practice-settings'))[pc],settings(10));assert.equal((await data(guest,'/api/practice-settings'))[pc],settings(60));
+  assert.equal((await request(owner,'/api/practice-settings','POST',{settings:{'shogi-password':'secret'}})).status,400);
+  const created=await request(owner,'/api/backups','POST',{settings:{[pc]:settings(3),'shogi-settings':'{}'}});assert.equal(created.status,201);const backup=await created.json();
+  const exported=await request(owner,'/api/backups/'+encodeURIComponent(backup.name));assert.equal(exported.status,200);const snapshot=await exported.json();assert.equal(snapshot.settings[pc],settings(10));assert.equal(snapshot.settings[normal],selection('新しい棋譜'));
+  assert.equal(snapshot.settings[PLAYER_NAMES_KEY],'オーナー\nSampleWarsName');
+  assert.equal(JSON.parse(snapshot.settings['shogi-settings']).userPreferences.playerName,'オーナー\nSampleWarsName');
+  await save(owner,{[PLAYER_NAMES_KEY]:''});assert.equal((await data(owner,'/api/practice-settings'))[PLAYER_NAMES_KEY],'','explicit clearing remains possible');
+});
+
+test('existing player names migrate from the server backup before an old device can initialize', {timeout:60_000}, async t=>{
+  const {form,data,request}=await startServer(t);
+  const owner=await form('/login',{id:'owner',password:'Owner-secret'});
+  assert.equal((await request(owner,'/api/backups/settings','POST',{'shogi-settings':JSON.stringify({userPreferences:{playerName:'旧名'}})})).status,200);
+  assert.equal((await data(owner,'/api/practice-settings'))[PLAYER_NAMES_KEY],'旧名');
+  const response=await request(owner,'/api/practice-settings','POST',{settings:{[PLAYER_NAMES_KEY]:'古い端末'},initialize:true});
+  assert.equal((await response.json())[PLAYER_NAMES_KEY],'旧名');
+});

@@ -1,0 +1,19 @@
+.root { min-width:0; line-height:1.7; }
+/* 押しやすさのための44px。盤のマスと持ち駒は盤の大きさに合わせるので除く（スマホで駒が下にずれていた） */
+.root button:not(:global(.square)):not(:global(.hand-pieces) > button) { min-height:44px; }
+.root p { overflow-wrap:anywhere; }
+.explanation { display:flex; flex-direction:column; gap:14px; }
+.explanation section { min-width:0; }
+.explanation h3 { margin:0 0 4px; font-size:1em; }
+.explanation p { margin:0 0 4px; }
+.lineLink { min-height:0 !important; padding:2px 4px; border:0; background:none; color:inherit; text-align:left; text-decoration:underline; text-underline-offset:3px; cursor:pointer; font:inherit; line-height:1.6; }
+.others { margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:10px; }
+.others li { display:flex; flex-direction:column; gap:2px; padding-left:10px; border-left:3px solid transparent; }
+.others li small { opacity:.75; }
+.otherHead { display:flex; align-items:baseline; gap:8px; margin:0 !important; }
+/* スマホでは説明を短くする（2026-11-28 ユーザー判断） */
+@media (max-width:760px) { .others { gap:8px; } .lineLink { font-size:.92em; } }
+.others .answered { border-left-color:currentColor; }
+/* 正解と評価値を1行に（2026-11-28 ユーザー依頼） */
+.bestScore { margin-left:12px; font-weight:400; font-size:.92em; color:var(--muted, #6b6b6b); }
+/* 手順の操作の置き場所（スマホは盤のすぐ下、広い画面は右の解説の下）は app/globals.css の .next-steps-board・.next-steps-side（2026-11-28 に次の一手の3形式で共通にした） */

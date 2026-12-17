@@ -1,0 +1,100 @@
+[
+  {
+    "ply": 3,
+    "id": "tp_008334f1d873f6be64702ac4",
+    "sfen": "3g4l/2s3r2/1pp2pgpp/k1n6/1N+B6/1PP3P2/1SKPPS2P/4G1+p2/3b2+r1L b NL5Pgsnlp 1",
+    "attacker": "black",
+    "pv": [
+      "7e9c",
+      "9d9e",
+      "L*9f"
+    ],
+    "currentSfen": "3g4l/2s3r2/+Bpp2pgpp/k1n6/1N7/1PP3P2/1SKPPS2P/4G1+p2/3b2+r1L w NL5Pgsnlp 1",
+    "legal": [
+      "9d9e"
+    ]
+  },
+  {
+    "ply": 5,
+    "id": "tp_001a26894246bf59e81cb594",
+    "sfen": "1+R1b1ksnl/3n4r/p2+N1p3/3+B1gpp1/2P5p/7SP/P2PPPP2/9/L2GKGSNL b GSL5Pp 1",
+    "attacker": "black",
+    "pv": [
+      "8a6a",
+      "4a3b",
+      "B*4a",
+      "3b2b",
+      "G*2c"
+    ],
+    "currentSfen": "3+R1ksnl/3n4r/p2+N1p3/3+B1gpp1/2P5p/7SP/P2PPPP2/9/L2GKGSNL w BGSL5Pp 1",
+    "legal": [
+      "4a3b",
+      "P*5a"
+    ]
+  },
+  {
+    "ply": 7,
+    "id": "tp_c42b28b4068b32f4c36da1ed",
+    "sfen": "ln6l/2g4+R1/2pkNp3/p2pN3p/9/2s3P2/P2PPP2P/1S3S3/L+rS1KG2L w B2Pb2gn5p 1",
+    "attacker": "white",
+    "pv": [
+      "G*6i",
+      "5i6i",
+      "B*7h",
+      "6i5i",
+      "G*6i",
+      "5i5h",
+      "7f6g"
+    ],
+    "currentSfen": "ln6l/2g4+R1/2pkNp3/p2pN3p/9/2s3P2/P2PPP2P/1S3S3/L+rSgKG2L b B2Pbgn5p 1",
+    "legal": [
+      "5i5h",
+      "5i6i"
+    ]
+  },
+  {
+    "ply": 9,
+    "id": "tp_0a455c795130ad1f042b9479",
+    "sfen": "ln5nl/1r2g1k2/4p2p1/p1ppsPpP1/8p/PPPPSN3/1pS1P1P1P/2GRbg1+s1/LNK6 w BLPg 1",
+    "attacker": "white",
+    "pv": [
+      "G*6i",
+      "6h6i",
+      "5h6i+",
+      "7i6i",
+      "R*4i",
+      "6i6h",
+      "4i5i+",
+      "6h6g",
+      "5i5h"
+    ],
+    "currentSfen": "ln5nl/1r2g1k2/4p2p1/p1ppsPpP1/8p/PPPPSN3/1pS1P1P1P/2GRbg1+s1/LNKg5 b BLP 1",
+    "legal": [
+      "6h6i"
+    ]
+  },
+  {
+    "ply": 11,
+    "id": "tp_126f9dfa89f8087ff10f76c4",
+    "sfen": "6knl/4Gg3/p2p1p3/1p4ppp/5N3/4P4/1P1PpPP1P/1+r2SKS2/5G1NL b B2S2L2Prbgn2p 1",
+    "attacker": "black",
+    "pv": [
+      "5b4b",
+      "3a4b",
+      "B*5c",
+      "4b3b",
+      "S*4a",
+      "3b2b",
+      "5c3a+",
+      "2b2c",
+      "3a3b",
+      "2c1c",
+      "G*2c"
+    ],
+    "currentSfen": "6knl/5G3/p2p1p3/1p4ppp/5N3/4P4/1P1PpPP1P/1+r2SKS2/5G1NL w BG2S2L2Prbgn2p 1",
+    "legal": [
+      "3a2b",
+      "3a4b"
+    ]
+  }
+]

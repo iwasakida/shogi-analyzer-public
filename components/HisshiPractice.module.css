@@ -1,0 +1,7 @@
+.root { min-width:0; line-height:1.7; }
+.root select { display:block; width:100%; min-width:0; max-width:100%; min-height:44px; }
+/* 押しやすさのための44px。盤のマスと持ち駒は盤の大きさに合わせるので除く（スマホで駒が下にずれていた） */
+.root button:not(:global(.square)):not(:global(.hand-pieces) > button) { min-height:44px; }
+.root p { overflow-wrap:anywhere; }
+.root :global(.next-question-header) { flex-wrap:wrap; }
+.root :global(.next-guidance-panel) section { min-width:0; }

@@ -1,0 +1,41 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {Position} from 'tsshogi';
+import {startBrowser,until} from './helpers/browser.mjs';
+import {startServer} from './helpers/server.mjs';
+
+test('public research columns resize together and remain usable on mobile',{skip:process.env.TEST_BROWSER!=='1',timeout:60_000},async t=>{
+  const {dir,origin,form,request}=await startServer(t);
+  const owner=await form('/login',{id:'owner',password:'Owner-secret'});
+  const folder=await (await request(owner,'/api/research/folders','POST',{name:'公開フォルダー'})).json();
+  assert.equal((await request(owner,'/api/public-research','POST',{folderId:folder.id})).status,201);
+  const project=await (await request(owner,'/api/research','POST',{name:'公開研究',startSfen:new Position().sfen,boardFlipped:false})).json();
+  assert.equal((await request(owner,'/api/public-research','POST',{projectId:project.id})).status,201);
+  const {send,evaluate,click,home}=await startBrowser(t,{dir,origin});
+  const [name,value]=owner.cookie.split('='); await send('Network.setCookie',{name,value,url:origin});
+  await send('Emulation.setDeviceMetricsOverride',{width:1280,height:900,deviceScaleFactor:1,mobile:false});
+  await home(); await click('研究モード','.mobile-home-menu button'); await click('公開フォルダー','.research-library-tabs button');
+  await until(()=>evaluate(()=>document.querySelectorAll('.research-kifu-column-entry').length===2),'public entries');
+  const measure=()=>evaluate(()=>{
+    const heading=[...document.querySelector('.research-columns-heading').children].map(e=>e.getBoundingClientRect().x);
+    const rows=[...document.querySelectorAll('.research-kifu-column-entry')].map(row=>[...row.children].slice(1).map(e=>e.getBoundingClientRect().x));
+    return {heading,rows};
+  });
+  const before=await measure();
+  for(const row of before.rows) row.forEach((x,i)=>assert(Math.abs(x-before.heading[i])<1));
+  const point=await evaluate(()=>{const r=document.querySelector('.research-column-resizer').getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2};});
+  await send('Input.dispatchMouseEvent',{type:'mousePressed',...point,button:'left',buttons:1,clickCount:1});
+  await send('Input.dispatchMouseEvent',{type:'mouseMoved',x:point.x-40,y:point.y,button:'left',buttons:1});
+  await send('Input.dispatchMouseEvent',{type:'mouseReleased',x:point.x-40,y:point.y,button:'left',buttons:0,clickCount:1});
+  await until(async()=>Math.abs((await measure()).heading[1]-before.heading[1]+40)<2,'first column resized');
+  const after=await measure();
+  for(const row of after.rows) row.forEach((x,i)=>assert(Math.abs(x-after.heading[i])<1));
+  await evaluate(()=>{const handle=document.querySelectorAll('.research-column-resizer')[1];handle.focus();handle.dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowLeft',bubbles:true}));});
+  await until(async()=>(await measure()).heading[2]<after.heading[2]-9,'second column resized with keyboard');
+  await click('マイフォルダー','.research-library-tabs button'); await click('公開フォルダー','.research-library-tabs button');
+  await until(()=>evaluate(()=>document.querySelectorAll('.research-kifu-column-entry').length===2),'entries after tab switch');
+  assert(Math.abs((await measure()).heading[1]-after.heading[1])<1);
+  await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
+  assert.equal(await evaluate(()=>getComputedStyle(document.querySelector('.research-columns-heading')).display),'none');
+  assert.equal(await evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+});

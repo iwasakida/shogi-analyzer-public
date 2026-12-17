@@ -1,0 +1,21 @@
+{
+  "seeds": [
+    {
+      "id": "user-hisshi-double-threat",
+      "sfen": "5+B1nl/7k1/6pp1/8p/9/9/9/9/9 b S 1",
+      "kind": "hisshi",
+      "answer": "S*3b",
+      "explanation": "▲3二銀打で必死です。次に▲2三銀成と、▲3一馬△1二玉▲2一銀不成の2通りの詰みを狙います。",
+      "line": ["S*3b"]
+    },
+    {
+      "id": "user-hisshi-gold-sacrifice",
+      "sfen": "5+B1nl/8k/6pp1/8p/9/9/9/9/9 b GS 1",
+      "kind": "hisshi-introduction",
+      "answer": "G*2b",
+      "explanation": "▲2二金打が正解です。△同玉なら1問目と同じ局面になり、▲3二銀打で必死です。△1三玉には▲2三金までで詰みます。初手▲3二銀打には△2二金打、▲2四銀打には△6七角打と受けられます。",
+      "line": ["G*2b", "1b2b", "S*3b"],
+      "refutations": [["S*3b", "G*2b"], ["S*2d", "B*6g"]]
+    }
+  ]
+}

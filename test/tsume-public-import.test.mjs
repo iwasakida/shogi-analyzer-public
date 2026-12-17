@@ -1,0 +1,31 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import { mkdtempSync, writeFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { createTsumeStore } from "../lib/tsume-store.mjs";
+import { TsumePublicImportManager } from "../lib/tsume-public-import.mjs";
+
+test("公開問題の単体SFENとZIPを登録し、破損・重複を除外して出題へ反映する", async (t) => {
+  const sourceDir = mkdtempSync(join(tmpdir(), "tsume-public-import-"));
+  t.after(()=>rmSync(sourceDir,{recursive:true,force:true}));
+  const dbFile = join(sourceDir, "db.sqlite");
+  const one = "3lkl3/3p1p3/4G4/9/9/9/9/9/4K4 b R 1";
+  const two = one.replace(" b R 1", " b 2R 1");
+  writeFileSync(join(sourceDir, "mate3.sfen"), `invalid sfen\n${one}\n${one.replace(/ 1$/, " 99")}\n${two}\n${`# fixture padding\n`.repeat(80)}`);
+  const cliDb=join(sourceDir,"cli.sqlite");
+  const output=execFileSync(process.execPath,["scripts/import-tsume-sfen.mjs","--file",join(sourceDir,"mate3.sfen"),"--plies","3","--count","10","--db",cliDb],{encoding:"utf8"});
+  assert.match(output,/破損1/);const imported=createTsumeStore(cliDb);
+  assert.equal(imported.stats().providerTrusted,2);imported.close();
+  execFileSync("zip", ["-q", "mate3_5_7_9_11.zip", "mate3.sfen"], { cwd: sourceDir });
+  const store = createTsumeStore(dbFile);
+  const manager = new TsumePublicImportManager({ sourceDir, dbFile, store });
+  manager.start({ plies: [3], count: 2, verify: false });
+  for (let i = 0; i < 100 && manager.getState().status === "running"; i += 1) await new Promise((resolve) => setTimeout(resolve, 30));
+  assert.equal(manager.getState().status, "done", manager.getState().error);
+  assert.equal(store.stats().providerTrusted, 2);
+  assert.equal(store.stats().availability["3"].public.all, 2);
+  assert.ok(store.random({ source: "public", matePly: 3 }));
+  store.close();
+});

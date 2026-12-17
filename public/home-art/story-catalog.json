@@ -1,0 +1,496 @@
+[
+  {
+    "id": "rabbit",
+    "src": "/home-art/animated-v6/rabbit-1.webp",
+    "frames": [
+      "/home-art/animated-v6/rabbit-1.webp",
+      "/home-art/animated-v6/rabbit-2.webp",
+      "/home-art/animated-v6/rabbit-3.webp"
+    ],
+    "alt": "桂の駒へ跳ぶウサギ",
+    "piece": "桂",
+    "layout": {
+      "size": [
+        397,
+        417
+      ],
+      "bounds": [
+        38,
+        16,
+        359,
+        401
+      ],
+      "gap": 8,
+      "lift": 0,
+      "area": 19500
+    }
+  },
+  {
+    "id": "cat",
+    "src": "/home-art/animated-v6/cat-1.webp",
+    "frames": [
+      "/home-art/animated-v6/cat-1.webp",
+      "/home-art/animated-v6/cat-2.webp",
+      "/home-art/animated-v6/cat-3.webp"
+    ],
+    "alt": "歩の駒にじゃれる猫",
+    "piece": "歩",
+    "layout": {
+      "size": [
+        416,
+        319
+      ],
+      "bounds": [
+        66,
+        35,
+        350,
+        303
+      ],
+      "gap": 6,
+      "lift": 0,
+      "area": 19800
+    }
+  },
+  {
+    "id": "fox",
+    "src": "/home-art/animated-v6/fox-1.webp",
+    "frames": [
+      "/home-art/animated-v6/fox-1.webp",
+      "/home-art/animated-v6/fox-2.webp",
+      "/home-art/animated-v6/fox-3.webp"
+    ],
+    "alt": "銀の駒へ跳ねるキツネ",
+    "piece": "銀",
+    "layout": {
+      "size": [
+        415,
+        306
+      ],
+      "bounds": [
+        41,
+        16,
+        375,
+        290
+      ],
+      "gap": 6,
+      "lift": 0,
+      "area": 20500
+    }
+  },
+  {
+    "id": "dragon",
+    "src": "/home-art/animated-v6/dragon-1.webp",
+    "frames": [
+      "/home-art/animated-v6/dragon-1.webp",
+      "/home-art/animated-v6/dragon-2.webp",
+      "/home-art/animated-v6/dragon-3.webp"
+    ],
+    "alt": "龍の駒と昇る龍",
+    "piece": "龍",
+    "layout": {
+      "size": [
+        451,
+        379
+      ],
+      "bounds": [
+        16,
+        45,
+        435,
+        363
+      ],
+      "gap": 6,
+      "lift": 6,
+      "area": 22500
+    }
+  },
+  {
+    "id": "horse",
+    "src": "/home-art/animated-v6/horse-1.webp",
+    "frames": [
+      "/home-art/animated-v6/horse-1.webp",
+      "/home-art/animated-v6/horse-2.webp",
+      "/home-art/animated-v6/horse-3.webp"
+    ],
+    "alt": "馬の駒のそばで跳ねる馬",
+    "piece": "馬",
+    "layout": {
+      "size": [
+        378,
+        368
+      ],
+      "bounds": [
+        21,
+        55,
+        358,
+        352
+      ],
+      "gap": 6,
+      "lift": 0,
+      "area": 21500
+    }
+  },
+  {
+    "id": "uribo",
+    "src": "/home-art/animated-v6/uribo-1.webp",
+    "frames": [
+      "/home-art/animated-v6/uribo-1.webp",
+      "/home-art/animated-v6/uribo-2.webp",
+      "/home-art/animated-v6/uribo-3.webp"
+    ],
+    "alt": "香の駒へ駆けるウリボー",
+    "piece": "香",
+    "layout": {
+      "size": [
+        428,
+        250
+      ],
+      "bounds": [
+        92,
+        16,
+        412,
+        234
+      ],
+      "gap": 6,
+      "lift": 0,
+      "area": 13200
+    }
+  },
+  {
+    "id": "boar",
+    "src": "/home-art/animated-v6/boar-1.webp",
+    "frames": [
+      "/home-art/animated-v6/boar-1.webp",
+      "/home-art/animated-v6/boar-2.webp",
+      "/home-art/animated-v6/boar-3.webp"
+    ],
+    "alt": "成香の駒へ踏み込むイノシシ",
+    "piece": "成香",
+    "layout": {
+      "size": [
+        423,
+        340
+      ],
+      "bounds": [
+        16,
+        45,
+        385,
+        324
+      ],
+      "gap": 6,
+      "lift": 0,
+      "area": 22000
+    }
+  },
+  {
+    "id": "chick",
+    "src": "/home-art/animated-v6/chick-1.webp",
+    "frames": [
+      "/home-art/animated-v6/chick-1.webp",
+      "/home-art/animated-v6/chick-2.webp",
+      "/home-art/animated-v6/chick-3.webp"
+    ],
+    "alt": "歩の駒のそばで羽ばたくヒヨコ",
+    "piece": "歩",
+    "layout": {
+      "size": [
+        306,
+        296
+      ],
+      "bounds": [
+        52,
+        22,
+        255,
+        280
+      ],
+      "gap": 8,
+      "lift": 0,
+      "area": 12400
+    }
+  },
+  {
+    "id": "rooster",
+    "src": "/home-art/animated-v6/rooster-1.webp",
+    "frames": [
+      "/home-art/animated-v6/rooster-1.webp",
+      "/home-art/animated-v6/rooster-2.webp",
+      "/home-art/animated-v6/rooster-3.webp"
+    ],
+    "alt": "と金のそばで鳴く雄鶏",
+    "piece": "と",
+    "layout": {
+      "size": [
+        359,
+        367
+      ],
+      "bounds": [
+        16,
+        30,
+        304,
+        351
+      ],
+      "gap": 8,
+      "lift": 0,
+      "area": 21500
+    }
+  },
+  {
+    "id": "baby-penguin",
+    "src": "/home-art/animated-v6/baby-penguin-1.webp",
+    "frames": [
+      "/home-art/animated-v6/baby-penguin-1.webp",
+      "/home-art/animated-v6/baby-penguin-2.webp",
+      "/home-art/animated-v6/baby-penguin-3.webp"
+    ],
+    "alt": "歩の駒へ跳ねる赤ちゃんペンギン",
+    "piece": "歩",
+    "layout": {
+      "size": [
+        291,
+        294
+      ],
+      "bounds": [
+        47,
+        22,
+        245,
+        278
+      ],
+      "gap": 8,
+      "lift": 0,
+      "area": 11800
+    }
+  },
+  {
+    "id": "penguin",
+    "src": "/home-art/animated-v6/penguin-1.webp",
+    "frames": [
+      "/home-art/animated-v6/penguin-1.webp",
+      "/home-art/animated-v6/penguin-2.webp",
+      "/home-art/animated-v6/penguin-3.webp"
+    ],
+    "alt": "と金のそばで羽ばたくペンギン",
+    "piece": "と",
+    "layout": {
+      "size": [
+        343,
+        367
+      ],
+      "bounds": [
+        75,
+        34,
+        268,
+        351
+      ],
+      "gap": 8,
+      "lift": 0,
+      "area": 21000
+    }
+  },
+  {
+    "id": "lion",
+    "src": "/home-art/animated-v6/lion-1.webp",
+    "frames": [
+      "/home-art/animated-v6/lion-1.webp",
+      "/home-art/animated-v6/lion-2.webp",
+      "/home-art/animated-v6/lion-3.webp"
+    ],
+    "alt": "王の駒のそばで吠えるライオン",
+    "piece": "王",
+    "layout": {
+      "size": [
+        424,
+        419
+      ],
+      "bounds": [
+        16,
+        20,
+        394,
+        403
+      ],
+      "gap": 8,
+      "lift": 0,
+      "area": 22500
+    }
+  },
+  {
+    "id": "falcon",
+    "src": "/home-art/animated-v6/falcon-1.webp",
+    "frames": [
+      "/home-art/animated-v6/falcon-1.webp",
+      "/home-art/animated-v6/falcon-2.webp",
+      "/home-art/animated-v6/falcon-3.webp"
+    ],
+    "alt": "飛の駒へ舞い降りるハヤブサ",
+    "piece": "飛",
+    "layout": {
+      "size": [
+        402,
+        310
+      ],
+      "bounds": [
+        16,
+        79,
+        386,
+        294
+      ],
+      "gap": 8,
+      "lift": 18,
+      "area": 21500
+    }
+  },
+  {
+    "id": "owl",
+    "src": "/home-art/animated-v6/owl-1.webp",
+    "frames": [
+      "/home-art/animated-v6/owl-1.webp",
+      "/home-art/animated-v6/owl-2.webp",
+      "/home-art/animated-v6/owl-3.webp"
+    ],
+    "alt": "角の駒のそばで羽ばたくフクロウ",
+    "piece": "角",
+    "layout": {
+      "size": [
+        370,
+        328
+      ],
+      "bounds": [
+        77,
+        28,
+        294,
+        312
+      ],
+      "gap": 8,
+      "lift": 0,
+      "area": 20500
+    }
+  },
+  {
+    "id": "whale",
+    "src": "/home-art/animated-v6/whale-1.webp",
+    "frames": [
+      "/home-art/animated-v6/whale-1.webp",
+      "/home-art/animated-v6/whale-2.webp",
+      "/home-art/animated-v6/whale-3.webp"
+    ],
+    "alt": "金の駒のそばで潮を吹くクジラ",
+    "piece": "金",
+    "layout": {
+      "size": [
+        386,
+        306
+      ],
+      "bounds": [
+        16,
+        106,
+        370,
+        290
+      ],
+      "gap": 6,
+      "lift": 10,
+      "area": 22000
+    }
+  },
+  {
+    "id": "dolphin",
+    "src": "/home-art/animated-v6/dolphin-1.webp",
+    "frames": [
+      "/home-art/animated-v6/dolphin-1.webp",
+      "/home-art/animated-v6/dolphin-2.webp",
+      "/home-art/animated-v6/dolphin-3.webp"
+    ],
+    "alt": "金の駒へ跳ねるイルカ",
+    "piece": "金",
+    "layout": {
+      "size": [
+        416,
+        316
+      ],
+      "bounds": [
+        16,
+        109,
+        400,
+        300
+      ],
+      "gap": 8,
+      "lift": 16,
+      "area": 21000
+    }
+  },
+  {
+    "id": "crab",
+    "src": "/home-art/animated-v6/crab-1.webp",
+    "frames": [
+      "/home-art/animated-v6/crab-1.webp",
+      "/home-art/animated-v6/crab-2.webp",
+      "/home-art/animated-v6/crab-3.webp"
+    ],
+    "alt": "金の駒のそばで跳ねるカニ",
+    "piece": "金",
+    "layout": {
+      "size": [
+        365,
+        313
+      ],
+      "bounds": [
+        22,
+        105,
+        343,
+        297
+      ],
+      "gap": 6,
+      "lift": 0,
+      "area": 21500
+    }
+  },
+  {
+    "id": "otter",
+    "src": "/home-art/animated-v6/otter-1.webp",
+    "frames": [
+      "/home-art/animated-v6/otter-1.webp",
+      "/home-art/animated-v6/otter-2.webp",
+      "/home-art/animated-v6/otter-3.webp"
+    ],
+    "alt": "歩の駒をのぞくカワウソ",
+    "piece": "歩",
+    "layout": {
+      "size": [
+        387,
+        337
+      ],
+      "bounds": [
+        16,
+        104,
+        371,
+        321
+      ],
+      "gap": 8,
+      "lift": 0,
+      "area": 20800
+    }
+  },
+  {
+    "id": "chameleon",
+    "src": "/home-art/animated-v6/chameleon-1.webp",
+    "frames": [
+      "/home-art/animated-v6/chameleon-1.webp",
+      "/home-art/animated-v6/chameleon-2.webp",
+      "/home-art/animated-v6/chameleon-3.webp"
+    ],
+    "alt": "桂の駒のそばで舌を伸ばすカメレオン",
+    "piece": "桂",
+    "layout": {
+      "size": [
+        390,
+        282
+      ],
+      "bounds": [
+        16,
+        24,
+        322,
+        266
+      ],
+      "gap": 8,
+      "lift": 0,
+      "area": 21500
+    }
+  }
+]

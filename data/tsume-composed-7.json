@@ -1,0 +1,1303 @@
+{
+  "version": 1,
+  "matePly": 7,
+  "generator": "scripts/generate-tsume-long.mjs / generate-tsume-backward.mjs",
+  "composeVersion": "1.1.0",
+  "createdAt": "2026-11-02T06:07:00.382Z",
+  "candidates": 67,
+  "unique": 67,
+  "count": 30,
+  "problems": [
+    {
+      "id": "c7_bfefef14fa14",
+      "number": 1,
+      "matePly": 7,
+      "sfen": "7pk/6G2/9/5G1B1/8S/8+R/9/9/K8 b GPrbg3s4n4l16p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "P*1b",
+        "1a1b",
+        "2d1c+",
+        "1b1c",
+        "1e2d",
+        "1c2d",
+        "G*3d"
+      ],
+      "labels": [
+        "▲１二歩打",
+        "△同玉",
+        "▲１三角成",
+        "△同玉",
+        "▲２四銀",
+        "△同玉",
+        "▲３四金打"
+      ],
+      "score": 12,
+      "points": {
+        "意外性": 8,
+        "紛れ": 1,
+        "盤面の密度": 2,
+        "変化の明快さ": 1
+      },
+      "tags": [
+        "両王手",
+        "捨て駒",
+        "大駒の捨て駒",
+        "連続の捨て駒",
+        "金打ちで詰み"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_7b7626cb34b9",
+      "number": 2,
+      "matePly": 7,
+      "sfen": "4k4/5pSS1/9/4P4/9/4G1B2/9/9/K8 b RGrb2g2s4n4l16p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "R*5b",
+        "5a5b",
+        "5d5c+",
+        "5b5c",
+        "G*6c",
+        "5c4d",
+        "5f4e"
+      ],
+      "labels": [
+        "▲５二飛打",
+        "△同玉",
+        "▲５三歩成",
+        "△同玉",
+        "▲６三金打",
+        "△４四玉",
+        "▲４五金"
+      ],
+      "score": 10,
+      "points": {
+        "意外性": 5,
+        "紛れ": 2,
+        "盤面の密度": 2,
+        "変化の明快さ": 1
+      },
+      "tags": [
+        "捨て駒",
+        "大駒の捨て駒",
+        "連続の捨て駒"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_d4ee1aad0a64",
+      "number": 3,
+      "matePly": 7,
+      "sfen": "4B2k1/4G4/5p3/5N2S/5R3/5S3/4N4/9/K8 b Grb2g2s2n4l17p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "4d3b+",
+        "2a3b",
+        "5a3c+",
+        "3b3c",
+        "G*2c",
+        "3c3d",
+        "4f3e"
+      ],
+      "labels": [
+        "▲３二桂成",
+        "△同玉",
+        "▲３三角成",
+        "△同玉",
+        "▲２三金打",
+        "△３四玉",
+        "▲３五銀"
+      ],
+      "score": 9,
+      "points": {
+        "意外性": 5,
+        "紛れ": 1,
+        "盤面の密度": 2,
+        "変化の明快さ": 1
+      },
+      "tags": [
+        "捨て駒",
+        "大駒の捨て駒",
+        "連続の捨て駒"
+      ],
+      "pieces": 10,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_dcddb5046f1b",
+      "number": 4,
+      "matePly": 7,
+      "sfen": "6k1S/4g3s/5lN2/9/8B/9/9/9/K8 b G2S2rb2g3n3l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "3c4a+",
+        "3a4a",
+        "S*3b",
+        "4a3b",
+        "G*2b",
+        "3b4a",
+        "S*3b"
+      ],
+      "labels": [
+        "▲４一桂成",
+        "△同玉",
+        "▲３二銀打",
+        "△同玉",
+        "▲２二金打",
+        "△４一玉",
+        "▲３二銀打"
+      ],
+      "score": 9,
+      "points": {
+        "意外性": 4,
+        "紛れ": 2,
+        "盤面の密度": 2,
+        "変化の明快さ": 1
+      },
+      "tags": [
+        "捨て駒",
+        "連続の捨て駒",
+        "銀打ちで詰み"
+      ],
+      "pieces": 10,
+      "method": "backward",
+      "composeVersion": "1.0.0"
+    },
+    {
+      "id": "c7_ae9ea273f64c",
+      "number": 5,
+      "matePly": 7,
+      "sfen": "6s1k/6g2/7rN/7BN/8L/9/9/9/K8 b GSrb2g2s2n3l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "1c2a+",
+        "1a2a",
+        "S*1b",
+        "2a1b",
+        "1d2b+",
+        "1b2b",
+        "G*1b"
+      ],
+      "labels": [
+        "▲２一桂成",
+        "△同玉",
+        "▲１二銀打",
+        "△同玉",
+        "▲２二桂成",
+        "△同玉",
+        "▲１二金打"
+      ],
+      "score": 9,
+      "points": {
+        "意外性": 7,
+        "紛れ": 1,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "両王手",
+        "捨て駒",
+        "連続の捨て駒",
+        "金打ちで詰み"
+      ],
+      "pieces": 10,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_7d14d2cf01ce",
+      "number": 6,
+      "matePly": 7,
+      "sfen": "4B4/3BG1n2/8k/9/7GN/9/8R/9/K8 b Sr2g3s2n4l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "1e2c+",
+        "1c2c",
+        "5a3c+",
+        "2c3c",
+        "1g1c+",
+        "B*2c",
+        "S*3d"
+      ],
+      "labels": [
+        "▲２三桂成",
+        "△同玉",
+        "▲３三角成",
+        "△同玉",
+        "▲１三飛成",
+        "△２三角打",
+        "▲３四銀打"
+      ],
+      "score": 9,
+      "points": {
+        "意外性": 6,
+        "紛れ": 2,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "両王手",
+        "合駒",
+        "捨て駒",
+        "大駒の捨て駒",
+        "連続の捨て駒",
+        "銀打ちで詰み"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_23461f4df474",
+      "number": 7,
+      "matePly": 7,
+      "sfen": "6p1k/6nLn/9/8G/7N1/9/9/9/K8 b BS2rb3g3sn3l17p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "2b2a+",
+        "1a2a",
+        "S*2b",
+        "2a2b",
+        "B*3c",
+        "2b2a",
+        "2e1c"
+      ],
+      "labels": [
+        "▲２一香成",
+        "△同玉",
+        "▲２二銀打",
+        "△同玉",
+        "▲３三角打",
+        "△２一玉",
+        "▲１三桂不成"
+      ],
+      "score": 9,
+      "points": {
+        "意外性": 6,
+        "紛れ": 0,
+        "盤面の密度": 2,
+        "変化の明快さ": 1
+      },
+      "tags": [
+        "不成",
+        "捨て駒",
+        "連続の捨て駒"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_2ee4213670a8",
+      "number": 8,
+      "matePly": 7,
+      "sfen": "6GG1/6gnk/6R1b/9/9/9/9/9/K8 b S2Lrbg3s3n2l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "2a1a",
+        "1b1a",
+        "L*1b",
+        "1a1b",
+        "S*2a",
+        "1b1a",
+        "L*1b"
+      ],
+      "labels": [
+        "▲１一金",
+        "△同玉",
+        "▲１二香打",
+        "△同玉",
+        "▲２一銀打",
+        "△１一玉",
+        "▲１二香打"
+      ],
+      "score": 8,
+      "points": {
+        "意外性": 4,
+        "紛れ": 1,
+        "盤面の密度": 2,
+        "変化の明快さ": 1
+      },
+      "tags": [
+        "捨て駒",
+        "連続の捨て駒",
+        "香打ちで詰み"
+      ],
+      "pieces": 10,
+      "method": "backward",
+      "composeVersion": "1.0.0"
+    },
+    {
+      "id": "c7_1da1fc78905d",
+      "number": 9,
+      "matePly": 7,
+      "sfen": "8k/4+B4/5G3/5p2r/9/4B4/9/9/K8 b RGP2g4s4n4l16p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "R*2a",
+        "1a2a",
+        "P*2b",
+        "2a2b",
+        "4c3c",
+        "2b1a",
+        "G*2b"
+      ],
+      "labels": [
+        "▲２一飛打",
+        "△同玉",
+        "▲２二歩打",
+        "△同玉",
+        "▲３三金",
+        "△１一玉",
+        "▲２二金打"
+      ],
+      "score": 8,
+      "points": {
+        "意外性": 5,
+        "紛れ": 2,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "捨て駒",
+        "大駒の捨て駒",
+        "連続の捨て駒",
+        "金打ちで詰み"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_64c00a697192",
+      "number": 10,
+      "matePly": 7,
+      "sfen": "4k1G2/9/9/4B4/4+BNg1+R/9/9/9/K8 b GPrg4s3n4l17p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "P*5b",
+        "5a5b",
+        "5d4c+",
+        "5b4c",
+        "G*5c",
+        "4c3d",
+        "4e3c+"
+      ],
+      "labels": [
+        "▲５二歩打",
+        "△同玉",
+        "▲４三角成",
+        "△同玉",
+        "▲５三金打",
+        "△３四玉",
+        "▲３三桂成"
+      ],
+      "score": 7,
+      "points": {
+        "意外性": 5,
+        "紛れ": 1,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "捨て駒",
+        "大駒の捨て駒",
+        "連続の捨て駒"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_786d0dedb25a",
+      "number": 11,
+      "matePly": 7,
+      "sfen": "4+B4/3BG1n1k/9/8N/7G1/9/8R/9/K8 b Sr2g3s2n4l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "1d2b+",
+        "1b2b",
+        "5a3c",
+        "2b3c",
+        "1g1c+",
+        "B*2c",
+        "S*3d"
+      ],
+      "labels": [
+        "▲２二桂成",
+        "△同玉",
+        "▲３三馬",
+        "△同玉",
+        "▲１三飛成",
+        "△２三角打",
+        "▲３四銀打"
+      ],
+      "score": 7,
+      "points": {
+        "意外性": 6,
+        "紛れ": 0,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "両王手",
+        "合駒",
+        "捨て駒",
+        "大駒の捨て駒",
+        "連続の捨て駒",
+        "銀打ちで詰み"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_ef2b39582e09",
+      "number": 12,
+      "matePly": 7,
+      "sfen": "6g1k/9/6Nl1/5B3/8S/9/9/9/K8 b BGS2r2g2s3n3l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "3c2a+",
+        "1a2a",
+        "B*4c",
+        "2a1b",
+        "G*1a",
+        "1b1c",
+        "S*1d"
+      ],
+      "labels": [
+        "▲２一桂成",
+        "△同玉",
+        "▲４三角打",
+        "△１二玉",
+        "▲１一金打",
+        "△１三玉",
+        "▲１四銀打"
+      ],
+      "score": 7,
+      "points": {
+        "意外性": 3,
+        "紛れ": 1,
+        "盤面の密度": 2,
+        "変化の明快さ": 1
+      },
+      "tags": [
+        "両王手",
+        "捨て駒",
+        "銀打ちで詰み"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.0.0"
+    },
+    {
+      "id": "c7_f1dd2a416e19",
+      "number": 13,
+      "matePly": 7,
+      "sfen": "9/4+B3k/5G1N1/5p2r/9/4B4/9/9/K8 b GSr2g3s3n4l17p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "2c1a+",
+        "1b1a",
+        "S*2b",
+        "1a2b",
+        "4c3c",
+        "2b1a",
+        "G*2b"
+      ],
+      "labels": [
+        "▲１一桂成",
+        "△同玉",
+        "▲２二銀打",
+        "△同玉",
+        "▲３三金",
+        "△１一玉",
+        "▲２二金打"
+      ],
+      "score": 7,
+      "points": {
+        "意外性": 5,
+        "紛れ": 1,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "両王手",
+        "捨て駒",
+        "連続の捨て駒",
+        "金打ちで詰み"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_25e3a3472c15",
+      "number": 14,
+      "matePly": 7,
+      "sfen": "6snl/7b1/8k/4L2pp/5G3/9/9/9/8K b 2GS2rbg2s3n2l16p 1",
+      "attackerKing": [
+        1,
+        9
+      ],
+      "solution": [
+        "G*2c",
+        "1c2c",
+        "S*3d",
+        "2c3b",
+        "G*4c",
+        "3b4a",
+        "5d5b+"
+      ],
+      "labels": [
+        "▲２三金打",
+        "△同玉",
+        "▲３四銀打",
+        "△３二玉",
+        "▲４三金打",
+        "△４一玉",
+        "▲５二香成"
+      ],
+      "score": 6,
+      "points": {
+        "意外性": 2,
+        "紛れ": 0,
+        "盤面の密度": 3,
+        "変化の明快さ": 1
+      },
+      "tags": [
+        "捨て駒"
+      ],
+      "pieces": 12,
+      "method": "backward",
+      "composeVersion": "1.0.0"
+    },
+    {
+      "id": "c7_2d348e1da7f6",
+      "number": 15,
+      "matePly": 7,
+      "sfen": "6r1k/6b2/4G3N/5p2L/8G/9/9/9/K8 b SLrb2g3s3n2l17p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "1c2a+",
+        "1a2a",
+        "L*2b",
+        "2a2b",
+        "S*1c",
+        "2b1a",
+        "1c1b+"
+      ],
+      "labels": [
+        "▲２一桂成",
+        "△同玉",
+        "▲２二香打",
+        "△同玉",
+        "▲１三銀打",
+        "△１一玉",
+        "▲１二銀成"
+      ],
+      "score": 6,
+      "points": {
+        "意外性": 5,
+        "紛れ": 0,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "両王手",
+        "捨て駒",
+        "連続の捨て駒"
+      ],
+      "pieces": 10,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_f0078cea4292",
+      "number": 16,
+      "matePly": 7,
+      "sfen": "6p2/5k3/3L1NsB1/4GN3/9/9/9/9/K8 b L2rb3g3s2n2l17p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "2c4a+",
+        "4b4a",
+        "4c5a+",
+        "4a5a",
+        "L*5c",
+        "5a4a",
+        "5c5b+"
+      ],
+      "labels": [
+        "▲４一角成",
+        "△同玉",
+        "▲５一桂成",
+        "△同玉",
+        "▲５三香打",
+        "△４一玉",
+        "▲５二香成"
+      ],
+      "score": 6,
+      "points": {
+        "意外性": 5,
+        "紛れ": 0,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "捨て駒",
+        "大駒の捨て駒",
+        "連続の捨て駒"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_80e2e2efdbbc",
+      "number": 17,
+      "matePly": 7,
+      "sfen": "6ks1/7b+R/8L/9/7B1/9/9/9/8K b GSr3g2s4n3l18p 1",
+      "attackerKing": [
+        1,
+        9
+      ],
+      "solution": [
+        "S*4b",
+        "3a4b",
+        "G*4c",
+        "4b3a",
+        "1b2a",
+        "3a2a",
+        "S*3b"
+      ],
+      "labels": [
+        "▲４二銀打",
+        "△同玉",
+        "▲４三金打",
+        "△３一玉",
+        "▲２一龍",
+        "△同玉",
+        "▲３二銀打"
+      ],
+      "score": 6,
+      "points": {
+        "意外性": 5,
+        "紛れ": 1,
+        "盤面の密度": 1,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "捨て駒",
+        "大駒の捨て駒",
+        "連続の捨て駒",
+        "銀打ちで詰み"
+      ],
+      "pieces": 8,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_e0b725057ac2",
+      "number": 18,
+      "matePly": 7,
+      "sfen": "7gk/6S2/9/9/9/9/9/9/K8 b RGr2b2g3s4n4l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "R*1b",
+        "1a1b",
+        "G*2c",
+        "1b1a",
+        "3b2a+",
+        "1a2a",
+        "G*2b"
+      ],
+      "labels": [
+        "▲１二飛打",
+        "△同玉",
+        "▲２三金打",
+        "△１一玉",
+        "▲２一銀成",
+        "△同玉",
+        "▲２二金打"
+      ],
+      "score": 6,
+      "points": {
+        "意外性": 5,
+        "紛れ": 2,
+        "盤面の密度": -2,
+        "変化の明快さ": 1
+      },
+      "tags": [
+        "捨て駒",
+        "大駒の捨て駒",
+        "連続の捨て駒",
+        "金打ちで詰み"
+      ],
+      "pieces": 5,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_4f26b589a563",
+      "number": 19,
+      "matePly": 7,
+      "sfen": "3k1p1G1/9/3N5/3L1S1G1/4R4/9/9/9/8K b Gr2bg3s3n3l17p 1",
+      "attackerKing": [
+        1,
+        9
+      ],
+      "solution": [
+        "5e5b+",
+        "6a5b",
+        "6c5a+",
+        "5b4b",
+        "2d3c",
+        "4b5a",
+        "G*6b"
+      ],
+      "labels": [
+        "▲５二飛成",
+        "△同玉",
+        "▲５一桂成",
+        "△４二玉",
+        "▲３三金",
+        "△５一玉",
+        "▲６二金打"
+      ],
+      "score": 5,
+      "points": {
+        "意外性": 3,
+        "紛れ": 1,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "捨て駒",
+        "大駒の捨て駒",
+        "金打ちで詰み"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_346573666e75",
+      "number": 20,
+      "matePly": 7,
+      "sfen": "5SS1k/6S2/9/4B2bl/5S3/9/9/9/K8 b L2r4g4n2l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "L*1b",
+        "1a1b",
+        "3b2c+",
+        "1b2c",
+        "5d3b+",
+        "2c1b",
+        "3b2b"
+      ],
+      "labels": [
+        "▲１二香打",
+        "△同玉",
+        "▲２三銀成",
+        "△同玉",
+        "▲３二角成",
+        "△１二玉",
+        "▲２二馬"
+      ],
+      "score": 5,
+      "points": {
+        "意外性": 4,
+        "紛れ": 0,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "捨て駒",
+        "連続の捨て駒"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.1.0"
+    },
+    {
+      "id": "c7_8b2fe062f19e",
+      "number": 21,
+      "matePly": 7,
+      "sfen": "9/6kb1/4RN2N/7Ps/8B/9/9/9/8K b GSr3g2s2n4l17p 1",
+      "attackerKing": [
+        1,
+        9
+      ],
+      "solution": [
+        "4c3a+",
+        "3b3a",
+        "S*3b",
+        "3a3b",
+        "2d2c+",
+        "1d2c",
+        "G*4b"
+      ],
+      "labels": [
+        "▲３一桂成",
+        "△同玉",
+        "▲３二銀打",
+        "△同玉",
+        "▲２三歩成",
+        "△同銀",
+        "▲４二金打"
+      ],
+      "score": 9,
+      "points": {
+        "意外性": 6,
+        "紛れ": 2,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "捨て駒",
+        "連続の捨て駒",
+        "金打ちで詰み"
+      ],
+      "pieces": 10,
+      "method": "backward",
+      "composeVersion": "1.3.0"
+    },
+    {
+      "id": "c7_91ca7d74c2e0",
+      "number": 22,
+      "matePly": 7,
+      "sfen": "4B3k/7Ln/4R4/6gg+B/9/9/9/9/K8 b 2Sr2g2s3n3l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "2b2a+",
+        "1a2a",
+        "S*2b",
+        "2a2b",
+        "5c1c+",
+        "2b1a",
+        "S*2b"
+      ],
+      "labels": [
+        "▲２一香成",
+        "△同玉",
+        "▲２二銀打",
+        "△同玉",
+        "▲１三飛成",
+        "△１一玉",
+        "▲２二銀打"
+      ],
+      "score": 5,
+      "points": {
+        "意外性": 4,
+        "紛れ": 0,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "捨て駒",
+        "連続の捨て駒",
+        "銀打ちで詰み"
+      ],
+      "pieces": 10,
+      "method": "backward",
+      "composeVersion": "1.3.0"
+    },
+    {
+      "id": "c7_f6dae1416db9",
+      "number": 23,
+      "matePly": 7,
+      "sfen": "4k1G2/9/9/3B5/4+BN3/9/9/9/K8 b G2r2g4s3n4l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "3a4a",
+        "5a6a",
+        "G*5a",
+        "6a6b",
+        "4e5c+",
+        "6b7a",
+        "6d8b+"
+      ],
+      "labels": [
+        "▲４一金",
+        "△６一玉",
+        "▲５一金打",
+        "△６二玉",
+        "▲５三桂成",
+        "△７一玉",
+        "▲８二角成"
+      ],
+      "score": -1,
+      "points": {
+        "紛れ": 2,
+        "盤面の密度": -2,
+        "変化の明快さ": -1
+      },
+      "tags": [],
+      "pieces": 6,
+      "method": "backward",
+      "composeVersion": "1.3.0"
+    },
+    {
+      "id": "c7_fcf14bdf31df",
+      "number": 24,
+      "matePly": 7,
+      "sfen": "6k1G/9/3S3g1/5S3/6B2/9/9/9/K8 b BG2rg2s4n4l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "G*3b",
+        "3a3b",
+        "B*4c",
+        "3b3a",
+        "1a2a",
+        "3a4a",
+        "6c5b+"
+      ],
+      "labels": [
+        "▲３二金打",
+        "△同玉",
+        "▲４三角打",
+        "△３一玉",
+        "▲２一金",
+        "△４一玉",
+        "▲５二銀成"
+      ],
+      "score": 4,
+      "points": {
+        "意外性": 2,
+        "紛れ": 2,
+        "盤面の密度": 1,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "捨て駒"
+      ],
+      "pieces": 8,
+      "method": "backward",
+      "composeVersion": "1.3.0"
+    },
+    {
+      "id": "c7_b3904e0832bb",
+      "number": 25,
+      "matePly": 7,
+      "sfen": "2G3k2/3+RB1g2/9/4G2G1/3R5/9/9/9/K8 b B4s4n4l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "5b4a+",
+        "3a4a",
+        "6b5a",
+        "4a5a",
+        "6e6a+",
+        "5a4b",
+        "B*5c"
+      ],
+      "labels": [
+        "▲４一角成",
+        "△同玉",
+        "▲５一龍",
+        "△同玉",
+        "▲６一飛成",
+        "△４二玉",
+        "▲５三角打"
+      ],
+      "score": 10,
+      "points": {
+        "意外性": 5,
+        "紛れ": 2,
+        "盤面の密度": 2,
+        "変化の明快さ": 1
+      },
+      "tags": [
+        "捨て駒",
+        "大駒の捨て駒",
+        "連続の捨て駒",
+        "角打ちで詰み"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.3.0"
+    },
+    {
+      "id": "c7_9c38b056bd3d",
+      "number": 26,
+      "matePly": 7,
+      "sfen": "2G2k3/3S2g2/9/3B5/3R5/9/9/9/K8 b Br2g3s4n4l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "B*5b",
+        "4a5b",
+        "6d5c+",
+        "5b4a",
+        "6b5a+",
+        "4a5a",
+        "6e6a+"
+      ],
+      "labels": [
+        "▲５二角打",
+        "△同玉",
+        "▲５三角成",
+        "△４一玉",
+        "▲５一銀成",
+        "△同玉",
+        "▲６一飛成"
+      ],
+      "score": 7,
+      "points": {
+        "意外性": 5,
+        "紛れ": 1,
+        "盤面の密度": 0,
+        "変化の明快さ": 1
+      },
+      "tags": [
+        "捨て駒",
+        "大駒の捨て駒",
+        "連続の捨て駒"
+      ],
+      "pieces": 7,
+      "method": "backward",
+      "composeVersion": "1.3.0"
+    },
+    {
+      "id": "c7_c6737ee48e84",
+      "number": 27,
+      "matePly": 7,
+      "sfen": "2G3k2/3+R1Lg2/9/4G2G1/3R5/9/9/9/K8 b Bb4s4n3l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "4b4a+",
+        "3a2a",
+        "6b3b",
+        "2a3b",
+        "B*2c",
+        "3b2a",
+        "G*1b"
+      ],
+      "labels": [
+        "▲４一香成",
+        "△２一玉",
+        "▲３二龍",
+        "△同玉",
+        "▲２三角打",
+        "△２一玉",
+        "▲１二金打"
+      ],
+      "score": 4,
+      "points": {
+        "意外性": 3,
+        "紛れ": 0,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "捨て駒",
+        "大駒の捨て駒",
+        "金打ちで詰み"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.3.0"
+    },
+    {
+      "id": "c7_114835484c70",
+      "number": 28,
+      "matePly": 7,
+      "sfen": "6k1G/9/3S3g1/5S3/6B2/9/9/9/K8 b BS2r2gs4n4l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "S*3b",
+        "3a2b",
+        "3b2a+",
+        "2b3b",
+        "B*4c",
+        "3b4a",
+        "6c5b+"
+      ],
+      "labels": [
+        "▲３二銀打",
+        "△２二玉",
+        "▲２一銀成",
+        "△３二玉",
+        "▲４三角打",
+        "△４一玉",
+        "▲５二銀成"
+      ],
+      "score": 2,
+      "points": {
+        "紛れ": 2,
+        "盤面の密度": 1,
+        "変化の明快さ": -1
+      },
+      "tags": [],
+      "pieces": 8,
+      "method": "backward",
+      "composeVersion": "1.3.0"
+    },
+    {
+      "id": "c7_b6d1307bae86",
+      "number": 29,
+      "matePly": 7,
+      "sfen": "2GS4+R/3g3B1/4k2G1/9/8+B/9/9/9/K8 b Gr3s4n4l18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "1e4b",
+        "5c4b",
+        "1a4a",
+        "4b4a",
+        "2b3a+",
+        "4a3a",
+        "G*3b"
+      ],
+      "labels": [
+        "▲４二馬",
+        "△同玉",
+        "▲４一龍",
+        "△同玉",
+        "▲３一角成",
+        "△同玉",
+        "▲３二金打"
+      ],
+      "score": 10,
+      "points": {
+        "意外性": 7,
+        "紛れ": 2,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "捨て駒",
+        "大駒の捨て駒",
+        "連続の捨て駒",
+        "金打ちで詰み"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.3.0"
+    },
+    {
+      "id": "c7_23d676621367",
+      "number": 30,
+      "matePly": 7,
+      "sfen": "5g1l1/4R2+R1/5k2G/9/7G1/9/9/9/K8 b 2L2bg4s4nl18p 1",
+      "attackerKing": [
+        9,
+        9
+      ],
+      "solution": [
+        "L*4d",
+        "4c4d",
+        "2b3c",
+        "4d3c",
+        "5b5c+",
+        "3c3b",
+        "L*3c"
+      ],
+      "labels": [
+        "▲４四香打",
+        "△同玉",
+        "▲３三龍",
+        "△同玉",
+        "▲５三飛成",
+        "△３二玉",
+        "▲３三香打"
+      ],
+      "score": 8,
+      "points": {
+        "意外性": 5,
+        "紛れ": 2,
+        "盤面の密度": 2,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "捨て駒",
+        "大駒の捨て駒",
+        "連続の捨て駒",
+        "香打ちで詰み"
+      ],
+      "pieces": 9,
+      "method": "backward",
+      "composeVersion": "1.3.0"
+    }
+  ]
+}

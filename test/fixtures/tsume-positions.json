@@ -1,0 +1,23 @@
+{
+  "onePly": {
+    "sfen": "3lkl3/3p1p3/4G4/9/9/9/9/9/4K4 b R 1",
+    "userMove": "R*5b",
+    "result": "mate"
+  },
+  "threePly": {
+    "sfen": "l2g4l/1ks6/1p1g2Bpp/p1pps4/4p+r1Pn/P2P2P1K/B2S3gP/4G4/L1R5L w S3N5Pp 108",
+    "userMove": "4e3f",
+    "defense": "1f1e",
+    "pv": ["4e3f", "1f1e", "1c1d"]
+  },
+  "fivePly": {
+    "sfen": "4k1l2/1+R2b4/4p1n2/p1p1spp1L/1n6p/P1PSPP+b2/3P1nN1P/3G2GL1/L4KS+r1 b GPgs5p 117",
+    "userMove": "G*6b",
+    "defense": "5a4a",
+    "pv": ["G*6b", "5a4a", "6b5b", "4a3b", "5b4b"]
+  },
+  "multiple": {
+    "sfen": "l3k4/6b2/p1nppp1p1/9/2p4+r1/2n5P/PP1PP+bP2/1pS1G4/L3K3L w GSNPr2g2snl4p 132",
+    "correct": ["G*6h", "S*6h"]
+  }
+}

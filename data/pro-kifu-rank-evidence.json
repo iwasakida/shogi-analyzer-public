@@ -1,0 +1,4240 @@
+{
+  "gsdb:4693d56732bb2a83c80053970fc72233e1f9239f43fd83fe3aad21b6820a5741": {
+    "blackRank": "女流五段",
+    "sources": [
+      "https://shogititle.nobody.jp/joryu_list.html"
+    ]
+  },
+  "gsdb:7104e758f26571382c22c5dccc25acf066ce73227383a0706be3c8e2adb2b900": {
+    "whiteRank": "女流五段",
+    "sources": [
+      "https://shogititle.nobody.jp/joryu_list.html"
+    ]
+  },
+  "gsdb:089d71facdef254f7f02194ef784ae613da13ff3ff927796833db0573edf69e0": {
+    "blackRank": "女流五段",
+    "sources": [
+      "https://shogititle.nobody.jp/joryu_list.html"
+    ]
+  },
+  "gsdb:3b8527d7f0681fc4d0ca4827785c2857995df8f1874ea5a1365df9b39570a58d": {
+    "blackRank": "女流五段",
+    "sources": [
+      "https://shogititle.nobody.jp/joryu_list.html"
+    ]
+  },
+  "gsdb:bd4ea4905da7613bcde41c2101f48617a840b1bff433ad87ff0de3c1f4c3267d": {
+    "whiteRank": "女流五段",
+    "sources": [
+      "https://shogititle.nobody.jp/joryu_list.html"
+    ]
+  },
+  "gsdb:6b3dc5c44a6096537bceb0a1dede4f85f261928162f725a3f4d1fd33a3231c36": {
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/130/"
+    ]
+  },
+  "gsdb:4c1d015b5c78f325db113c1362b65061e7e089a08f7817f6709eb8a628bb28c0": {
+    "blackRank": "六段",
+    "sources": [
+      "https://www.shogi.or.jp/player/tsuneo_kikuchi"
+    ]
+  },
+  "gsdb:b0e4061c1b00ddb7e2c8fd4bd510748dcea877927c821e0d8338c8f3a6691ae6": {
+    "blackRank": "六段",
+    "sources": [
+      "https://www.shogi.or.jp/player/hiroki_nakata"
+    ]
+  },
+  "gsdb:2af85ff546817f7ae2f342dc8264a203c692c095a41f260be6e8750da0651683": {
+    "blackRank": "六段",
+    "sources": [
+      "https://www.shogi.or.jp/player/hiroki_nakata"
+    ]
+  },
+  "gsdb:455a109e0cd4347b3545b6edc325c9a7801e2ce1f968cc1859086a70aff62c32": {
+    "blackRank": "六段",
+    "sources": [
+      "https://www.shogi.or.jp/player/tsuneo_kikuchi"
+    ]
+  },
+  "gsdb:a0278f04cea5ebcbaf8ae85f3ef59ea2b5a5a84bb09bbedeb931bafdf9b39ed2": {
+    "blackRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/213/"
+    ]
+  },
+  "gsdb:ec254d24dbdda477286b2a85c2999f5c5244e75cb24c499a8144f1f0f669861f": {
+    "whiteRank": "六段",
+    "sources": [
+      "https://www.shogi.or.jp/player/hiroki_nakata"
+    ]
+  },
+  "gsdb:098a53317314eb94ef47e227ac1e1aeee1ef8128818762fd76741470c6155841": {
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/164/"
+    ]
+  },
+  "gsdb:9b3cf56a7b781eb8d5915bfc182671de58e704c1f0935283cbf7b13845517347": {
+    "blackRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/157/",
+      "https://www.shogi.or.jp/player/masakazu_wakamatsu"
+    ]
+  },
+  "gsdb:f71f2fe539cb67e88cce6025d6e4e0042723c9c1caf4f56730ab9460ab8eb550": {
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/219/"
+    ]
+  },
+  "gsdb:6661c0d49b677eb1d8d7c4e4bc45bae13ac9f92034fd2f188194596d05c3e6fb": {
+    "whiteRank": "女流五段",
+    "sources": [
+      "https://shogititle.nobody.jp/joryu_list.html"
+    ]
+  },
+  "gsdb:83dfd26367dd5bd4a6efc040805828c7a13b0174e059dcabde276b6a8382e90d": {
+    "blackRank": "女流五段",
+    "sources": [
+      "https://shogititle.nobody.jp/joryu_list.html"
+    ]
+  },
+  "gsdb:7f21488e371600af61495598984d7a610c8f8abc01c5eee8c817a13fb2b61d44": {
+    "blackRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/200/"
+    ]
+  },
+  "gsdb:d9b3d148d2a5512f7dca5d30d5d89917a11f9209181abf8979007cc0ab9e27f2": {
+    "whiteRank": "女流五段",
+    "sources": [
+      "https://shogititle.nobody.jp/joryu_list.html"
+    ]
+  },
+  "gsdb:ed86ad254c34720bc65c136923d2b8127a7d4bbed4c8ea0ca7aa614219f35ca6": {
+    "blackRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/220/"
+    ]
+  },
+  "gsdb:3b101f25372d489f7c2c6174f4ac299342980847e5b3d7d4be8acc969290ad2c": {
+    "blackRank": "女流五段",
+    "sources": [
+      "https://shogititle.nobody.jp/joryu_list.html"
+    ]
+  },
+  "gsdb:09da000801c1f5b7a2ed0d81d4b48596f8f98e66be46c3dd098e824105a879ea": {
+    "whiteRank": "女流五段",
+    "sources": [
+      "https://shogititle.nobody.jp/joryu_list.html"
+    ]
+  },
+  "gsdb:c331de8a5a74e328174bbcc2ae23b4c2e2fe445dfd5eed106391472e5cfb06c6": {
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/137/"
+    ]
+  },
+  "gsdb:42bff42a3722dc6cb347e09f4177abf790b818a32dde038db9f73d0e1688acaf": {
+    "whiteRank": "九段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/junni/55/",
+      "https://www.shogi.or.jp/player/nobuyuki_oouchi"
+    ],
+    "blackName": "児玉孝一",
+    "blackRank": "七段"
+  },
+  "gsdb:12a43e55e2565286e966957d0dc2f1ef9e41d15702942867a86386603f96e058": {
+    "blackRank": "六段",
+    "sources": [
+      "https://www.shogi.or.jp/player/hiroki_nakata"
+    ]
+  },
+  "gsdb:bc4163095ee5ce5f0d904fe7ac37e0354b9ff838c7857e00e9714cb3972b7429": {
+    "blackRank": "六段",
+    "sources": [
+      "https://www.shogi.or.jp/player/hiroki_nakata"
+    ]
+  },
+  "gsdb:d8ce63cd108c0530479e8b4af814740a699f68f2bdcbbe84c0ff7f39b7694604": {
+    "whiteRank": "六段",
+    "sources": [
+      "https://www.shogi.or.jp/player/hiroki_nakata"
+    ]
+  },
+  "gsdb:e8d88b112ee05fba77f41c8ecdaedc77d2859244b613b0c103f301fcf54f60bd": {
+    "whiteRank": "六段",
+    "sources": [
+      "https://www.shogi.or.jp/player/hiroki_nakata"
+    ]
+  },
+  "gsdb:adca18e2e4268b75f80a9bc638c560eaa1e16b872cb5716f9738e3ad4add1b4b": {
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/112/"
+    ]
+  },
+  "gsdb:bc0ec6d46823b89218e33c08db02898a734ce0302e6f10f9fdbd4ce6d73ebcd3": {
+    "blackRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/193/"
+    ]
+  },
+  "gsdb:b52a0ed960b2f529dd4e97620ce2de1e622a2b78c812ca6997dcc3d37855b3e2": {
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/153/"
+    ]
+  },
+  "gsdb:3cf4b0ac4ee858f655633ae7907bc8027b5d52ed572130a11b7764c79652c7d7": {
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/61/"
+    ]
+  },
+  "gsdb:ef73d93f965ca1f8a60c24c55ebdfe958fd91f64657fa98e789fd6e0f17d73f9": {
+    "blackRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/158/"
+    ]
+  },
+  "gsdb:2cad5262bee2ff1816f1424525899d94238beeae88639b58d7ed8425f3f32c71": {
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/197/",
+      "https://www.shogi.or.jp/player/masakazu_wakamatsu"
+    ]
+  },
+  "gsdb:14e0d6b07498aeba6df4886af41eca6146eedfdae1a5b2501309500fdaac4e30": {
+    "blackRank": "五段",
+    "sources": [
+      "https://www.shogi.or.jp/player/hiroki_nakata"
+    ]
+  },
+  "gsdb:ff47b9989fc4ac9c4fc902b84e2450f616ffaed034f3a0755a46a94066ec40f7": {
+    "whiteRank": "五段",
+    "sources": [
+      "https://www.shogi.or.jp/player/hiroki_nakata"
+    ]
+  },
+  "gsdb:39fe37cfee52c74a831308186ad6fa2c154ee47d50a27c21b99d20ec9ad349f3": {
+    "blackRank": "五段",
+    "sources": [
+      "https://www.shogi.or.jp/player/hiroki_nakata"
+    ]
+  },
+  "gsdb:cd7e73acab0c5ef1db9b3a07087f9d23dfa16c1b412a18674378b764b6c69e6a": {
+    "whiteRank": "五段",
+    "sources": [
+      "https://www.shogi.or.jp/player/hiroki_nakata"
+    ]
+  },
+  "gsdb:f4102a947b734f287b3146ca28ff6da0695ff3c24540d98aa4c3fb4389bb9169": {
+    "blackRank": "五段",
+    "sources": [
+      "https://www.shogi.or.jp/player/hiroki_nakata"
+    ]
+  },
+  "gsdb:cab943da9c341d3aa4dfd41cf1ca9fb891a5ea2f3521edd773ef69a86f52f9c1": {
+    "whiteRank": "五段",
+    "sources": [
+      "https://www.shogi.or.jp/player/hiroki_nakata"
+    ]
+  },
+  "gsdb:53649fd111227830c21c98a8f273469c427f0c2e9eb452352825e5f63a85a3b6": {
+    "whiteRank": "九段",
+    "sources": [
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:6de64f724716ae0fd41fd1aa9f5bbf0fe0a88c20851ddbbd8a2f8fc8ecfaf6b5": {
+    "whiteRank": "九段",
+    "sources": [
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:4f2d4af961c1c61929a266d6669163075941795008ed21ac6534c0b36de39c60": {
+    "blackRank": "九段",
+    "sources": [
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:310d7a558daa060217934679f81d66fd26e748dce5aa781a3eec2f107a07d441": {
+    "whiteRank": "九段",
+    "sources": [
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:b7456c93856eb1a10ef8085acca527e90a0b175e2cad50b4427dfab9a2fe5c3e": {
+    "blackRank": "九段",
+    "sources": [
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:690aa13186e6e8ac656c995f55c4a6b9e1ff1d33a0bdfaebb3f6a363cace2170": {
+    "whiteRank": "九段",
+    "sources": [
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:4ea886742a1f89cfcca624f37848c23313e1eb8e2efc8e768ca5da8d8c666b0b": {
+    "blackRank": "九段",
+    "sources": [
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:49257c2ca013df866d26e46b08bddda70e9791721b4df04fa59c9a3519c6194c": {
+    "whiteRank": "九段",
+    "sources": [
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:d38e5cae1d778ca5ab38ff1a239808ba443146743c4295616d493cca5fb81c61": {
+    "blackRank": "九段",
+    "sources": [
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:c31cf33e742120f0925025baea1c7e030c88e512560050e6a6c6826587189936": {
+    "blackRank": "九段",
+    "sources": [
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:279b465ed873a8e903e5ff83ee5fd454f5c5173fd4083eb0dcd5a63de8c59bf1": {
+    "whiteRank": "九段",
+    "sources": [
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:076da0444e564669a279b5b1c6de6a24436b01b9be73a3ffd167b9a925f5a78a": {
+    "blackRank": "九段",
+    "sources": [
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:586e34921be4e35a1c1ff399de83261b4ff6a3e99b973db40a9d356bd1b76a2f": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/131/",
+      "https://shougi.win/rating/146/",
+      "https://www.shogi.or.jp/player/akira_shima",
+      "https://www.shogi.or.jp/player/koji_tanigawa"
+    ]
+  },
+  "gsdb:de7d4ebc1da9a28567a156680e6e616b5b25c576d102a4a83b2f9508b3bb26e8": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/kisen/osho/1976/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:565090d6db9cc4462d7fdfd8e080511a265bde2f0cf1236ea1c3e005edb6a4ec": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/kisen/osho/1976/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:2579df3836f1b5ab111a3145826f48b4252c1a25f0c158f43a4e2b7abc95c0a5": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/kisen/osho/1976/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:c2321ae1b240230f10e926df8063a34f796c29ab1fa1b47542608b3e73f5d00b": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/kisen/osho/1972/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:96cba67c62459db705d66b74f03eecb74811c6833aa60c903d85e704641b5755": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/kisen/osho/1972/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:804b01567b12371f92bc1149069ae59dc57cb76714dfcd1cf80edf23041967cd": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/kisen/osho/1972/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:f90934144b93486b27fcaea5253405ca4db45e78a8d01548e026d32c2fefa256": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/kisen/osho/1972/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:560646760859a69fd3a362f42ee62b77b2b262f4e9949b6ce0237ff86a5a6f1a": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/kisen/osho/1970/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:7875679ef250a9327e047b474e4b26ce55de5a6d570297f061b089831a5d8b74": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/kisen/osho/1970/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:c221341beff06348415d7998dbcdefd8930792436657acacd551e581c5eadd45": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/kisen/osho/1970/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:43cd602ac50a0718dacff9598ba4ecd6d843f88294716ca9ac362581445efd50": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/kisen/osho/1970/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:8757ba0142d0141096577f7335c83ae80d162e698a1cbb8de27da0a6aec5f14f": {
+    "whiteRank": "九段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/kisen/ryuo/1995/",
+      "https://www.shogi.or.jp/player/koji_tanigawa"
+    ],
+    "blackName": "脇謙二",
+    "blackRank": "七段"
+  },
+  "gsdb:c43b3c1e2a04859904fd391e310a2b0b4887fa435be9cd5f05263aa2e0d1ceb3": {
+    "blackRank": "五段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/127/",
+      "https://shougi.win/rating/201/",
+      "https://www.shogi.or.jp/player/koichi_fukaura",
+      "https://www.shogi.or.jp/player/torahiko_tanaka"
+    ]
+  },
+  "gsdb:c2c9b8c6c5bc4c3431557ac7d2d9c3b8e0e97e079e44725838d8e847516c0424": {
+    "blackRank": "五段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/196/",
+      "https://shougi.win/rating/201/",
+      "https://www.shogi.or.jp/player/koichi_fukaura",
+      "https://www.shogi.or.jp/player/shuji_satoh"
+    ]
+  },
+  "gsdb:b6d3a2b7843b99fe5d38eb39718c9ad58888db6fc016dcaceca6ac09e004c733": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/201/",
+      "https://shougi.win/rating/212/",
+      "https://www.shogi.or.jp/player/koichi_fukaura",
+      "https://www.shogi.or.jp/player/norihiro_yagura"
+    ]
+  },
+  "gsdb:3c7f7073384d2102a2b96a110809d0cafa4ac0ad0fd180f40d69e86d229cff1e": {
+    "blackRank": "四段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/212/",
+      "https://shougi.win/rating/64/",
+      "https://www.shogi.or.jp/player/hifumi_katoh",
+      "https://www.shogi.or.jp/player/norihiro_yagura"
+    ]
+  },
+  "gsdb:ae7dd7c721c9a4e18bf0049e298ba93cae67bb488e3620b177045a9c3056b2f0": {
+    "blackRank": "九段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/189/",
+      "https://shougi.win/rating/64/",
+      "https://www.shogi.or.jp/player/hifumi_katoh",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:09db3c65febb84eb8f6cd7c158bf46f7791b0a88a63fea07c0ee711aa297b798": {
+    "blackRank": "七段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/157/",
+      "https://shougi.win/rating/189/",
+      "https://www.shogi.or.jp/player/keita_inoue",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:8666f6dd33ce9c03c64e9b8e2a0b4c7f5be79004062b137fecb63a665fcab057": {
+    "blackRank": "七段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/189/",
+      "https://shougi.win/rating/221/",
+      "https://www.shogi.or.jp/player/hirotaka_nozuki",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:dde5824370da5cb16e16bdc4c2c8ab28f92f2bf6adce82e81e5829ad8043d53a": {
+    "blackRank": "四段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/138/",
+      "https://shougi.win/rating/221/",
+      "https://www.shogi.or.jp/player/hirotaka_nozuki",
+      "https://www.shogi.or.jp/player/kenji_waki"
+    ]
+  },
+  "gsdb:69ed862b219675ab9f6374dd501aabe8da59e0b507a44aed720d68743d022964": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/123/",
+      "https://shougi.win/rating/142/",
+      "https://www.shogi.or.jp/player/kenji_kobayashi",
+      "https://www.shogi.or.jp/player/michio_takahashi"
+    ]
+  },
+  "gsdb:6af3b080c6bb52fbe7636f7ffa21e7fed58a0677b103c8acde3a764b6bc684bb": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/109/",
+      "https://shougi.win/rating/142/",
+      "https://www.shogi.or.jp/player/michio_takahashi",
+      "https://www.shogi.or.jp/player/noboru_tamaru"
+    ]
+  },
+  "gsdb:c830291fa0f2d60c8f5a5d92074f1b6dc5addc0e6b482f99cc1e46de4bcd87f9": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/127/",
+      "https://shougi.win/rating/77/",
+      "https://www.shogi.or.jp/player/kunio_naitou",
+      "https://www.shogi.or.jp/player/torahiko_tanaka"
+    ]
+  },
+  "gsdb:06706dc90a3c843722846fa1f3cd269ed7c2399cded4fbe34bae818b03a01ba0": {
+    "blackRank": "八段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/148/",
+      "https://shougi.win/rating/162/",
+      "https://www.shogi.or.jp/player/masahiko_urano",
+      "https://www.shogi.or.jp/player/yasuaki_tsukada"
+    ]
+  },
+  "gsdb:bb03f7c15ef3f0d5f93ef7897c4466bc0cf607c615f6689a3da4fe03401b3ac2": {
+    "blackRank": "九段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/junni/56/",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama",
+      "https://www.shogi.or.jp/player/teruichi_aono"
+    ]
+  },
+  "gsdb:ccdc2dc53f4d3b70be31c97983d37d0692f521ee896b0ac70904be4ed1d8ff17": {
+    "blackRank": "八段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/junni/56/",
+      "https://www.shogi.or.jp/player/osamu_nakamura",
+      "https://www.shogi.or.jp/player/satoshi_murayama"
+    ]
+  },
+  "gsdb:aaf19e6f3ea535e473f2107a6ceb5d071a2b6e2878b4370f95fd90b4c73f855b": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/114/",
+      "https://shougi.win/rating/123/",
+      "https://www.shogi.or.jp/player/kenji_kobayashi",
+      "https://www.shogi.or.jp/player/teruichi_aono"
+    ]
+  },
+  "gsdb:96fc83bb9466c0f2fd1e5bfb8817cd7fa9a6b429092c34be0303cb5996e418f0": {
+    "blackRank": "六段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/116/",
+      "https://shougi.win/rating/198/",
+      "https://www.shogi.or.jp/player/takeshi_fujii",
+      "https://www.shogi.or.jp/player/yuji_maeda"
+    ]
+  },
+  "gsdb:235cdf0ce1270bc0df53f864466d3dac9456a7007de42a4d3f90c6cb831b3390": {
+    "blackRank": "七段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/138/",
+      "https://shougi.win/rating/141/",
+      "https://www.shogi.or.jp/player/kenji_waki",
+      "https://www.shogi.or.jp/player/kouichi_kodama"
+    ]
+  },
+  "gsdb:a35bb7cfe43b65564a7efd2af44bf2edf5d0a17e438cfb6952d0a5659d85b400": {
+    "blackRank": "六段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/111/",
+      "https://shougi.win/rating/194/",
+      "https://www.shogi.or.jp/player/kazuo_manabe",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama"
+    ]
+  },
+  "gsdb:3e68dba1455d5e146bd9ad3f9e14224725fdb35054b6250ff2500f147690e089": {
+    "blackRank": "六段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/124/",
+      "https://shougi.win/rating/198/",
+      "https://www.shogi.or.jp/player/koji_tosa",
+      "https://www.shogi.or.jp/player/takeshi_fujii"
+    ]
+  },
+  "gsdb:94683e8e11318d271a0f242206b4d757e41b5859d1b7280048ed0a2b73406b92": {
+    "blackRank": "九段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/151/",
+      "https://shougi.win/rating/97/",
+      "https://www.shogi.or.jp/player/kazuo_ishida",
+      "https://www.shogi.or.jp/player/keiji_nishikawa"
+    ]
+  },
+  "gsdb:1dad4a3408fdf0d88f6829892205aa485275d5ab38fc68d62aee06f35d7257d4": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/113/",
+      "https://shougi.win/rating/143/",
+      "https://www.shogi.or.jp/player/hitoshige_awaji",
+      "https://www.shogi.or.jp/player/osamu_nakamura"
+    ]
+  },
+  "gsdb:a3b92c9899c249bddcc9827c534155c30ecf62670beb1850da4175ca7029f5ff": {
+    "blackRank": "六段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/128/",
+      "https://shougi.win/rating/194/",
+      "https://www.shogi.or.jp/player/kazuo_azuma",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama"
+    ]
+  },
+  "gsdb:b9030716e4d0dbad188717400730780d7bca435f1974f2b50ee87de21fd8e9c1": {
+    "blackRank": "七段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/138/",
+      "https://shougi.win/rating/97/",
+      "https://www.shogi.or.jp/player/kazuo_ishida",
+      "https://www.shogi.or.jp/player/kenji_waki"
+    ]
+  },
+  "gsdb:e1cca76aa270166fb77b0903a9c64a1d3f3f3e62ed3f2a97281ffe365dd37b0f": {
+    "blackRank": "七段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/189/",
+      "https://shougi.win/rating/204/",
+      "https://www.shogi.or.jp/player/hiroyuki_miura",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:154e529b1bed06ad15e803ba0b880d6358e1d3069d41ddb180db8225e4cd4ab8": {
+    "blackRank": "六段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/171/",
+      "https://shougi.win/rating/211/",
+      "https://www.shogi.or.jp/player/kensuke_kitahama",
+      "https://www.shogi.or.jp/player/takashi_abe"
+    ]
+  },
+  "gsdb:6dfba39310a90e289985442a3d52014069237c707f49b496a5d94ff6cdd3e836": {
+    "blackRank": "五段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/189/",
+      "https://shougi.win/rating/211/",
+      "https://www.shogi.or.jp/player/kensuke_kitahama",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:1db9fe85030c0b55eeec54f59571525f5ce8feaf7974a6e69ac5dae8cef84e76": {
+    "blackRank": "五段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/153/",
+      "https://shougi.win/rating/177/",
+      "https://www.shogi.or.jp/player/akio_ishikawa",
+      "https://www.shogi.or.jp/player/katsuhiko_murooka"
+    ]
+  },
+  "gsdb:1132f1987b0f5d517f1bc881f1fac87e77596d1e2524223cd801d89929ae1154": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/118/",
+      "https://shougi.win/rating/153/",
+      "https://www.shogi.or.jp/player/hatasu_itou",
+      "https://www.shogi.or.jp/player/katsuhiko_murooka"
+    ]
+  },
+  "gsdb:eeafae834b0b9f9023683badb272fb9be4557f9a0e59bbeb06c36fb22ba6fc11": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/164/",
+      "https://shougi.win/rating/90/",
+      "https://www.shogi.or.jp/player/ichiro_hiura"
+    ]
+  },
+  "gsdb:a8b29168384ac18a616f4a18e3288231180a02837f7e0ada36a75e39c52c169e": {
+    "blackRank": "五段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/184/",
+      "https://shougi.win/rating/211/",
+      "https://www.shogi.or.jp/player/daisuke_nakagawa",
+      "https://www.shogi.or.jp/player/kensuke_kitahama"
+    ]
+  },
+  "gsdb:93e67e06f13ab793a4bc903d62eb44e4c17a3176211a60d972a9ee34c83f5cb9": {
+    "blackRank": "五段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/junni/55/",
+      "https://www.shogi.or.jp/player/isao_nakata",
+      "https://www.shogi.or.jp/player/takashi_abe"
+    ]
+  },
+  "gsdb:847ef2e9b6caeecdec4a6267d456304b3e9b4e2f651dfd8eafdea383bac49d8b": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/118/",
+      "https://shougi.win/rating/164/",
+      "https://www.shogi.or.jp/player/hatasu_itou",
+      "https://www.shogi.or.jp/player/ichiro_hiura"
+    ]
+  },
+  "gsdb:ac3f686ef5e0f15b95c432162f135a9838429cdc259777bd20914ba8618c8a71": {
+    "blackRank": "五段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/204/",
+      "https://shougi.win/rating/211/",
+      "https://www.shogi.or.jp/player/hiroyuki_miura",
+      "https://www.shogi.or.jp/player/kensuke_kitahama"
+    ]
+  },
+  "gsdb:10dc4fe7f01751a396ba34460ef50e4c02d18c4a221215e2928419eb0fc2c13d": {
+    "blackRank": "六段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/184/",
+      "https://shougi.win/rating/95/",
+      "https://www.shogi.or.jp/player/daisuke_nakagawa"
+    ]
+  },
+  "gsdb:a93c6521c7fa7ca7215620bf8a4758cede311bd484f46b7211df9c947746ac36": {
+    "blackRank": "七段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/189/",
+      "https://shougi.win/rating/202/",
+      "https://www.shogi.or.jp/player/keiichi_sanada",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:03ea214711009ebec22347a87b981831d5614565761a6fb2e0b89ef0010b2ffe": {
+    "blackRank": "六段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/junni/55/",
+      "https://shougi.win/rating/173/",
+      "https://www.shogi.or.jp/player/hiroki_nakata",
+      "https://www.shogi.or.jp/player/hiroshi_kobayashi-167"
+    ],
+    "whiteName": "小林宏"
+  },
+  "gsdb:3c5f4caf50187ab6b64534fd173648f26fad5474c69dfc0075476f29fb8883ba": {
+    "blackRank": "六段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/junni/55/",
+      "https://www.shogi.or.jp/player/hatasu_itou",
+      "https://www.shogi.or.jp/player/takashi_abe"
+    ]
+  },
+  "gsdb:ae3b1a7a556172ace792f31e3c8b698395524f7c1434a49e361312f2a2c1f04a": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/118/",
+      "https://shougi.win/rating/171/",
+      "https://www.shogi.or.jp/player/hatasu_itou",
+      "https://www.shogi.or.jp/player/takashi_abe"
+    ]
+  },
+  "gsdb:6d8c03c44c631ebc49242d809e2e81ad0b3a5d7e7ff16dc76a49d30627ef18d3": {
+    "blackRank": "六段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/junni/55/",
+      "https://shougi.win/rating/154/",
+      "https://www.shogi.or.jp/player/hiroshi_kobayashi-167",
+      "https://www.shogi.or.jp/player/koji_horiguchi"
+    ],
+    "whiteName": "小林宏"
+  },
+  "gsdb:dd5ede60ae2c740d2b11cdcf0cf397317b70ddacd8ca0cd38a588ce24cc96f18": {
+    "blackRank": "六段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/164/",
+      "https://shougi.win/rating/204/",
+      "https://www.shogi.or.jp/player/hiroyuki_miura",
+      "https://www.shogi.or.jp/player/ichiro_hiura"
+    ]
+  },
+  "gsdb:4e3fe49aaa0c02c29c63c9495834b3c1fc5a46423c26cb77dd8d9a02b9b5322e": {
+    "blackRank": "六段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/154/",
+      "https://shougi.win/rating/184/",
+      "https://www.shogi.or.jp/player/daisuke_nakagawa",
+      "https://www.shogi.or.jp/player/koji_horiguchi"
+    ]
+  },
+  "gsdb:39c29cb722ddf0c23eb2f7c6404f1ddff01cc73f089d4ff83d6553a0a04060d9": {
+    "blackRank": "五段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/177/",
+      "https://shougi.win/rating/189/",
+      "https://www.shogi.or.jp/player/akio_ishikawa",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:edc9e0c4c2139870eae1d0081046ca195acbeed783ae2500e61731e7e462f1cc": {
+    "blackRank": "五段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/176/",
+      "https://shougi.win/rating/185/",
+      "https://www.shogi.or.jp/player/isao_nakata",
+      "https://www.shogi.or.jp/player/manabu_senzaki"
+    ]
+  },
+  "gsdb:b34ce6c5184c75deab6f01ba0f7a07c484c77b49f270b8ba9ecf1e13b91d3044": {
+    "blackRank": "五段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/176/",
+      "https://shougi.win/rating/192/",
+      "https://www.shogi.or.jp/player/isao_nakata",
+      "https://www.shogi.or.jp/player/mamoru_hatakeyama"
+    ]
+  },
+  "gsdb:d8b4ac6a966bbe2f4326ce9ad54f1af3f5ca7f5e60ac4831eb65d2c835406765": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/junni/56/",
+      "https://shougi.win/rating/118/",
+      "https://www.shogi.or.jp/player/hatasu_itou",
+      "https://www.shogi.or.jp/player/hiroshi_kobayashi-167"
+    ],
+    "whiteName": "小林宏"
+  },
+  "gsdb:ccbff0635fd1e7451b04b7782966677986f3db46f50ca1466c477f0832702764": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/154/",
+      "https://shougi.win/rating/189/",
+      "https://www.shogi.or.jp/player/koji_horiguchi",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:59fe78a2b37601c71eda23c25e5c7e8df7adfa406e5a5a38af1ffc0e1c4524a0": {
+    "blackRank": "五段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/100/",
+      "https://shougi.win/rating/203/",
+      "https://www.shogi.or.jp/player/hiroki_iizuka",
+      "https://www.shogi.or.jp/player/keiji_mori"
+    ]
+  },
+  "gsdb:9d01ebc275151b4f2c6e7bda0051e427416c15b22f18e389258a239c01ba56d7": {
+    "blackRank": "六段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/164/",
+      "https://shougi.win/rating/188/",
+      "https://www.shogi.or.jp/player/hisashi_ogura",
+      "https://www.shogi.or.jp/player/ichiro_hiura"
+    ]
+  },
+  "gsdb:53de5dad5da013286cb30f65564143dbc3703f0d717724331b2f45968e5b4e4d": {
+    "blackRank": "四段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/210/",
+      "https://shougi.win/rating/213/",
+      "https://www.shogi.or.jp/player/daisuke_suzuki",
+      "https://www.shogi.or.jp/player/yoshiyuki_kubota"
+    ]
+  },
+  "gsdb:734dec27ff81c1c63d978d53786706b98f6b918faa22b319b9ba46f766966f84": {
+    "blackRank": "五段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/junni/55/",
+      "https://www.shogi.or.jp/player/junichi_kase",
+      "https://www.shogi.or.jp/player/mamoru_hatakeyama"
+    ]
+  },
+  "gsdb:b2a94581bca47d826474a35069f3676b8c4c99128f1f266be501acdd9f810ce5": {
+    "blackRank": "六段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/160/",
+      "https://shougi.win/rating/199/",
+      "https://www.shogi.or.jp/player/hiromitsu_kanki",
+      "https://www.shogi.or.jp/player/shingo_hirafuji"
+    ]
+  },
+  "gsdb:2713e819cb7a14cfe904338940c855862e15118e71d66efb5ea55a13b1febcf6": {
+    "blackRank": "五段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/174/",
+      "https://shougi.win/rating/188/",
+      "https://www.shogi.or.jp/player/hisashi_ogura",
+      "https://www.shogi.or.jp/player/shoichi_anzai"
+    ]
+  },
+  "gsdb:7a337a43bf6e5d40716ed607d2235042c0b9757037507d2c771d94b07555f2fe": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/174/",
+      "https://shougi.win/rating/214/",
+      "https://www.shogi.or.jp/player/shoichi_anzai",
+      "https://www.shogi.or.jp/player/tadao_kitajima"
+    ]
+  },
+  "gsdb:29919fda81bf9b4dbe828f0cf8e6cd91cfadc32ff2c99293a507ebc29909735c": {
+    "blackRank": "四段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/186/",
+      "https://shougi.win/rating/209/",
+      "https://www.shogi.or.jp/player/hiroshi_okazaki",
+      "https://www.shogi.or.jp/player/keizou_noda"
+    ]
+  },
+  "gsdb:92ea8817bb3152f00ffa15005a6094e4c6b2eafbce0cd8ffa6d46ae50862fb77": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/203/",
+      "https://shougi.win/rating/215/",
+      "https://www.shogi.or.jp/player/hiroki_iizuka",
+      "https://www.shogi.or.jp/player/kiyokazu_katsumata"
+    ]
+  },
+  "gsdb:265287855bf99ea9ba0fa28ee70378b7ebcefcbf09d1eeabb718aadb17fe16d7": {
+    "blackRank": "四段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/117/",
+      "https://shougi.win/rating/205/",
+      "https://www.shogi.or.jp/player/kenji_iino"
+    ]
+  },
+  "gsdb:848b8488fe1ec36981a4759e752002068cd6950b453d6f0861a21a7a4802a8e5": {
+    "blackRank": "七段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/107/",
+      "https://shougi.win/rating/188/",
+      "https://www.shogi.or.jp/player/hisashi_ogura"
+    ]
+  },
+  "gsdb:8de1ea5ca09636a39025036febb44c3f41209b3f6d681e7f16b0a9f92b9cfe6f": {
+    "blackRank": "四段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/155/",
+      "https://shougi.win/rating/213/",
+      "https://www.shogi.or.jp/player/daisuke_suzuki",
+      "https://www.shogi.or.jp/player/yaichio_oono"
+    ]
+  },
+  "gsdb:e2a87889a8964f1f438362afc60d0c0102dc1e558b0ee5d3be9f16370ef02171": {
+    "blackRank": "四段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/190/",
+      "https://shougi.win/rating/216/",
+      "https://www.shogi.or.jp/player/naoya_fujiwara",
+      "https://www.shogi.or.jp/player/yoshiyuki_matsumoto"
+    ]
+  },
+  "gsdb:6921c7d6de30b940ca4e6700611fd7b41475f760b579423f7f0854886c6c40dc": {
+    "blackRank": "六段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/120/",
+      "https://shougi.win/rating/201/",
+      "https://www.shogi.or.jp/player/hiroto_kiritani",
+      "https://www.shogi.or.jp/player/koichi_fukaura"
+    ]
+  },
+  "gsdb:e9ffd076388cb40d10c7bfc0ae2b473f455f716aff0d3249121fcb870c1381c0": {
+    "blackRank": "六段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/132/",
+      "https://shougi.win/rating/156/",
+      "https://www.shogi.or.jp/player/junichi_kase",
+      "https://www.shogi.or.jp/player/ryuuichi_matsuura"
+    ]
+  },
+  "gsdb:ac90521691c6c7aaf7b2cbc0fc688b5dba921fdaf368ff632f4a2636dc92f9f2": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/191/",
+      "https://shougi.win/rating/218/",
+      "https://www.shogi.or.jp/player/kazushiza_horiguchi",
+      "https://www.shogi.or.jp/player/shohei_takada"
+    ]
+  },
+  "gsdb:eeb1b61436726d073f227ce461e119cae13e0b3f25a7c5c1d80ede9dfdfc4d44": {
+    "blackRank": "六段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/155/",
+      "https://shougi.win/rating/209/",
+      "https://www.shogi.or.jp/player/hiroshi_okazaki",
+      "https://www.shogi.or.jp/player/yaichio_oono"
+    ]
+  },
+  "gsdb:dee0a6481a3a37d8252c194c43287ecb6b18d96332533cfa4f035233a52bcc58": {
+    "blackRank": "五段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/190/",
+      "https://shougi.win/rating/192/",
+      "https://www.shogi.or.jp/player/mamoru_hatakeyama",
+      "https://www.shogi.or.jp/player/naoya_fujiwara"
+    ]
+  },
+  "gsdb:c84bddd027c980b8e1e7c6a624065ed54a795c8a11b72b557d63477a52493a94": {
+    "blackRank": "五段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/186/",
+      "https://shougi.win/rating/188/",
+      "https://www.shogi.or.jp/player/hisashi_ogura",
+      "https://www.shogi.or.jp/player/keizou_noda"
+    ]
+  },
+  "gsdb:662096f4d6538e0b9cf10566af53c66817f08460a42477ccfc2b168f02d81833": {
+    "blackRank": "四段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/197/",
+      "https://shougi.win/rating/215/",
+      "https://www.shogi.or.jp/player/kiyokazu_katsumata",
+      "https://www.shogi.or.jp/player/masataka_sugimoto"
+    ]
+  },
+  "gsdb:321ce3c11df0602c5ee4c36915502aa4c69f5f480d3fa4dde3400123df150823": {
+    "blackRank": "四段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/216/",
+      "https://shougi.win/rating/219/",
+      "https://www.shogi.or.jp/player/makoto_chuza",
+      "https://www.shogi.or.jp/player/yoshiyuki_matsumoto"
+    ]
+  },
+  "gsdb:f835c311f9ab5e795cc28972e0a82c2abea507ba6d20ccc354af601a38a217c5": {
+    "whiteRank": "四段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/rating/187/",
+      "https://shougi.win/rating/220/",
+      "https://www.shogi.or.jp/player/masakazu_kondoh"
+    ],
+    "blackRank": "五段"
+  },
+  "gsdb:1ab96731dcd4f5cb0e0af7a6b05d187438f03980f4b22eff6bc347febc2a8dee": {
+    "blackRank": "四段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/155/",
+      "https://shougi.win/rating/217/",
+      "https://www.shogi.or.jp/player/kosuke_tamura",
+      "https://www.shogi.or.jp/player/yaichio_oono"
+    ]
+  },
+  "gsdb:a1037d2d8d6f0a306fabfd450b82695e73187039c3819152612baf447385f8e7": {
+    "blackRank": "八段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/135/",
+      "https://shougi.win/rating/157/",
+      "https://www.shogi.or.jp/player/bungo_fukusaki",
+      "https://www.shogi.or.jp/player/keita_inoue"
+    ]
+  },
+  "gsdb:84a4715ea9a60ddef04b57f3259134d6239e8c52943eb76d709af82e9308bb06": {
+    "blackRank": "四段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/210/",
+      "https://shougi.win/rating/221/",
+      "https://www.shogi.or.jp/player/hirotaka_nozuki",
+      "https://www.shogi.or.jp/player/yoshiyuki_kubota"
+    ]
+  },
+  "gsdb:d7ee0c214c47ab482b88a755a069d37bd23d6a8d9371c2476787aec6c8015520": {
+    "blackRank": "七段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/106/",
+      "https://shougi.win/rating/220/",
+      "https://www.shogi.or.jp/player/masakazu_kondoh",
+      "https://www.shogi.or.jp/player/yoshinori_satou"
+    ]
+  },
+  "gsdb:d05682dbe2478af47f4e0701970894b50978c3ec452366812c5a3c5f6c67624d": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/176/",
+      "https://shougi.win/rating/219/",
+      "https://www.shogi.or.jp/player/isao_nakata",
+      "https://www.shogi.or.jp/player/makoto_chuza"
+    ]
+  },
+  "gsdb:4a67a6b56ea677c192520e11b8a8aadeb0578a9df6442568a677ca12a883e95b": {
+    "blackRank": "四段",
+    "whiteRank": "女流五段",
+    "sources": [
+      "https://shougi.win/rating/1019/",
+      "https://shougi.win/rating/205/",
+      "https://www.shogi.or.jp/player/ichiyo_shimizu"
+    ]
+  },
+  "gsdb:49c02148d3fd08b966e3d5760d150062dbbac99665cf9dc2f6367015fc8067d2": {
+    "blackRank": "六段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/186/",
+      "https://shougi.win/rating/193/",
+      "https://www.shogi.or.jp/player/keizou_noda",
+      "https://www.shogi.or.jp/player/naruyuki_hatakeyama"
+    ]
+  },
+  "gsdb:1a16d82948e4e47d73fe647b4e17861a6709a29e47d131d7241d2c14108c7614": {
+    "blackRank": "五段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/198/",
+      "https://shougi.win/rating/203/",
+      "https://www.shogi.or.jp/player/hiroki_iizuka",
+      "https://www.shogi.or.jp/player/takeshi_fujii"
+    ]
+  },
+  "gsdb:d62b4c970dd50b312f58d22747209c1a85f9ca3d5228db06a418d17e787daa98": {
+    "blackRank": "八段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/kisen/kiou/1997/",
+      "https://www.shogi.or.jp/player/kaishu_tanaka"
+    ],
+    "whiteRank": "六段"
+  },
+  "gsdb:79e4b8e9fcda8fc5fb4bfbc6b3b684ef7cd88ada7c8fbb8a0fe5422c0235caea": {
+    "blackRank": "四段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/kisen/kiou/1997/",
+      "https://www.shogi.or.jp/player/kiyokazu_katsumata",
+      "https://www.shogi.or.jp/player/toshiaki_kubo"
+    ]
+  },
+  "gsdb:6d46f8ebcb2f90677a265f2878dbb2358b127bf8af4deb65c1807eae71af8a2f": {
+    "blackRank": "九段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/189/",
+      "https://shougi.win/rating/96/",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki",
+      "https://www.shogi.or.jp/player/osamu_katsuura"
+    ]
+  },
+  "gsdb:b2e61b717ad672ddf2566bfd2c6b5f5cbeba16335411352b374e41fe508b67a0": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/168/",
+      "https://shougi.win/rating/185/",
+      "https://www.shogi.or.jp/player/eisaku_tomioka",
+      "https://www.shogi.or.jp/player/manabu_senzaki"
+    ]
+  },
+  "gsdb:4ed61bada9988629b81fbfff8257bd62bd9ecbebe6835db24d55ba1377700661": {
+    "blackRank": "六段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/195/",
+      "https://shougi.win/rating/205/",
+      "https://www.shogi.or.jp/player/masataka_goda"
+    ]
+  },
+  "gsdb:9c756c43175da8c059f3785ca8a19a7058a1f15fd986250a01ac7c2db00b0df2": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/149/",
+      "https://shougi.win/rating/97/",
+      "https://www.shogi.or.jp/player/hiroshi_kamiya",
+      "https://www.shogi.or.jp/player/kazuo_ishida"
+    ]
+  },
+  "gsdb:68b3f3de6aa4293ad0ebca3eeb7b6561e78200b89bd901b5a7c385f4e9ec25f8": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/109/",
+      "https://shougi.win/rating/127/",
+      "https://www.shogi.or.jp/player/noboru_tamaru",
+      "https://www.shogi.or.jp/player/torahiko_tanaka"
+    ]
+  },
+  "gsdb:51a88dca9ca05a1e6646ce0e68aaf7ab10a413c410446153d80b49a5a792421a": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/147/",
+      "https://shougi.win/rating/93/",
+      "https://www.shogi.or.jp/player/kiyozumi_kiriyama",
+      "https://www.shogi.or.jp/player/yoshikazu_minami"
+    ]
+  },
+  "gsdb:5d7246c5633f9d9292c8ae15716abb0c2cd8f651aeb1c2311b1652d03c61d909": {
+    "blackRank": "八段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/148/",
+      "https://shougi.win/rating/157/",
+      "https://www.shogi.or.jp/player/keita_inoue",
+      "https://www.shogi.or.jp/player/yasuaki_tsukada"
+    ]
+  },
+  "gsdb:d7b56ba84c39a97be1757f9a302ecb207e8c6589fdfe9546bdd646a6fed3b9ab": {
+    "blackRank": "九段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/162/",
+      "https://shougi.win/rating/77/",
+      "https://www.shogi.or.jp/player/kunio_naitou",
+      "https://www.shogi.or.jp/player/masahiko_urano"
+    ]
+  },
+  "gsdb:0f7d48a32ddb7321bb2ad6658c8915ebcda5823b6b24dab84db7bcfadac02a58": {
+    "blackRank": "八段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/135/",
+      "https://shougi.win/rating/157/",
+      "https://www.shogi.or.jp/player/bungo_fukusaki",
+      "https://www.shogi.or.jp/player/keita_inoue"
+    ]
+  },
+  "gsdb:5464419bc2fc91e71b9e3b201e7a20c9e01cf0c9f278fa50740f62bf04446ead": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/142/",
+      "https://shougi.win/rating/143/",
+      "https://www.shogi.or.jp/player/michio_takahashi",
+      "https://www.shogi.or.jp/player/osamu_nakamura"
+    ]
+  },
+  "gsdb:b8ce7d238125d5b40f6395694a5dfb557d387d4b6e3d336e3462ce4a754b0385": {
+    "blackRank": "八段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/168/",
+      "https://shougi.win/rating/182/",
+      "https://www.shogi.or.jp/player/eisaku_tomioka",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:6623663b4d2ffd72ecb6b5564705e8f7abc786db7fa39dc6b5f7dd03ff5bd2fe": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/113/",
+      "https://shougi.win/rating/131/",
+      "https://www.shogi.or.jp/player/hitoshige_awaji",
+      "https://www.shogi.or.jp/player/koji_tanigawa"
+    ]
+  },
+  "gsdb:86cf348058306eb7076830eec47e0261ee68dd291a0494f4fac7ce36f9ad7bfa": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/115/",
+      "https://shougi.win/rating/220/",
+      "https://www.shogi.or.jp/player/masakazu_kondoh"
+    ]
+  },
+  "gsdb:c78cbec602a245e8438d5c28d3b546f40af62fa8f07fcda066702dbf9148a679": {
+    "blackRank": "四段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/215/",
+      "https://shougi.win/rating/221/",
+      "https://www.shogi.or.jp/player/hirotaka_nozuki",
+      "https://www.shogi.or.jp/player/kiyokazu_katsumata"
+    ]
+  },
+  "gsdb:f045a6ebfe0a8d51c2ec3525b97460a5ecc6420efaad48644efa6ef51aea6e56": {
+    "blackRank": "四段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/102/",
+      "https://shougi.win/rating/222/",
+      "https://www.shogi.or.jp/player/kazuki_kimura"
+    ]
+  },
+  "gsdb:d4dc9fca0ac710b84a371901c0a7f951b60dff7f0d3685af52a354fdb66a671d": {
+    "blackRank": "四段",
+    "whiteRank": "女流五段",
+    "sources": [
+      "https://shougi.win/rating/1019/",
+      "https://shougi.win/rating/216/",
+      "https://www.shogi.or.jp/player/ichiyo_shimizu",
+      "https://www.shogi.or.jp/player/yoshiyuki_matsumoto"
+    ]
+  },
+  "gsdb:bc07eeaa019609f9c8d46e20b99889be82eb020cd8f821153b77a9ea2733b26e": {
+    "blackRank": "六段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/179/",
+      "https://shougi.win/rating/192/",
+      "https://www.shogi.or.jp/player/kenji_kanzaki",
+      "https://www.shogi.or.jp/player/mamoru_hatakeyama"
+    ]
+  },
+  "gsdb:a2f2435c3d7ebee7719d2be70b258778e8aeb211373cbaff86097bfa48a93d6d": {
+    "blackRank": "五段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/164/",
+      "https://shougi.win/rating/176/",
+      "https://www.shogi.or.jp/player/ichiro_hiura",
+      "https://www.shogi.or.jp/player/isao_nakata"
+    ]
+  },
+  "gsdb:a88d0b2d819b057cb498d91afec88c0776a9728b9a47857cf2422e0d184dd461": {
+    "blackRank": "九段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/141/",
+      "https://shougi.win/rating/147/",
+      "https://www.shogi.or.jp/player/kouichi_kodama",
+      "https://www.shogi.or.jp/player/yoshikazu_minami"
+    ]
+  },
+  "gsdb:7b9d7244d4bfa9924c2cf2a7018740069efec84477a9d355d92982532815ea38": {
+    "blackRank": "六段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/194/",
+      "https://shougi.win/rating/198/",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama",
+      "https://www.shogi.or.jp/player/takeshi_fujii"
+    ]
+  },
+  "gsdb:924a3335b4bca455d8f82b78bec31aeb5a04183c0f56c97222c8792caf59ae9b": {
+    "blackRank": "六段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/185/",
+      "https://shougi.win/rating/196/",
+      "https://www.shogi.or.jp/player/manabu_senzaki",
+      "https://www.shogi.or.jp/player/shuji_satoh"
+    ]
+  },
+  "gsdb:8fb42421f66d66eece69495fb5e29b3d2d01bb5a1bcc426682695e79ddabb9dc": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/100/",
+      "https://shougi.win/rating/97/",
+      "https://www.shogi.or.jp/player/kazuo_ishida",
+      "https://www.shogi.or.jp/player/keiji_mori"
+    ]
+  },
+  "gsdb:f372a0aed559c432b87ac83953751f0de1c8966ab533ebad57d2d355eaef45a0": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/114/",
+      "https://shougi.win/rating/96/",
+      "https://www.shogi.or.jp/player/osamu_katsuura",
+      "https://www.shogi.or.jp/player/teruichi_aono"
+    ]
+  },
+  "gsdb:96a930ba901f02590342f77cd745dc09b38008fca677ea53f7e7298250afc492": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/113/",
+      "https://shougi.win/rating/93/",
+      "https://www.shogi.or.jp/player/hitoshige_awaji",
+      "https://www.shogi.or.jp/player/kiyozumi_kiriyama"
+    ]
+  },
+  "gsdb:335d10dc9429beedf4bd2b1eb05c46d5af7f771ede0f2532d6093fbc03f90c37": {
+    "blackRank": "七段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/138/",
+      "https://shougi.win/rating/147/",
+      "https://www.shogi.or.jp/player/kenji_waki",
+      "https://www.shogi.or.jp/player/yoshikazu_minami"
+    ]
+  },
+  "gsdb:237a9c91b038d6cc3440dbd586f6d781b177bcf8ea975b2a780741b2db5a544f": {
+    "blackRank": "八段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/143/",
+      "https://shougi.win/rating/149/",
+      "https://www.shogi.or.jp/player/hiroshi_kamiya",
+      "https://www.shogi.or.jp/player/osamu_nakamura"
+    ]
+  },
+  "gsdb:944a5b1c2c2a76bf51629f7021033e7542724a9e78bfecfbdd938eddadc6fb9e": {
+    "blackRank": "七段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/128/",
+      "https://shougi.win/rating/77/",
+      "https://www.shogi.or.jp/player/kazuo_azuma",
+      "https://www.shogi.or.jp/player/kunio_naitou"
+    ]
+  },
+  "gsdb:721afdf1b63bb6a7325f42ce405ff69dd24c53cb4df38d2f022245e6b301091b": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/195/",
+      "https://shougi.win/rating/64/",
+      "https://www.shogi.or.jp/player/hifumi_katoh",
+      "https://www.shogi.or.jp/player/masataka_goda"
+    ]
+  },
+  "gsdb:a4425669cbd006170f939b84fa4553db2a4e5c1dbc356cc5e77c7d82f9324e51": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/180/",
+      "https://shougi.win/rating/66/",
+      "https://www.shogi.or.jp/player/michio_ariyoshi",
+      "https://www.shogi.or.jp/player/satoshi_murayama"
+    ]
+  },
+  "gsdb:ab9da1696c0b32b107ed106a00a9a90ae8a5a1bc56dc3ad042eb95f348752c28": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/113/",
+      "https://shougi.win/rating/180/",
+      "https://www.shogi.or.jp/player/hitoshige_awaji",
+      "https://www.shogi.or.jp/player/satoshi_murayama"
+    ]
+  },
+  "gsdb:e8e33ea35dded69a550495319ed27a5203aeb306ae021df3f86cc009c0e3a38d": {
+    "blackRank": "六段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/161/",
+      "https://shougi.win/rating/198/",
+      "https://www.shogi.or.jp/player/takeshi_fujii",
+      "https://www.shogi.or.jp/player/taku_morishita"
+    ]
+  },
+  "gsdb:6df691c15ceed8fdefc2778b3e77ecf330b968f42511c73a16bd1efa1fc05bff": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/183/",
+      "https://shougi.win/rating/77/",
+      "https://www.shogi.or.jp/player/kunio_naitou",
+      "https://www.shogi.or.jp/player/toshiyuki_moriuchi"
+    ]
+  },
+  "gsdb:53b63554ec92593d59ba162c7cad0671114c700bf253c151430f612193e5de84": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/175/",
+      "https://shougi.win/rating/180/",
+      "https://www.shogi.or.jp/player/satoshi_murayama",
+      "https://www.shogi.or.jp/player/yoshiharu_habu"
+    ]
+  },
+  "gsdb:a5e4089e15134ff2dfc56c3b63825f97f6f83d9b2ec2569bae867169047bc4bd": {
+    "blackRank": "六段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/151/",
+      "https://shougi.win/rating/162/",
+      "https://www.shogi.or.jp/player/keiji_nishikawa",
+      "https://www.shogi.or.jp/player/masahiko_urano"
+    ]
+  },
+  "gsdb:3fd95b61a5e5b2cd8e93d19858823de674590c21565b34aef528438092c4b875": {
+    "blackRank": "五段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/142/",
+      "https://shougi.win/rating/199/",
+      "https://www.shogi.or.jp/player/michio_takahashi",
+      "https://www.shogi.or.jp/player/shingo_hirafuji"
+    ]
+  },
+  "gsdb:cd295d21674cffe8d135ce8c13c30fc989635e16a4aee550ec14bd5d4f41aa77": {
+    "blackRank": "七段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/131/",
+      "https://shougi.win/rating/189/",
+      "https://www.shogi.or.jp/player/koji_tanigawa",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:54dfa0f3b6db612ad23c57945e8aec92bd682bacabf80be7b3a9684f58abc803": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/127/",
+      "https://shougi.win/rating/92/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/torahiko_tanaka"
+    ]
+  },
+  "gsdb:575e60e4f111acea9c292393fa9d27324f89e09d6d62568091d93f5d1d22d715": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/127/",
+      "https://shougi.win/rating/175/",
+      "https://www.shogi.or.jp/player/torahiko_tanaka",
+      "https://www.shogi.or.jp/player/yoshiharu_habu"
+    ]
+  },
+  "gsdb:b01f6633895b707dfc30eb1a04b799ea163f8303a55446ee0d5083be91812ff7": {
+    "blackRank": "九段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/142/",
+      "https://shougi.win/rating/189/",
+      "https://www.shogi.or.jp/player/michio_takahashi",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:cf81f7c6da356cbb863f4bb7c0d152b9320fc2325079f5bcf8e2f558ba2bb8f7": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/183/",
+      "https://shougi.win/rating/85/",
+      "https://www.shogi.or.jp/player/kunio_yonenaga",
+      "https://www.shogi.or.jp/player/toshiyuki_moriuchi"
+    ]
+  },
+  "gsdb:d0767947a3d6c7fd521f111309e4b99b0f62f617e7123353bc17145830516bdf": {
+    "blackRank": "七段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/157/",
+      "https://shougi.win/rating/171/",
+      "https://www.shogi.or.jp/player/keita_inoue",
+      "https://www.shogi.or.jp/player/takashi_abe"
+    ]
+  },
+  "gsdb:3df400b2565ccfaf53a9a81801efb46eab5f696ae149ede4dbc50580820cb404": {
+    "blackRank": "九段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/131/",
+      "https://shougi.win/rating/199/",
+      "https://www.shogi.or.jp/player/koji_tanigawa",
+      "https://www.shogi.or.jp/player/shingo_hirafuji"
+    ]
+  },
+  "gsdb:9b3046374a29747cc79220d6f8f5f30d5a5ad309c85ace9f1c1eb0920ce9913e": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/180/",
+      "https://shougi.win/rating/92/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/satoshi_murayama"
+    ]
+  },
+  "gsdb:810a19d8abb981549b323ee4ba6e87891519773b6b8a38838bc080441b40fd4c": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/175/",
+      "https://shougi.win/rating/92/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yoshiharu_habu"
+    ]
+  },
+  "gsdb:b2cbf1d4d58ca1ffdb440afea174c16b03ae8d33c62d65c3901a6b97a7feaff0": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/131/",
+      "https://shougi.win/rating/142/",
+      "https://www.shogi.or.jp/player/koji_tanigawa",
+      "https://www.shogi.or.jp/player/michio_takahashi"
+    ]
+  },
+  "gsdb:93c7f3b22136cf20dff7e21da656787c339733ff6f6dda35ef4d3bbdbafa82d2": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/77/",
+      "https://shougi.win/rating/85/",
+      "https://www.shogi.or.jp/player/kunio_naitou",
+      "https://www.shogi.or.jp/player/kunio_yonenaga"
+    ]
+  },
+  "gsdb:30abcfbb40ade5ce7703becb36f067fcadb4dc5c59864855cecb539a0855857f": {
+    "blackRank": "六段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/161/",
+      "https://shougi.win/rating/195/",
+      "https://www.shogi.or.jp/player/masataka_goda",
+      "https://www.shogi.or.jp/player/taku_morishita"
+    ]
+  },
+  "gsdb:1898df8f65768a2a1a54c49d4f06866b44af518ee95aa49032b0cf21469cec31": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/175/",
+      "https://shougi.win/rating/183/",
+      "https://www.shogi.or.jp/player/toshiyuki_moriuchi",
+      "https://www.shogi.or.jp/player/yoshiharu_habu"
+    ]
+  },
+  "gsdb:87a4f8b3b3c7f5bdd3ce19da9a07e800d6fcfeed9b2b633223036837532b9c97": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/131/",
+      "https://shougi.win/rating/195/",
+      "https://www.shogi.or.jp/player/koji_tanigawa",
+      "https://www.shogi.or.jp/player/masataka_goda"
+    ]
+  },
+  "gsdb:5b27ecd0989b9321625556df0ca41669116e8d8b3730eeced9cd21a388f0941c": {
+    "blackRank": "四段",
+    "whiteRank": "奨励会三段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/rating/219/",
+      "https://shougi.win/rating/243/",
+      "https://www.shogi.or.jp/player/makoto_chuza",
+      "https://www.shogi.or.jp/player/takehiro_ohira"
+    ]
+  },
+  "gsdb:84307a2b62df0e489698d04a7d055fe2cffdd2e032acc4917433832ef343ccd6": {
+    "blackRank": "七段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/189/",
+      "https://shougi.win/rating/85/",
+      "https://www.shogi.or.jp/player/kunio_yonenaga",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:2c2954cabbe488f1ecebe2e344003e57b1e32b0fa274626e004a6328249941c6": {
+    "blackRank": "六段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/183/",
+      "https://shougi.win/rating/195/",
+      "https://www.shogi.or.jp/player/masataka_goda",
+      "https://www.shogi.or.jp/player/toshiyuki_moriuchi"
+    ]
+  },
+  "gsdb:3c3cc9f00632ee6e98fb7b8f74cde24a62fe69acdf23d6c383a83ccf18bda087": {
+    "blackRank": "九段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/189/",
+      "https://shougi.win/rating/92/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:ddac7e39ef8bb8f16ee0c50973c93c7148d44d8d5645f318eac6867571fc8248": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/189/",
+      "https://shougi.win/rating/195/",
+      "https://www.shogi.or.jp/player/masataka_goda",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:999715c4efbde36efce5e0bbbcd10fb277c72cf607db403931f42913c1baf352": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/142/",
+      "https://shougi.win/rating/64/",
+      "https://www.shogi.or.jp/player/hifumi_katoh",
+      "https://www.shogi.or.jp/player/michio_takahashi"
+    ]
+  },
+  "gsdb:bd850ecf748afc137c3f4c086641cf6d78293153a5fccb2208b3e4b71685e5c1": {
+    "blackRank": "八段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/146/",
+      "https://shougi.win/rating/182/",
+      "https://www.shogi.or.jp/player/akira_shima",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:df05dc05c2c76ae72df80650eaef9360a26a33e1a258e68db4861b5eb39fbe8f": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/157/",
+      "https://shougi.win/rating/64/",
+      "https://www.shogi.or.jp/player/hifumi_katoh",
+      "https://www.shogi.or.jp/player/keita_inoue"
+    ]
+  },
+  "gsdb:72f6efaf60e4c8306cfc5b0cb1ef8e27272d29f50f402c0ed02bb16e44a2d67a": {
+    "blackRank": "九段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/171/",
+      "https://shougi.win/rating/66/",
+      "https://www.shogi.or.jp/player/michio_ariyoshi",
+      "https://www.shogi.or.jp/player/takashi_abe"
+    ]
+  },
+  "gsdb:861f68b0d1633f80a08b6470de1744c25ef02d20342b985fea4d8caca55b17bd": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/146/",
+      "https://shougi.win/rating/85/",
+      "https://www.shogi.or.jp/player/akira_shima",
+      "https://www.shogi.or.jp/player/kunio_yonenaga"
+    ]
+  },
+  "gsdb:6159019d24c7097159273183fcac7f5792a1cfdd0f62fcb8e6bffe4451b38889": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/183/",
+      "https://shougi.win/rating/92/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/toshiyuki_moriuchi"
+    ]
+  },
+  "gsdb:4383a89fb5fada6be33465e45fbec413cc15c2188d9990ea283bc442bccb32bc": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/142/",
+      "https://shougi.win/rating/146/",
+      "https://www.shogi.or.jp/player/akira_shima",
+      "https://www.shogi.or.jp/player/michio_takahashi"
+    ]
+  },
+  "gsdb:7362d4bd4ca94e38ad7f792f98cdfd69d20094e465ce9b01c71155d7b6c6839f": {
+    "blackRank": "四段",
+    "whiteRank": "女流五段",
+    "sources": [
+      "https://shougi.win/rating/1019/",
+      "https://shougi.win/rating/219/",
+      "https://www.shogi.or.jp/player/ichiyo_shimizu",
+      "https://www.shogi.or.jp/player/makoto_chuza"
+    ]
+  },
+  "gsdb:00588a2c16e1794e3c6ac55f70c7cc3f779396994fe315b14cd471093aacfacd": {
+    "blackRank": "五段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/176/",
+      "https://shougi.win/rating/204/",
+      "https://www.shogi.or.jp/player/hiroyuki_miura",
+      "https://www.shogi.or.jp/player/isao_nakata"
+    ]
+  },
+  "gsdb:f864e015fdb73dd93f217aca0865d56583f4bfac44780723e1937a7c014cee24": {
+    "blackRank": "七段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/85/",
+      "https://shougi.win/rating/90/",
+      "https://www.shogi.or.jp/player/kunio_yonenaga"
+    ]
+  },
+  "gsdb:5c29aec969e1f34e70e3e3065496b64a58c497eb82f98b43c5c8c58254a7ef05": {
+    "blackRank": "九段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/203/",
+      "https://shougi.win/rating/92/",
+      "https://www.shogi.or.jp/player/hiroki_iizuka",
+      "https://www.shogi.or.jp/player/makoto_nakahara"
+    ]
+  },
+  "gsdb:facc6aa1bc4a261cd866fc7681bcc5e55fb5574e8a5788c3d124674de28905c9": {
+    "blackRank": "五段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/183/",
+      "https://shougi.win/rating/207/",
+      "https://www.shogi.or.jp/player/toshiaki_kubo",
+      "https://www.shogi.or.jp/player/toshiyuki_moriuchi"
+    ]
+  },
+  "gsdb:159d92cee7e80ce5cab2f2828f780fbecbca372132c926bc54db53e660d8091f": {
+    "blackRank": "九段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/184/",
+      "https://shougi.win/rating/64/",
+      "https://www.shogi.or.jp/player/daisuke_nakagawa",
+      "https://www.shogi.or.jp/player/hifumi_katoh"
+    ]
+  },
+  "gsdb:085931c3d5783f5767cfcb208fbea9da72a0c6b3224c765cb61f61aa7a4f01ce": {
+    "blackRank": "九段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/134/",
+      "https://shougi.win/rating/85/",
+      "https://www.shogi.or.jp/player/kunio_yonenaga",
+      "https://www.shogi.or.jp/player/shuuichi_ono"
+    ]
+  },
+  "gsdb:6afbd3d247f1aeaf7e84577f30963807104c8d9d7abe950795e894b71ef1b792": {
+    "blackRank": "六段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/179/",
+      "https://shougi.win/rating/193/",
+      "https://www.shogi.or.jp/player/kenji_kanzaki",
+      "https://www.shogi.or.jp/player/naruyuki_hatakeyama"
+    ]
+  },
+  "gsdb:4bf552de953e79a78b43bcee85711d03a914107fced35d8c8403afaba84d04eb": {
+    "blackRank": "六段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/198/",
+      "https://shougi.win/rating/204/",
+      "https://www.shogi.or.jp/player/hiroyuki_miura",
+      "https://www.shogi.or.jp/player/takeshi_fujii"
+    ]
+  },
+  "gsdb:413a393a918d518ecbb3e1f6fbf4644b5cb19a22ab8a3c16e909a44c3ef8452e": {
+    "blackRank": "八段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/143/",
+      "https://shougi.win/rating/184/",
+      "https://www.shogi.or.jp/player/daisuke_nakagawa",
+      "https://www.shogi.or.jp/player/osamu_nakamura"
+    ]
+  },
+  "gsdb:d51ea2f3ae6c1ece55f280ca093a0b8cd5bbf607ed3a289d9f088f757e21b5b4": {
+    "blackRank": "四段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/114/",
+      "https://shougi.win/rating/209/",
+      "https://www.shogi.or.jp/player/hiroshi_okazaki",
+      "https://www.shogi.or.jp/player/teruichi_aono"
+    ]
+  },
+  "gsdb:4f30a2690dea714fa4e865c32ed7360b35c90f3323b41af9432acd5f379605dc": {
+    "blackRank": "六段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/138/",
+      "https://shougi.win/rating/171/",
+      "https://www.shogi.or.jp/player/kenji_waki",
+      "https://www.shogi.or.jp/player/takashi_abe"
+    ]
+  },
+  "gsdb:861dfb8a48a69a7aa329d668c473afe3d331c3812f9633d7a5db4668ef21ac01": {
+    "blackRank": "八段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/106/",
+      "https://shougi.win/rating/146/",
+      "https://www.shogi.or.jp/player/akira_shima",
+      "https://www.shogi.or.jp/player/yoshinori_satou"
+    ]
+  },
+  "gsdb:a8145c2ed36001616a4b2ecc5c6379f5ddd52e8dd4398d349494ed4f105b6937": {
+    "blackRank": "八段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/148/",
+      "https://shougi.win/rating/208/",
+      "https://www.shogi.or.jp/player/hisashi_namekata",
+      "https://www.shogi.or.jp/player/yasuaki_tsukada"
+    ]
+  },
+  "gsdb:d167473d910eaa64b5620ae927854f80f41b7dc9bd305c0d7e031ea95ab1384b": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/134/",
+      "https://shougi.win/rating/194/",
+      "https://www.shogi.or.jp/player/shuuichi_ono",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama"
+    ]
+  },
+  "gsdb:30c0905209f24b82abdea05af7f67830ff819ddbe1ce162f0c0f985dfad34a99": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/106/",
+      "https://shougi.win/rating/193/",
+      "https://www.shogi.or.jp/player/naruyuki_hatakeyama",
+      "https://www.shogi.or.jp/player/yoshinori_satou"
+    ]
+  },
+  "gsdb:da76508f03ba560a6bf0ca7dc33c7c6d7e38a9cd2968b76c7916bdf9e31d98f6": {
+    "blackRank": "八段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/kisen/oui/1997/",
+      "https://www.shogi.or.jp/player/osamu_nakamura",
+      "https://www.shogi.or.jp/player/takeshi_fujii"
+    ]
+  },
+  "gsdb:8d198d8c11c1e131f25b0a7350e875863fc0a2b32bb15e94ed1574360fb59a08": {
+    "blackRank": "六段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/198/",
+      "https://shougi.win/rating/201/",
+      "https://www.shogi.or.jp/player/koichi_fukaura",
+      "https://www.shogi.or.jp/player/takeshi_fujii"
+    ]
+  },
+  "gsdb:99ca68ef0b914c0484bbe3a6248986fdb1edeaa78abc26430d13fbfaa8ba9a54": {
+    "blackRank": "六段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/193/",
+      "https://shougi.win/rating/195/",
+      "https://www.shogi.or.jp/player/masataka_goda",
+      "https://www.shogi.or.jp/player/naruyuki_hatakeyama"
+    ]
+  },
+  "gsdb:4ae23b23b243284c630ce7a52846fdd2d4bd0ae99d899e92a42f3495bb1f9c71": {
+    "blackRank": "八段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/134/",
+      "https://shougi.win/rating/161/",
+      "https://www.shogi.or.jp/player/shuuichi_ono",
+      "https://www.shogi.or.jp/player/taku_morishita"
+    ]
+  },
+  "gsdb:c55fc2c44ae43c954988c4c008f01a42e08069988c275d2484914d0bfc9e79e6": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/106/",
+      "https://shougi.win/rating/195/",
+      "https://www.shogi.or.jp/player/masataka_goda",
+      "https://www.shogi.or.jp/player/yoshinori_satou"
+    ]
+  },
+  "gsdb:c30c22b317ec96557ebce1e6c1ce351a611d17696f759d306e7ba69876ac62f0": {
+    "blackRank": "六段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/171/",
+      "https://shougi.win/rating/182/",
+      "https://www.shogi.or.jp/player/takashi_abe",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:ec5277489c62d6604b4064c83281e02f02b53168e1fd2800d2c0c996110c7c67": {
+    "blackRank": "八段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/161/",
+      "https://shougi.win/rating/194/",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama",
+      "https://www.shogi.or.jp/player/taku_morishita"
+    ]
+  },
+  "gsdb:2716eec6a7ea77edb3affab80b0e34a79500fd0ec35f33508597711e9e570dfc": {
+    "blackRank": "八段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/143/",
+      "https://shougi.win/rating/201/",
+      "https://www.shogi.or.jp/player/koichi_fukaura",
+      "https://www.shogi.or.jp/player/osamu_nakamura"
+    ]
+  },
+  "gsdb:e86a6921fa303f083ee8faa0410ea4964723c83ab78ba94e44a295ab56a796eb": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/134/",
+      "https://shougi.win/rating/195/",
+      "https://www.shogi.or.jp/player/masataka_goda",
+      "https://www.shogi.or.jp/player/shuuichi_ono"
+    ]
+  },
+  "gsdb:ec122b65d9bcd729fafa1e248b00bc0c215d85c3e22c23b39ec307643a0823f2": {
+    "blackRank": "六段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/182/",
+      "https://shougi.win/rating/195/",
+      "https://www.shogi.or.jp/player/masataka_goda",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:3bd02cd7372253e508ecdb14813efd8753c344e2e60d067044716fbfb968b6f4": {
+    "blackRank": "七段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/116/",
+      "https://shougi.win/rating/192/",
+      "https://www.shogi.or.jp/player/mamoru_hatakeyama",
+      "https://www.shogi.or.jp/player/yuji_maeda"
+    ]
+  },
+  "gsdb:7927b54c71461315f6f96cb44f0632c137faca768a6df081493c4cfabda9839a": {
+    "blackRank": "五段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/136/",
+      "https://shougi.win/rating/200/",
+      "https://www.shogi.or.jp/player/takahiro_toyokawa",
+      "https://www.shogi.or.jp/player/teruhiko_suzuki"
+    ]
+  },
+  "gsdb:ebff550d54004f8471f8fb9416b81f9624c28a24878f223d2c2e6de9b3a22dc8": {
+    "blackRank": "七段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/157/",
+      "https://shougi.win/rating/199/",
+      "https://www.shogi.or.jp/player/keita_inoue",
+      "https://www.shogi.or.jp/player/shingo_hirafuji"
+    ]
+  },
+  "gsdb:8e58563e52518d91b2a937cdfea26713379ff548efdd3cad8dac630f1cbd57c0": {
+    "blackRank": "六段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/104/",
+      "https://shougi.win/rating/129/",
+      "https://www.shogi.or.jp/player/kaishu_tanaka",
+      "https://www.shogi.or.jp/player/shoudou_nakada"
+    ]
+  },
+  "gsdb:f60c6cf00203082d53472c31d8e1e64df941cef253729229a0b871e70967ba6c": {
+    "blackRank": "四段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/207/",
+      "https://shougi.win/rating/216/",
+      "https://www.shogi.or.jp/player/toshiaki_kubo",
+      "https://www.shogi.or.jp/player/yoshiyuki_matsumoto"
+    ]
+  },
+  "gsdb:2cc9e2ea9c0812111c7d7216eacb7a1c8e5cc5049891a38ced81c316e5f74fa1": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/179/",
+      "https://shougi.win/rating/93/",
+      "https://www.shogi.or.jp/player/kenji_kanzaki",
+      "https://www.shogi.or.jp/player/kiyozumi_kiriyama"
+    ]
+  },
+  "gsdb:433a5bee95ee7cb41c0f6f2de59a835460aaf3384ead72011cfc184e18b1d0c8": {
+    "blackRank": "六段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/132/",
+      "https://shougi.win/rating/213/",
+      "https://www.shogi.or.jp/player/daisuke_suzuki",
+      "https://www.shogi.or.jp/player/ryuuichi_matsuura"
+    ]
+  },
+  "gsdb:0a2297e53c19139bb51f9ebac8192db6350cebde17e9b03e3479d76c4c755790": {
+    "blackRank": "五段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/176/",
+      "https://shougi.win/rating/97/",
+      "https://www.shogi.or.jp/player/isao_nakata",
+      "https://www.shogi.or.jp/player/kazuo_ishida"
+    ]
+  },
+  "gsdb:74bcf3e27d4732d77aa3f6dab4322d32f9d360a1e72c92687cbe8081f69e950a": {
+    "blackRank": "八段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/135/",
+      "https://shougi.win/rating/190/",
+      "https://www.shogi.or.jp/player/bungo_fukusaki",
+      "https://www.shogi.or.jp/player/naoya_fujiwara"
+    ]
+  },
+  "gsdb:4952425258ba681c75dd5c78b5d0d4ab0e6d99105d5186c89431942d212cf771": {
+    "blackRank": "八段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/148/",
+      "https://shougi.win/rating/208/",
+      "https://www.shogi.or.jp/player/hisashi_namekata",
+      "https://www.shogi.or.jp/player/yasuaki_tsukada"
+    ]
+  },
+  "gsdb:32ddb5764ab250c9837bfcbd912637a9242924d870e68f24dd1631d3a612a1a2": {
+    "blackRank": "六段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/195/",
+      "https://shougi.win/rating/218/",
+      "https://www.shogi.or.jp/player/kazushiza_horiguchi",
+      "https://www.shogi.or.jp/player/masataka_goda"
+    ]
+  },
+  "gsdb:574262d635c4845e26829378cbe3e80f6c3e945c13533a0f9588db09dbba0066": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/127/",
+      "https://shougi.win/rating/184/",
+      "https://www.shogi.or.jp/player/daisuke_nakagawa",
+      "https://www.shogi.or.jp/player/torahiko_tanaka"
+    ]
+  },
+  "gsdb:e7af67bedbeabecbd140957ed3ce14e2207b6df2ea63cf6903d8d4ab543e410c": {
+    "blackRank": "五段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/171/",
+      "https://shougi.win/rating/192/",
+      "https://www.shogi.or.jp/player/mamoru_hatakeyama",
+      "https://www.shogi.or.jp/player/takashi_abe"
+    ]
+  },
+  "gsdb:98b1e7dbc3cd1d84758aad2da5427bbb71e81d0d9e2237bd2b81462613af6ce2": {
+    "blackRank": "五段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/201/",
+      "https://shougi.win/rating/207/",
+      "https://www.shogi.or.jp/player/koichi_fukaura",
+      "https://www.shogi.or.jp/player/toshiaki_kubo"
+    ]
+  },
+  "gsdb:ba6e29af4f930f8616d011cd4a85fe823b40bd2145839b88f2bb0b9860322058": {
+    "blackRank": "六段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/164/",
+      "https://shougi.win/rating/220/",
+      "https://www.shogi.or.jp/player/ichiro_hiura",
+      "https://www.shogi.or.jp/player/masakazu_kondoh"
+    ]
+  },
+  "gsdb:8d8476056a76b7da4ef1ab03dc92bcf196e74a63de7037904332f6a5fb82d486": {
+    "blackRank": "六段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/155/",
+      "https://shougi.win/rating/184/",
+      "https://www.shogi.or.jp/player/daisuke_nakagawa",
+      "https://www.shogi.or.jp/player/yaichio_oono"
+    ]
+  },
+  "gsdb:12d141374e31fb27aa141f5ba4ff85d26c5faf7ffedc57d20786951178e6af4d": {
+    "blackRank": "五段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/196/",
+      "https://shougi.win/rating/202/",
+      "https://www.shogi.or.jp/player/keiichi_sanada",
+      "https://www.shogi.or.jp/player/shuji_satoh"
+    ]
+  },
+  "gsdb:217fff2c006decdabb98fcbd014e1a85a94e7617b4799189601bd21b7757d9c3": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/168/",
+      "https://shougi.win/rating/195/",
+      "https://www.shogi.or.jp/player/eisaku_tomioka",
+      "https://www.shogi.or.jp/player/masataka_goda"
+    ]
+  },
+  "gsdb:ffe3d63d558eba1ab045b9401243113aa3543879f78f6c33ed96a7b915398643": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/135/",
+      "https://shougi.win/rating/77/",
+      "https://www.shogi.or.jp/player/bungo_fukusaki",
+      "https://www.shogi.or.jp/player/kunio_naitou"
+    ]
+  },
+  "gsdb:21373ca3437943c7aa5309126135e9c99ed13210baa203f7b4c44c376a1c0efb": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/143/",
+      "https://shougi.win/rating/85/",
+      "https://www.shogi.or.jp/player/kunio_yonenaga",
+      "https://www.shogi.or.jp/player/osamu_nakamura"
+    ]
+  },
+  "gsdb:83e71e8c11bc8eed6fc456d7baf59722dc3b39b8a331afb595287b17200d2d42": {
+    "blackRank": "八段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/146/",
+      "https://shougi.win/rating/198/",
+      "https://www.shogi.or.jp/player/akira_shima",
+      "https://www.shogi.or.jp/player/takeshi_fujii"
+    ]
+  },
+  "gsdb:908871e175512c3d42f6307358ee5804486030204d4d1d1205722ea0e6756c0b": {
+    "blackRank": "五段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/198/",
+      "https://shougi.win/rating/207/",
+      "https://www.shogi.or.jp/player/takeshi_fujii",
+      "https://www.shogi.or.jp/player/toshiaki_kubo"
+    ]
+  },
+  "gsdb:575998383d4583a860916ef315c6a6da62c8a4a27457482213b59b3933f29da5": {
+    "blackRank": "六段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/143/",
+      "https://shougi.win/rating/194/",
+      "https://www.shogi.or.jp/player/osamu_nakamura",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama"
+    ]
+  },
+  "gsdb:5ee5870f113c7492fd37628298aec247f1ffc9e0dbc19365a5e3563666eed966": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/142/",
+      "https://shougi.win/rating/164/",
+      "https://www.shogi.or.jp/player/ichiro_hiura",
+      "https://www.shogi.or.jp/player/michio_takahashi"
+    ]
+  },
+  "gsdb:5039e8f5c167db0024ce7c67c86684ce4d98db098d502dc473a7ceb2e4ba0a25": {
+    "blackRank": "七段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/146/",
+      "https://shougi.win/rating/168/",
+      "https://www.shogi.or.jp/player/akira_shima",
+      "https://www.shogi.or.jp/player/eisaku_tomioka"
+    ]
+  },
+  "gsdb:cd9fd9c2a54664daed9f127240fb264ad7d83aeb222f25da6c17f4d944f9c5b5": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/171/",
+      "https://shougi.win/rating/184/",
+      "https://www.shogi.or.jp/player/daisuke_nakagawa",
+      "https://www.shogi.or.jp/player/takashi_abe"
+    ]
+  },
+  "gsdb:d2ee3fbcc6d7cbcc63a3d3bbec1c689328f155ea1bbf5fba6262071b63950532": {
+    "blackRank": "六段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/164/",
+      "https://shougi.win/rating/218/",
+      "https://www.shogi.or.jp/player/ichiro_hiura",
+      "https://www.shogi.or.jp/player/kazushiza_horiguchi"
+    ]
+  },
+  "gsdb:d135c5d67bfaf1dcc396712db71a12f8f8bb57d7e940b482027de1e870d700a1": {
+    "blackRank": "八段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/182/",
+      "https://shougi.win/rating/198/",
+      "https://www.shogi.or.jp/player/takeshi_fujii",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:92051328c558ba8ed7b95485a5111d03ea525a2dc19af61bb79a5e63ea81b532": {
+    "blackRank": "六段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/180/",
+      "https://shougi.win/rating/194/",
+      "https://www.shogi.or.jp/player/satoshi_murayama",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama"
+    ]
+  },
+  "gsdb:8e0cfd1502f45c3152966fe6561df5e52e11cc02d983cb93e1d396e0c5c3988d": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/142/",
+      "https://shougi.win/rating/198/",
+      "https://www.shogi.or.jp/player/michio_takahashi",
+      "https://www.shogi.or.jp/player/takeshi_fujii"
+    ]
+  },
+  "gsdb:1fc45a06509217515cd389ed401ac678e3897fdccba48a16dfa02731eaa4b8ac": {
+    "blackRank": "八段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/180/",
+      "https://shougi.win/rating/198/",
+      "https://www.shogi.or.jp/player/satoshi_murayama",
+      "https://www.shogi.or.jp/player/takeshi_fujii"
+    ]
+  },
+  "gsdb:0fffdda67315343a947801190b5fd8fd54161e4619789ab0357a39cd4f93cc7c": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/131/",
+      "https://shougi.win/rating/92/",
+      "https://www.shogi.or.jp/player/koji_tanigawa",
+      "https://www.shogi.or.jp/player/makoto_nakahara"
+    ]
+  },
+  "gsdb:36d23b38525db1dab96dd0c49044ee3d2325a7bc1e579af6d84330e43b5207df": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/161/",
+      "https://shougi.win/rating/92/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/taku_morishita"
+    ]
+  },
+  "gsdb:dfa08f70e13bb89d65504587f68d697478929b7ffa2e671ca5c66d292ebc31a7": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/131/",
+      "https://shougi.win/rating/198/",
+      "https://www.shogi.or.jp/player/koji_tanigawa",
+      "https://www.shogi.or.jp/player/takeshi_fujii"
+    ]
+  },
+  "gsdb:79d090a9e86747a76d94927284209057753a2bc5931645cfaabf49786b6ba9f3": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/kisen/osho/1996/",
+      "https://www.shogi.or.jp/player/koji_tanigawa",
+      "https://www.shogi.or.jp/player/satoshi_murayama"
+    ]
+  },
+  "gsdb:d72350ec9fa82df4129873553e7708f355cc6bc02cfa1664d38b081d6de59566": {
+    "blackRank": "九段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/131/",
+      "https://shougi.win/rating/194/",
+      "https://www.shogi.or.jp/player/koji_tanigawa",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama"
+    ]
+  },
+  "gsdb:79f2678158a6a5dac3c06586bac4153b6da6e949683a1b6f8891980ac6a988de": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/131/",
+      "https://shougi.win/rating/142/",
+      "https://www.shogi.or.jp/player/koji_tanigawa",
+      "https://www.shogi.or.jp/player/michio_takahashi"
+    ]
+  },
+  "gsdb:bffdbcc3b5655ab80de885254dfc72662f94019414f3baa3eb7a0d7188248b8c": {
+    "blackRank": "八段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/180/",
+      "https://shougi.win/rating/183/",
+      "https://www.shogi.or.jp/player/satoshi_murayama",
+      "https://www.shogi.or.jp/player/toshiyuki_moriuchi"
+    ]
+  },
+  "gsdb:cbff67c55aa2770e71d30987697e5e61cc64817b7894a96ab4147850e913366a": {
+    "blackRank": "六段",
+    "whiteRank": "女流五段",
+    "sources": [
+      "https://shougi.win/rating/1019/",
+      "https://shougi.win/rating/137/",
+      "https://www.shogi.or.jp/player/ichiyo_shimizu",
+      "https://www.shogi.or.jp/player/katsumi_mushano"
+    ]
+  },
+  "gsdb:cec91bc965b1c23b7b8fe2b68d81704cde31e3405b8e1f32b49a1318e5224d73": {
+    "blackRank": "六段",
+    "whiteRank": "女流五段",
+    "sources": [
+      "https://shogititle.nobody.jp/joryu_list.html",
+      "https://shougi.win/rating/1017/",
+      "https://shougi.win/rating/119/",
+      "https://www.shogi.or.jp/player/tsuneo_kikuchi"
+    ]
+  },
+  "gsdb:ce46040f0978f7c8fd95b5051cc774a52ca4bd9c24a24538fba318538bdf4607": {
+    "blackRank": "八段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/191/",
+      "https://shougi.win/rating/87/",
+      "https://www.shogi.or.jp/player/kazuyoshi_nishimura",
+      "https://www.shogi.or.jp/player/shohei_takada"
+    ]
+  },
+  "gsdb:98a6a0c008a1ab32e1d69eb3c5156c0a58a3cd6631f73f9a6ae4e89001842bb3": {
+    "blackRank": "四段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/207/",
+      "https://shougi.win/rating/213/",
+      "https://www.shogi.or.jp/player/daisuke_suzuki",
+      "https://www.shogi.or.jp/player/toshiaki_kubo"
+    ]
+  },
+  "gsdb:0ac5a4fce3f821297766b0d0647bb255d09fb8c494b7acb8b6bf5da6e4f539a7": {
+    "blackRank": "七段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/176/",
+      "https://shougi.win/rating/189/",
+      "https://www.shogi.or.jp/player/isao_nakata",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:4eb579a8299ca25130062a21fefe15f8ee6e045682396ccabe67685d42d542fd": {
+    "blackRank": "八段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/161/",
+      "https://shougi.win/rating/189/",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki",
+      "https://www.shogi.or.jp/player/taku_morishita"
+    ]
+  },
+  "gsdb:360ad61f00f5aed7ab2f979068d6fcd8052e2d95dcfd6ccadce21da9abc1cbd1": {
+    "blackRank": "六段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/rating/164/",
+      "https://shougi.win/rating/187/",
+      "https://www.shogi.or.jp/player/ichiro_hiura"
+    ],
+    "whiteRank": "五段"
+  },
+  "gsdb:c8c014fee83ba0d4136d2515d57bd32d0f4912c0e40c748b19d149efc10baf98": {
+    "blackRank": "九段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/141/",
+      "https://shougi.win/rating/66/",
+      "https://www.shogi.or.jp/player/kouichi_kodama",
+      "https://www.shogi.or.jp/player/michio_ariyoshi"
+    ]
+  },
+  "gsdb:f17a72f46b878d1b18c36a218a701875ae496506200076ea506434d74c27437c": {
+    "blackRank": "八段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/148/",
+      "https://shougi.win/rating/189/",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki",
+      "https://www.shogi.or.jp/player/yasuaki_tsukada"
+    ]
+  },
+  "gsdb:154c84959388842367d3e9290d56266d0024a55000edcca48b9b926248c73633": {
+    "blackRank": "六段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/144/",
+      "https://shougi.win/rating/198/",
+      "https://www.shogi.or.jp/player/masaki_izumi",
+      "https://www.shogi.or.jp/player/takeshi_fujii"
+    ]
+  },
+  "gsdb:63c634b9c25a02cbc3fe187a39704d16c51d4826c372994ee2678058d82cc63b": {
+    "blackRank": "九段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/195/",
+      "https://shougi.win/rating/85/",
+      "https://www.shogi.or.jp/player/kunio_yonenaga",
+      "https://www.shogi.or.jp/player/masataka_goda"
+    ]
+  },
+  "gsdb:74202f0389cfaa2b415881e952f2b29bf4b1bc1a28741bd74cd5cfe3deb80b66": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/92/",
+      "https://shougi.win/rating/96/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/osamu_katsuura"
+    ]
+  },
+  "gsdb:47a5710a2fe49d121491f9a04aab89fb2541802008ee9c52fee0d9c3e6b38fb3": {
+    "blackRank": "九段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/138/",
+      "https://shougi.win/rating/147/",
+      "https://www.shogi.or.jp/player/kenji_waki",
+      "https://www.shogi.or.jp/player/yoshikazu_minami"
+    ]
+  },
+  "gsdb:f5733a29d449c99c75576cd8669cb97c3bef8d8852358cd18171c9ff2b835236": {
+    "blackRank": "七段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/116/",
+      "https://shougi.win/rating/201/",
+      "https://www.shogi.or.jp/player/koichi_fukaura",
+      "https://www.shogi.or.jp/player/yuji_maeda"
+    ]
+  },
+  "gsdb:90b8c04a961192415a0ad6d0e7855a615db28b77ca240b294d94c0390ab162b6": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/114/",
+      "https://shougi.win/rating/64/",
+      "https://www.shogi.or.jp/player/hifumi_katoh",
+      "https://www.shogi.or.jp/player/teruichi_aono"
+    ]
+  },
+  "gsdb:cc64a54b49b1133ad40fdbe4e85a4b465e1fa4d5eb38623d3f242bcfee89e591": {
+    "blackRank": "九段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/113/",
+      "https://shougi.win/rating/193/",
+      "https://www.shogi.or.jp/player/hitoshige_awaji",
+      "https://www.shogi.or.jp/player/naruyuki_hatakeyama"
+    ]
+  },
+  "gsdb:2519fd09109cd32afeec297084249a75072f70981a1e3af2cc2e624bf53b5093": {
+    "blackRank": "六段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/144/",
+      "https://shougi.win/rating/180/",
+      "https://www.shogi.or.jp/player/masaki_izumi",
+      "https://www.shogi.or.jp/player/satoshi_murayama"
+    ]
+  },
+  "gsdb:d7ea0ce32bc2b952df94046c72915a422ce434dd057db7506f2d902cbc0a6144": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/111/",
+      "https://shougi.win/rating/127/",
+      "https://www.shogi.or.jp/player/kazuo_manabe",
+      "https://www.shogi.or.jp/player/torahiko_tanaka"
+    ]
+  },
+  "gsdb:95b3b9e6b3ea56969c2ce4579c1a6450f86b8af9ac679a70025c5130c549f219": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/143/",
+      "https://shougi.win/rating/92/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/osamu_nakamura"
+    ]
+  },
+  "gsdb:f3c3d729c5ee48f336564a887caeaa2b7671fe55e58ea049dbe98eadd8a08bf0": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/142/",
+      "https://shougi.win/rating/161/",
+      "https://www.shogi.or.jp/player/michio_takahashi",
+      "https://www.shogi.or.jp/player/taku_morishita"
+    ]
+  },
+  "gsdb:19e2dbb5cd8692e9d349a1970730f1d522453f9f20b663285b3cafce15431b19": {
+    "blackRank": "八段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/146/",
+      "https://shougi.win/rating/180/",
+      "https://www.shogi.or.jp/player/akira_shima",
+      "https://www.shogi.or.jp/player/satoshi_murayama"
+    ]
+  },
+  "gsdb:44e2fa02d58bd523570712a9480873362a7f8e72982e87988e128cfa15d8ff2b": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/114/",
+      "https://shougi.win/rating/193/",
+      "https://www.shogi.or.jp/player/naruyuki_hatakeyama",
+      "https://www.shogi.or.jp/player/teruichi_aono"
+    ]
+  },
+  "gsdb:9fd2759216fba6d079d50283dac3f9f352e14edaad868f03cdb7603aba3ccbce": {
+    "blackRank": "九段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/100/",
+      "https://shougi.win/rating/201/",
+      "https://www.shogi.or.jp/player/keiji_mori",
+      "https://www.shogi.or.jp/player/koichi_fukaura"
+    ]
+  },
+  "gsdb:756c3d6b923d4934084282c0ee4156efc4a67057d82ba8778d1fdec678b8bb8d": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/127/",
+      "https://shougi.win/rating/135/",
+      "https://www.shogi.or.jp/player/bungo_fukusaki",
+      "https://www.shogi.or.jp/player/torahiko_tanaka"
+    ]
+  },
+  "gsdb:72dd728e5826f1faa0832699a522b1b9916335136ddbf814c4db39d1356e6801": {
+    "blackRank": "九段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/131/",
+      "https://shougi.win/rating/195/",
+      "https://www.shogi.or.jp/player/koji_tanigawa",
+      "https://www.shogi.or.jp/player/masataka_goda"
+    ]
+  },
+  "gsdb:2d31e7d54d2c7cae9c0a00275bff026f2beb5aa72bdd18bb31a30619cc239bd0": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/171/",
+      "https://shougi.win/rating/92/",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/takashi_abe"
+    ]
+  },
+  "gsdb:a7ab8f5309b7f6d6dc2ddaf5f2e41ef409e1d3b4aba42ab94aeac9e47bdfb2b5": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/147/",
+      "https://shougi.win/rating/149/",
+      "https://www.shogi.or.jp/player/hiroshi_kamiya",
+      "https://www.shogi.or.jp/player/yoshikazu_minami"
+    ]
+  },
+  "gsdb:b80ad84d61ab18dfcb832efbdacbc0722610a32357c8786b6d37627b6066728e": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/127/",
+      "https://shougi.win/rating/146/",
+      "https://www.shogi.or.jp/player/akira_shima",
+      "https://www.shogi.or.jp/player/torahiko_tanaka"
+    ]
+  },
+  "gsdb:b2b245ee2abdedf64b650360d12f68cef58759c09846430e37a78d44f8eb9679": {
+    "blackRank": "六段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/193/",
+      "https://shougi.win/rating/201/",
+      "https://www.shogi.or.jp/player/koichi_fukaura",
+      "https://www.shogi.or.jp/player/naruyuki_hatakeyama"
+    ]
+  },
+  "gsdb:af78f710ec39276621a769e65b9f5f418144bdea26a585dee542e1c01ff8701e": {
+    "blackRank": "七段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/161/",
+      "https://shougi.win/rating/171/",
+      "https://www.shogi.or.jp/player/takashi_abe",
+      "https://www.shogi.or.jp/player/taku_morishita"
+    ]
+  },
+  "gsdb:820cb9822301aabe41609d22aaa8dadead52f0a21790f9fe1b8d701c5cfcbe7a": {
+    "blackRank": "九段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/147/",
+      "https://shougi.win/rating/195/",
+      "https://www.shogi.or.jp/player/masataka_goda",
+      "https://www.shogi.or.jp/player/yoshikazu_minami"
+    ]
+  },
+  "gsdb:ed2d8b78347dc8b6d8feb18b9160ce0f9ec4f8b8415720dbf7405c08273924ae": {
+    "blackRank": "八段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/146/",
+      "https://shougi.win/rating/193/",
+      "https://www.shogi.or.jp/player/akira_shima",
+      "https://www.shogi.or.jp/player/naruyuki_hatakeyama"
+    ]
+  },
+  "gsdb:ec4a609e0e4ce162681ac9a44e962940396b46ed0ef4a2deb060c7304996af30": {
+    "blackRank": "六段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/146/",
+      "https://shougi.win/rating/195/",
+      "https://www.shogi.or.jp/player/akira_shima",
+      "https://www.shogi.or.jp/player/masataka_goda"
+    ]
+  },
+  "gsdb:912a62c1403778306949247e59f676b934f2c443cc4e43cb1e42b912b7f5a7b3": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/146/",
+      "https://shougi.win/rating/147/",
+      "https://www.shogi.or.jp/player/akira_shima",
+      "https://www.shogi.or.jp/player/yoshikazu_minami"
+    ]
+  },
+  "gsdb:dd7b29196e3ffe65046a094fa3d7512bad69e6614ff0f56b12469efb40a5a7b1": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/127/",
+      "https://shougi.win/rating/135/",
+      "https://www.shogi.or.jp/player/bungo_fukusaki",
+      "https://www.shogi.or.jp/player/torahiko_tanaka"
+    ]
+  },
+  "gsdb:12ea9d3b432b4272ff13f97e2e55fe23330b4c0a8edcae633f03e6bddab33227": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/148/",
+      "https://shougi.win/rating/85/",
+      "https://www.shogi.or.jp/player/kunio_yonenaga",
+      "https://www.shogi.or.jp/player/yasuaki_tsukada"
+    ]
+  },
+  "gsdb:286a8adefc65827d367626f1c043764e4995ceda603bfa3581f26d3761a3d151": {
+    "blackRank": "七段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/118/",
+      "https://shougi.win/rating/138/",
+      "https://www.shogi.or.jp/player/hatasu_itou",
+      "https://www.shogi.or.jp/player/kenji_waki"
+    ]
+  },
+  "gsdb:c939e09f5329fbc997429201cd06f89c2e78685b185cc0908ce0a3515d625970": {
+    "blackRank": "八段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/143/",
+      "https://shougi.win/rating/182/",
+      "https://www.shogi.or.jp/player/osamu_nakamura",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:8cc4741d49321309ba663745923e1893f830934369bda345e551a771e65157a1": {
+    "blackRank": "八段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/kisen/ryuo/1997/",
+      "https://www.shogi.or.jp/player/ichiro_hiura",
+      "https://www.shogi.or.jp/player/taku_morishita"
+    ]
+  },
+  "gsdb:65786b9801cbfd453f0fb3416cd4009bde095e5204f9238b689757388522d910": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/kisen/ryuo/1997/",
+      "https://www.shogi.or.jp/player/michio_takahashi",
+      "https://www.shogi.or.jp/player/toshiyuki_moriuchi"
+    ]
+  },
+  "gsdb:10906dfd88fc08864339a8764e153935cb8cbe9047625ac0d4b9451e562e70b4": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/175/",
+      "https://shougi.win/rating/180/",
+      "https://www.shogi.or.jp/player/satoshi_murayama",
+      "https://www.shogi.or.jp/player/yoshiharu_habu"
+    ]
+  },
+  "gsdb:bbc8e0024e1e1998000ef5d25941f5d4d190cd1ac2e41c0f4e08d57ece8cd64a": {
+    "blackRank": "九段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/138/",
+      "https://shougi.win/rating/142/",
+      "https://www.shogi.or.jp/player/kenji_waki",
+      "https://www.shogi.or.jp/player/michio_takahashi"
+    ]
+  },
+  "gsdb:5d6c35bab6393ffe7304650fd749832fef32089e95c8f041d97905e135149998": {
+    "blackRank": "八段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/161/",
+      "https://shougi.win/rating/182/",
+      "https://www.shogi.or.jp/player/taku_morishita",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:53388fec64fd425d27def8665789105a91a0488ab17df14a9374604a72248e6d": {
+    "blackRank": "八段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/148/",
+      "https://shougi.win/rating/180/",
+      "https://www.shogi.or.jp/player/satoshi_murayama",
+      "https://www.shogi.or.jp/player/yasuaki_tsukada"
+    ]
+  },
+  "gsdb:64b55cbea44924ce6563207df66f5be9e2f3be79bae598af7c4cf684af613645": {
+    "blackRank": "八段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/146/",
+      "https://shougi.win/rating/182/",
+      "https://www.shogi.or.jp/player/akira_shima",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:749c753764a3e91eab19026df003e219cc2fd5ae0ff998c60bf1f005a3a99322": {
+    "blackRank": "八段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/138/",
+      "https://shougi.win/rating/148/",
+      "https://www.shogi.or.jp/player/kenji_waki",
+      "https://www.shogi.or.jp/player/yasuaki_tsukada"
+    ]
+  },
+  "gsdb:c89ec6ee626b6221315f1cd190cba8bf5575324d05c2b4a5364a79ea6889a112": {
+    "blackRank": "八段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/148/",
+      "https://shougi.win/rating/182/",
+      "https://www.shogi.or.jp/player/yasuaki_tsukada",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:579ffb31cb3e41e9a4b806f768873c6b3c013839c02e53a604580213af6391c8": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/175/",
+      "https://shougi.win/rating/85/",
+      "https://www.shogi.or.jp/player/kunio_yonenaga",
+      "https://www.shogi.or.jp/player/yoshiharu_habu"
+    ]
+  },
+  "gsdb:9512c9e58e45d4a3f954fc659ea5da4899fcdbb2b881b24df703d3648bdba822": {
+    "blackRank": "六段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/185/",
+      "https://shougi.win/rating/194/",
+      "https://www.shogi.or.jp/player/manabu_senzaki",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama"
+    ]
+  },
+  "gsdb:db824f9af91ecc669c65fe80d87f254310002637f7f2af824237b940a83c500d": {
+    "blackRank": "七段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/185/",
+      "https://shougi.win/rating/189/",
+      "https://www.shogi.or.jp/player/manabu_senzaki",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:84365d34d79c4126878917cf5024be02ed340e842d16dfc19298b93bc8aced9d": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/171/",
+      "https://shougi.win/rating/64/",
+      "https://www.shogi.or.jp/player/hifumi_katoh",
+      "https://www.shogi.or.jp/player/takashi_abe"
+    ]
+  },
+  "gsdb:a8ca9085f5a555233d5166a31fa819e67ed86044f135e11039bca85fae92e2da": {
+    "blackRank": "五段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/113/",
+      "https://shougi.win/rating/208/",
+      "https://www.shogi.or.jp/player/hisashi_namekata",
+      "https://www.shogi.or.jp/player/hitoshige_awaji"
+    ]
+  },
+  "gsdb:2282af0daab66a841a005f321f97324f321bffd22e2a226e27f307ade656f7b3": {
+    "blackRank": "五段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/171/",
+      "https://shougi.win/rating/208/",
+      "https://www.shogi.or.jp/player/hisashi_namekata",
+      "https://www.shogi.or.jp/player/takashi_abe"
+    ]
+  },
+  "gsdb:ad7842d7b232cc63afe4f47a7063afeadb16767ee60a1fa698c89e6d15622aa8": {
+    "blackRank": "五段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/196/",
+      "https://shougi.win/rating/213/",
+      "https://www.shogi.or.jp/player/daisuke_suzuki",
+      "https://www.shogi.or.jp/player/shuji_satoh"
+    ]
+  },
+  "gsdb:adcc33b70b93fd3bc77175185a8bee842e585a5315573e459b5317e6b02ad9a9": {
+    "blackRank": "五段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/202/",
+      "https://shougi.win/rating/213/",
+      "https://www.shogi.or.jp/player/daisuke_suzuki",
+      "https://www.shogi.or.jp/player/keiichi_sanada"
+    ]
+  },
+  "gsdb:c034aad9ad31c89b314c2e300cf06bd6abb2d1233616593db0ee56580fa6ea62": {
+    "blackRank": "五段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/176/",
+      "https://shougi.win/rating/65/",
+      "https://www.shogi.or.jp/player/isao_nakata",
+      "https://www.shogi.or.jp/player/yukio_miyasaka"
+    ]
+  },
+  "gsdb:95e380e93b017cafe1f3cef48ce31f30894b049d537e7b624d13e84c1276bb07": {
+    "blackRank": "四段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/199/",
+      "https://shougi.win/rating/216/",
+      "https://www.shogi.or.jp/player/shingo_hirafuji",
+      "https://www.shogi.or.jp/player/yoshiyuki_matsumoto"
+    ]
+  },
+  "gsdb:51de1b8d8de00b2ea8674791c910b23b80ba3ee425fa079059209f99a7632a02": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/176/",
+      "https://shougi.win/rating/216/",
+      "https://www.shogi.or.jp/player/isao_nakata",
+      "https://www.shogi.or.jp/player/yoshiyuki_matsumoto"
+    ]
+  },
+  "gsdb:e577f08ee655a4bb05cb4c29d17e0918567574e895558bb690e0324857c2e58c": {
+    "blackRank": "女流五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shogititle.nobody.jp/joryu_list.html",
+      "https://shougi.win/rating/1017/",
+      "https://shougi.win/rating/212/",
+      "https://www.shogi.or.jp/player/norihiro_yagura"
+    ]
+  },
+  "gsdb:a108ce0e6dab4e63561ab2cf07bcbc568cba8e7ea700fdff4f8c489279659441": {
+    "whiteRank": "四段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://kishibetsu.com/ama/108.html",
+      "https://shougi.win/kisen/ryuo/1997/",
+      "https://www.shogi.or.jp/player/hirotaka_nozuki"
+    ],
+    "blackName": "早咲誠和",
+    "blackRank": "アマ"
+  },
+  "gsdb:0ebbdb43dd08fcb3ef1451f93a4cbce98e4eff96f93b387339acee89d4ba56d5": {
+    "blackRank": "四段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shogititle.nobody.jp/ryuo_r6.html",
+      "https://shougi.win/kisen/ryuo/1997/",
+      "https://www.shogi.or.jp/player/kazushiza_horiguchi"
+    ],
+    "whiteName": "桐山隆",
+    "whiteRank": "アマ"
+  },
+  "gsdb:62a292e4bcd4b0f1bcef215ab71b8f36b851db42f6c39bea4fcd0549e8784397": {
+    "whiteRank": "四段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shogititle.nobody.jp/ryuo_r6.html",
+      "https://shougi.win/kisen/ryuo/1997/",
+      "https://www.shogi.or.jp/player/makoto_chuza"
+    ],
+    "blackName": "樋田栄正",
+    "blackRank": "アマ"
+  },
+  "gsdb:1b5a826b7a8e7924bc0a08acd67d026e71e5803dca5a3e35c987d0202e4d3456": {
+    "whiteRank": "四段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shogititle.nobody.jp/ryuo_r6.html",
+      "https://shougi.win/kisen/ryuo/1997/",
+      "https://www.shogi.or.jp/player/hiroshi_okazaki"
+    ],
+    "blackName": "樋田栄正",
+    "blackRank": "アマ"
+  },
+  "gsdb:75009108c0d4ed3e1773fb45795619a31160efe77e62b3cda74c5d57075c8352": {
+    "blackRank": "四段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/216/",
+      "https://shougi.win/rating/220/",
+      "https://www.shogi.or.jp/player/masakazu_kondoh",
+      "https://www.shogi.or.jp/player/yoshiyuki_matsumoto"
+    ]
+  },
+  "gsdb:5f30e03d7d0945241c81958c848a83f70f29e83cfd6e55386608bb4db78d6340": {
+    "blackRank": "七段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/171/",
+      "https://shougi.win/rating/202/",
+      "https://www.shogi.or.jp/player/keiichi_sanada",
+      "https://www.shogi.or.jp/player/takashi_abe"
+    ]
+  },
+  "gsdb:d0f3ca3e70ead2a22de0986b8c1f9c4cd1e1e9ef8d979d35e4944923d694abd9": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/208/",
+      "https://shougi.win/rating/220/",
+      "https://www.shogi.or.jp/player/hisashi_namekata",
+      "https://www.shogi.or.jp/player/masakazu_kondoh"
+    ]
+  },
+  "gsdb:fd5b374e44e5e5dad1c2963b5b2208c353495c92527a0c2c7a0bcd25e6eabc78": {
+    "blackRank": "七段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/138/",
+      "https://shougi.win/rating/189/",
+      "https://www.shogi.or.jp/player/kenji_waki",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki"
+    ]
+  },
+  "gsdb:073959b42dd678051e776e4191d7e2155b41c29db70c9b62a570015b7638ece0": {
+    "blackRank": "八段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/182/",
+      "https://shougi.win/rating/220/",
+      "https://www.shogi.or.jp/player/masakazu_kondoh",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:6d47eef3a2ea45a70fd71191c81d22c16a83b2592859ad8f0442591f726979a4": {
+    "blackRank": "五段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/148/",
+      "https://shougi.win/rating/202/",
+      "https://www.shogi.or.jp/player/keiichi_sanada",
+      "https://www.shogi.or.jp/player/yasuaki_tsukada"
+    ]
+  },
+  "gsdb:e5972777bb877a28a6c245ef473c9c7889d0ec6afbf326b4f3400af5880e5e0f": {
+    "blackRank": "六段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/183/",
+      "https://shougi.win/rating/185/",
+      "https://www.shogi.or.jp/player/manabu_senzaki",
+      "https://www.shogi.or.jp/player/toshiyuki_moriuchi"
+    ]
+  },
+  "gsdb:979f114e77aea5d2e96f5c280021565e6b731a83dc5c44daa0cf93bcfef0fea5": {
+    "blackRank": "七段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/182/",
+      "https://shougi.win/rating/189/",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:e430f6839f5e75faffb813871ba7f78e3ab8ac2f72cd306f0d8ebe5bbe1a79fe": {
+    "blackRank": "六段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/185/",
+      "https://shougi.win/rating/202/",
+      "https://www.shogi.or.jp/player/keiichi_sanada",
+      "https://www.shogi.or.jp/player/manabu_senzaki"
+    ]
+  },
+  "gsdb:68833c53979a241bae3402f6f5a50ce1e5a6c8fd7b83bd4fc081e8971b6eaace": {
+    "blackRank": "六段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/189/",
+      "https://shougi.win/rating/194/",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama"
+    ]
+  },
+  "gsdb:a740e75e3b2e0098e90dc89a5ce13f0f8a7bc94e3cbff98dd9ab53d952c54e34": {
+    "blackRank": "奨励会三段",
+    "whiteRank": "初段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/rating/212/",
+      "https://shougi.win/rating/225/",
+      "https://www.shogi.or.jp/player/norihiro_yagura",
+      "https://www.shogi.or.jp/player/yuji_masuda"
+    ]
+  },
+  "gsdb:ad16d0ecbc506c794202e1b97449ec86b91fb7b069034662e8469bb529e79d2c": {
+    "blackRank": "四段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/200/",
+      "https://shougi.win/rating/213/",
+      "https://www.shogi.or.jp/player/daisuke_suzuki",
+      "https://www.shogi.or.jp/player/takahiro_toyokawa"
+    ]
+  },
+  "gsdb:c3b0f8bad0be79a6a3c5d66446bfa32b46cd4eb6dd05b3a593f6d0f532c126c0": {
+    "blackRank": "四段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/206/",
+      "https://shougi.win/rating/216/",
+      "https://www.shogi.or.jp/player/takeshi_kawakami",
+      "https://www.shogi.or.jp/player/yoshiyuki_matsumoto"
+    ]
+  },
+  "gsdb:e17c10509371ba4051ade04800959558ed58bb9a77fc6137e53d7e05d05d263e": {
+    "blackRank": "女流三段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/1014/",
+      "https://shougi.win/rating/217/",
+      "https://www.shogi.or.jp/player/chikako_nagasawa",
+      "https://www.shogi.or.jp/player/kosuke_tamura"
+    ]
+  },
+  "gsdb:634a63ece30cf1a6a5fa692f3d4127a5c829555d0246a1025980191924f3528b": {
+    "blackRank": "四段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://www.shogi.or.jp/match/shinjin/",
+      "https://www.shogi.or.jp/player/kazushiza_horiguchi"
+    ],
+    "whiteRank": "奨励会三段"
+  },
+  "gsdb:52c289fc27259cb2ee1e5d83442dae12c7abe154ac1446cd561b015caa92a2b9": {
+    "blackRank": "女流五段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shogititle.nobody.jp/joryu_list.html",
+      "https://shougi.win/rating/1017/",
+      "https://shougi.win/rating/208/",
+      "https://www.shogi.or.jp/player/hisashi_namekata"
+    ]
+  },
+  "gsdb:1166e29c1e80da518bd6c202c322ccb5f405b72105229d8ba42244c830a0b06f": {
+    "blackRank": "初段",
+    "whiteRank": "奨励会三段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/rating/197/",
+      "https://shougi.win/rating/234/",
+      "https://www.shogi.or.jp/player/masataka_sugimoto",
+      "https://www.shogi.or.jp/player/takanori_anyouji"
+    ]
+  },
+  "gsdb:6dfc6c8c10e00f42f7f9d2863641db1af37636ea1086dabd9977417134476300": {
+    "blackRank": "四段",
+    "whiteRank": "女流五段",
+    "sources": [
+      "https://shogititle.nobody.jp/joryu_list.html",
+      "https://shougi.win/rating/1017/",
+      "https://shougi.win/rating/214/",
+      "https://www.shogi.or.jp/player/tadao_kitajima"
+    ]
+  },
+  "gsdb:28503cfcea264ff9099d45913d850d80a949df7c3b55184de61f143240ffd123": {
+    "blackRank": "女流五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/1019/",
+      "https://shougi.win/rating/220/",
+      "https://www.shogi.or.jp/player/ichiyo_shimizu",
+      "https://www.shogi.or.jp/player/masakazu_kondoh"
+    ]
+  },
+  "gsdb:7d84f642034efdf9f3090a600cb5b81eff392672fdaeb77004621306f5ee6415": {
+    "blackRank": "六段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/164/",
+      "https://shougi.win/rating/203/",
+      "https://www.shogi.or.jp/player/hiroki_iizuka",
+      "https://www.shogi.or.jp/player/ichiro_hiura"
+    ]
+  },
+  "gsdb:4fbce25d4eb865a28ce913830a64773088c91026a8bb6fdea637adbf2b0d44c0": {
+    "blackRank": "六段",
+    "whiteRank": "奨励会三段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/rating/194/",
+      "https://shougi.win/rating/243/",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama",
+      "https://www.shogi.or.jp/player/takehiro_ohira"
+    ]
+  },
+  "gsdb:d5223fc8151cdb2d339e156ff0ab93d7cbc18e5e676c65fa0836d523faffceb6": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://www.shogi.or.jp/match/shinjin/",
+      "https://www.shogi.or.jp/player/isao_nakata",
+      "https://www.shogi.or.jp/player/kiyokazu_katsumata"
+    ]
+  },
+  "gsdb:e3b8c3f4626416ceae46f0c80cf661d5d2e41109bed856db5e70077a573f89a0": {
+    "blackRank": "六段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shogirsltdb.cloudfree.jp/person.php?name=342",
+      "https://www.shogi.or.jp/match/shinjin/",
+      "https://www.shogi.or.jp/player/takeshi_fujii"
+    ],
+    "whiteName": "小池裕喜",
+    "whiteRank": "奨励会三段"
+  },
+  "gsdb:fe4050d2bcf493b0ec0cab5e0b310fbc9cccb71e5579707611f640c84b30dc5d": {
+    "blackRank": "四段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/201/",
+      "https://shougi.win/rating/217/",
+      "https://www.shogi.or.jp/player/koichi_fukaura",
+      "https://www.shogi.or.jp/player/kosuke_tamura"
+    ]
+  },
+  "gsdb:b2d831cb56ee3e59daec0acbe5bbe3fb2be420e2f1febee7114317abbe4cfc85": {
+    "blackRank": "四段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/196/",
+      "https://shougi.win/rating/220/",
+      "https://www.shogi.or.jp/player/masakazu_kondoh",
+      "https://www.shogi.or.jp/player/shuji_satoh"
+    ]
+  },
+  "gsdb:dc9d818979a4ba90ebe71abb4437b39b01a0ed2d6b39ca99017f2cec7ff87a2e": {
+    "blackRank": "五段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/195/",
+      "https://shougi.win/rating/213/",
+      "https://www.shogi.or.jp/player/daisuke_suzuki",
+      "https://www.shogi.or.jp/player/masataka_goda"
+    ]
+  },
+  "gsdb:97055cdb6c22d6475e01f7ea38ced583fc52913d06b7f2f66d3af196f1581dbb": {
+    "blackRank": "四段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/171/",
+      "https://shougi.win/rating/212/",
+      "https://www.shogi.or.jp/player/norihiro_yagura",
+      "https://www.shogi.or.jp/player/takashi_abe"
+    ]
+  },
+  "gsdb:ec6601ad8d3a6645185f66c3d48f84314ea8a7822cd62dfd6117adb35cd3dc8f": {
+    "blackRank": "五段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/192/",
+      "https://shougi.win/rating/197/",
+      "https://www.shogi.or.jp/player/mamoru_hatakeyama",
+      "https://www.shogi.or.jp/player/masataka_sugimoto"
+    ]
+  },
+  "gsdb:7f1b292e37386cdebcd82dc95c3a44779e2cc9ff6ea91cc28acbd28246506de2": {
+    "blackRank": "四段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/185/",
+      "https://shougi.win/rating/218/",
+      "https://www.shogi.or.jp/player/kazushiza_horiguchi",
+      "https://www.shogi.or.jp/player/manabu_senzaki"
+    ]
+  },
+  "gsdb:1bc1800bc78e18a93174bf2fd42f7422b9b3be427849ef423ce559b3ea6715f7": {
+    "blackRank": "六段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/149/",
+      "https://shougi.win/rating/213/",
+      "https://www.shogi.or.jp/player/daisuke_suzuki",
+      "https://www.shogi.or.jp/player/hiroshi_kamiya"
+    ]
+  },
+  "gsdb:dda01d6981a620cde4082664be3fcbf016f260f6ccb281013218ad9b0f3bd14c": {
+    "blackRank": "六段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/193/",
+      "https://shougi.win/rating/207/",
+      "https://www.shogi.or.jp/player/naruyuki_hatakeyama",
+      "https://www.shogi.or.jp/player/toshiaki_kubo"
+    ]
+  },
+  "gsdb:6751e369cb0ed198db14438fedd50a095f69680081803595a57f5291c1b956af": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/206/",
+      "https://shougi.win/rating/211/",
+      "https://www.shogi.or.jp/player/kensuke_kitahama",
+      "https://www.shogi.or.jp/player/takeshi_kawakami"
+    ]
+  },
+  "gsdb:3d7b7235624146e7822fdf5439f453f7f15f20689c34510944b231547da0cfb0": {
+    "blackRank": "五段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/198/",
+      "https://shougi.win/rating/211/",
+      "https://www.shogi.or.jp/player/kensuke_kitahama",
+      "https://www.shogi.or.jp/player/takeshi_fujii"
+    ]
+  },
+  "gsdb:7faeaf3f0319db40baecb408e0023e48b43b8df6580fa5a76caf8bc63b20adf2": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/202/",
+      "https://shougi.win/rating/210/",
+      "https://www.shogi.or.jp/player/keiichi_sanada",
+      "https://www.shogi.or.jp/player/yoshiyuki_kubota"
+    ]
+  },
+  "gsdb:222f419fb461db51be818613a76ff721537969717f1aeefaf6d9b6a44aa97b0f": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/192/",
+      "https://shougi.win/rating/215/",
+      "https://www.shogi.or.jp/player/kiyokazu_katsumata",
+      "https://www.shogi.or.jp/player/mamoru_hatakeyama"
+    ]
+  },
+  "gsdb:36e728624aa84e7872123b900b7d6f7ad70df4979bbbf919a234e27a9f87e476": {
+    "blackRank": "七段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/194/",
+      "https://shougi.win/rating/220/",
+      "https://www.shogi.or.jp/player/masakazu_kondoh",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama"
+    ]
+  },
+  "gsdb:524621443954ad4165882bd22536b37a817287650d52304b075762b1416751a5": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/213/",
+      "https://shougi.win/rating/218/",
+      "https://www.shogi.or.jp/player/daisuke_suzuki",
+      "https://www.shogi.or.jp/player/kazushiza_horiguchi"
+    ]
+  },
+  "gsdb:c4d89c93ea8e826b275eb563ffa3b77ebd81dc7772f47b6d0c0b559e13df8128": {
+    "blackRank": "四段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/203/",
+      "https://shougi.win/rating/214/",
+      "https://www.shogi.or.jp/player/hiroki_iizuka",
+      "https://www.shogi.or.jp/player/tadao_kitajima"
+    ]
+  },
+  "gsdb:30e799cbf10b8d99c1f130254aeacb8ea220f668f60690793756ed836da44da7": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/201/",
+      "https://shougi.win/rating/209/",
+      "https://www.shogi.or.jp/player/hiroshi_okazaki",
+      "https://www.shogi.or.jp/player/koichi_fukaura"
+    ]
+  },
+  "gsdb:9e1b82ac9d8f552bcc97e748990b837780d4630d4bf68db9b93430148afa6e4f": {
+    "blackRank": "五段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/171/",
+      "https://shougi.win/rating/207/",
+      "https://www.shogi.or.jp/player/takashi_abe",
+      "https://www.shogi.or.jp/player/toshiaki_kubo"
+    ]
+  },
+  "gsdb:fc7d2be82958082303c76b9d2b23c8903ceaa06f936417efe8aad8d9bfce9feb": {
+    "blackRank": "五段",
+    "whiteRank": "七段",
+    "sources": [
+      "https://shougi.win/rating/192/",
+      "https://shougi.win/rating/194/",
+      "https://www.shogi.or.jp/player/mamoru_hatakeyama",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama"
+    ]
+  },
+  "gsdb:b4b7e928192dd20da5dcc1d7c0321f74ff7bee65e06b3c180ad340a99aeafaa0": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shogititle.nobody.jp/shuryo.html",
+      "https://www.shogi.or.jp/player/michio_ariyoshi",
+      "https://www.shogi.or.jp/player/teruichi_aono"
+    ]
+  },
+  "gsdb:c7b3821b3425b2c9c4c5d1e5915ad64b457e4d21c5fcb9e56a9f5a5334b9f978": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shogititle.nobody.jp/shuryo.html",
+      "https://www.shogi.or.jp/player/kiyozumi_kiriyama",
+      "https://www.shogi.or.jp/player/nobuyuki_oouchi"
+    ]
+  },
+  "gsdb:a67abcc309e539b33211e31c320ceffea759eb5eb3788350bcee32bd5ac1f2f9": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shogititle.nobody.jp/shuryo.html",
+      "https://www.shogi.or.jp/player/hitoshige_awaji",
+      "https://www.shogi.or.jp/player/osamu_katsuura"
+    ]
+  },
+  "gsdb:05e1a9b4e5b5a35b6e999987c5f75f360d0882709449f15af3274e40d5b16c2f": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shogititle.nobody.jp/shuryo.html",
+      "https://www.shogi.or.jp/player/kenji_kobayashi",
+      "https://www.shogi.or.jp/player/kunio_naitou"
+    ]
+  },
+  "gsdb:5ca4fed5fd7cd071013a71b19048bc61729ceef2e38a7a963ad85371eb0e5193": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shogititle.nobody.jp/shuryo.html",
+      "https://www.shogi.or.jp/player/hifumi_katoh",
+      "https://www.shogi.or.jp/player/nobuyuki_oouchi"
+    ]
+  },
+  "gsdb:8ba00c9316adf219a9522326f7978265c1e13f315949951b77fb78985ddd1925": {
+    "blackRank": "八段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shogititle.nobody.jp/shuryo.html",
+      "https://www.shogi.or.jp/player/keiji_mori",
+      "https://www.shogi.or.jp/player/kenji_kobayashi"
+    ]
+  },
+  "gsdb:ce7912cb124f622ffe25f1c51c2743334d2d099d4a1ae65ce0280d52cc300843": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shogititle.nobody.jp/shuryo.html",
+      "https://www.shogi.or.jp/player/kunio_yonenaga",
+      "https://www.shogi.or.jp/player/teruichi_aono"
+    ]
+  },
+  "gsdb:f3b5834c3cf8db32ff410c7406b2ceabf06837e991fba2fe5cfdec8dfa642dd5": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shogititle.nobody.jp/shuryo.html",
+      "https://www.shogi.or.jp/player/hitoshige_awaji",
+      "https://www.shogi.or.jp/player/makoto_nakahara"
+    ]
+  },
+  "gsdb:7db65ce7bea7977fa2ced7f840cfb2418f319c707f1d04f1f16b1d491870894d": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shogititle.nobody.jp/shuryo.html",
+      "https://www.shogi.or.jp/player/hifumi_katoh",
+      "https://www.shogi.or.jp/player/kunio_yonenaga"
+    ]
+  },
+  "gsdb:50727cefce9dd465d90d3affceb14df6ffa92d0bc45206ae59c0ff9f712ee6ff": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shogititle.nobody.jp/shuryo.html",
+      "https://www.shogi.or.jp/player/keiji_mori",
+      "https://www.shogi.or.jp/player/makoto_nakahara"
+    ]
+  },
+  "gsdb:f458cfc3475253c1d13b578bf25bfb1c11b582fb619f8ae0fd462039461d308a": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shogititle.nobody.jp/shuryo.html",
+      "https://www.shogi.or.jp/player/hifumi_katoh",
+      "https://www.shogi.or.jp/player/makoto_nakahara"
+    ]
+  },
+  "gsdb:9e87aa0862b47e02a588a9f90f76e54d2583f2c2a761bf9354593d74729fca7b": {
+    "blackRank": "九段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/142/",
+      "https://shougi.win/rating/207/",
+      "https://www.shogi.or.jp/player/michio_takahashi",
+      "https://www.shogi.or.jp/player/toshiaki_kubo"
+    ]
+  },
+  "gsdb:713655068f7c60b3cbe0e1e1dbeb5dbacf1c5993f667b0d2f634129ffe490fa1": {
+    "blackRank": "九段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/137/",
+      "https://shougi.win/rating/175/",
+      "https://www.shogi.or.jp/player/katsumi_mushano",
+      "https://www.shogi.or.jp/player/yoshiharu_habu"
+    ]
+  },
+  "gsdb:5b163c642d8c2743e119e049eea8c7fe63f68ab66cd82c7c764879eeeaffeaad": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/108/",
+      "https://shougi.win/rating/131/",
+      "https://www.shogi.or.jp/player/koji_tanigawa",
+      "https://www.shogi.or.jp/player/masayuki_moriyasu"
+    ]
+  },
+  "gsdb:aaba45f1c9b9da3db7ba2501b58b72b8d0e3d927784286181c17d96cb19fd08d": {
+    "blackRank": "四段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/208/",
+      "https://shougi.win/rating/219/",
+      "https://www.shogi.or.jp/player/hisashi_namekata",
+      "https://www.shogi.or.jp/player/makoto_chuza"
+    ]
+  },
+  "gsdb:66c62bbe32e53eca4a618c6bc02460bba1c7bfcb363852c7207b590c83d552b7": {
+    "blackRank": "六段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/161/",
+      "https://shougi.win/rating/164/",
+      "https://www.shogi.or.jp/player/ichiro_hiura",
+      "https://www.shogi.or.jp/player/taku_morishita"
+    ]
+  },
+  "gsdb:63a680ea220770b6156f3f7ef5171b440896dbbaf4e334b4aea901e1d08864e3": {
+    "blackRank": "九段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/175/",
+      "https://shougi.win/rating/210/",
+      "https://www.shogi.or.jp/player/yoshiharu_habu",
+      "https://www.shogi.or.jp/player/yoshiyuki_kubota"
+    ]
+  },
+  "gsdb:a2aad48980dcba71ab66fa66a01b8c28b909c2e7d28c592c18045fbdb217405a": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/100/",
+      "https://shougi.win/rating/131/",
+      "https://www.shogi.or.jp/player/keiji_mori",
+      "https://www.shogi.or.jp/player/koji_tanigawa"
+    ]
+  },
+  "gsdb:97b612ff66875c95eb55e81aed77be1d91138a1f4cb50e39a5b1dbe4d3575e74": {
+    "blackRank": "五段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/208/",
+      "https://shougi.win/rating/218/",
+      "https://www.shogi.or.jp/player/hisashi_namekata",
+      "https://www.shogi.or.jp/player/kazushiza_horiguchi"
+    ]
+  },
+  "gsdb:d46fce293da89228814d5a3002ddde20fe063c7fdd6b57d10672fb72cf0a66e1": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/147/",
+      "https://shougi.win/rating/184/",
+      "https://www.shogi.or.jp/player/daisuke_nakagawa",
+      "https://www.shogi.or.jp/player/yoshikazu_minami"
+    ]
+  },
+  "gsdb:d8fed9747f632ba291a1946bfad06ba3975d3ecd1630425ec8c589b61029122b": {
+    "blackRank": "八段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/182/",
+      "https://shougi.win/rating/183/",
+      "https://www.shogi.or.jp/player/toshiyuki_moriuchi",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:a72f08d0ca303cbdb4a11e743672e3772f2a0ac4c8f9abbc7fc6157bd15ce64f": {
+    "blackRank": "七段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/180/",
+      "https://shougi.win/rating/189/",
+      "https://www.shogi.or.jp/player/nobuyuki_yashiki",
+      "https://www.shogi.or.jp/player/satoshi_murayama"
+    ]
+  },
+  "gsdb:f2a3a466f6d79441ff79029be97f121d87421cd612f4757d12b3b20eef42d940": {
+    "blackRank": "八段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/161/",
+      "https://shougi.win/rating/183/",
+      "https://www.shogi.or.jp/player/taku_morishita",
+      "https://www.shogi.or.jp/player/toshiyuki_moriuchi"
+    ]
+  },
+  "gsdb:36ca4a68a7d605326f3dc865765af64518721e75ee989cf04e22fc76602279ac": {
+    "blackRank": "五段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/123/",
+      "https://shougi.win/rating/208/",
+      "https://www.shogi.or.jp/player/hisashi_namekata",
+      "https://www.shogi.or.jp/player/kenji_kobayashi"
+    ]
+  },
+  "gsdb:c9d8701d8b02d5eba2bb4da3d65a6150131c3b8073c6631e667d88078e306aae": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/184/",
+      "https://shougi.win/rating/92/",
+      "https://www.shogi.or.jp/player/daisuke_nakagawa",
+      "https://www.shogi.or.jp/player/makoto_nakahara"
+    ]
+  },
+  "gsdb:8d05f8a5a7dde2703aa0dc4e6de9e253576362f4ace91e7996881c5312e239cc": {
+    "blackRank": "九段",
+    "whiteRank": "八段",
+    "sources": [
+      "https://shougi.win/rating/123/",
+      "https://shougi.win/rating/131/",
+      "https://www.shogi.or.jp/player/kenji_kobayashi",
+      "https://www.shogi.or.jp/player/koji_tanigawa"
+    ]
+  },
+  "gsdb:23d7a21c873ba14eb5f600acf9898f640a80798614ef49c0f648a585466afe3f": {
+    "blackRank": "六段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/137/",
+      "https://shougi.win/rating/220/",
+      "https://www.shogi.or.jp/player/katsumi_mushano",
+      "https://www.shogi.or.jp/player/masakazu_kondoh"
+    ]
+  },
+  "gsdb:8424adf35c3baf2601c606a66a49885ec916b8e70a2bb34bf84d42d5a829dcea": {
+    "blackRank": "女流五段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/1019/",
+      "https://shougi.win/rating/191/",
+      "https://www.shogi.or.jp/player/ichiyo_shimizu",
+      "https://www.shogi.or.jp/player/shohei_takada"
+    ]
+  },
+  "gsdb:d22d910d619757c98dae969e76bc4222fcdb6482ef2b8ac3e81a34e5df5f34c5": {
+    "blackRank": "七段",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/rating/138/",
+      "https://shougi.win/rating/199/",
+      "https://www.shogi.or.jp/player/kenji_waki",
+      "https://www.shogi.or.jp/player/shingo_hirafuji"
+    ]
+  },
+  "gsdb:1fd3d357171bc4fc16ccea71648fc85ad76a1f5a8e041a14df102dba6ed89da8": {
+    "blackRank": "四段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/127/",
+      "https://shougi.win/rating/210/",
+      "https://www.shogi.or.jp/player/torahiko_tanaka",
+      "https://www.shogi.or.jp/player/yoshiyuki_kubota"
+    ]
+  },
+  "gsdb:93de5b792a32448c4e2a85318feeb67c1e360899ebc85848ba7cf8c3da445d85": {
+    "blackRank": "七段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/194/",
+      "https://shougi.win/rating/220/",
+      "https://www.shogi.or.jp/player/masakazu_kondoh",
+      "https://www.shogi.or.jp/player/tadahisa_maruyama"
+    ]
+  },
+  "gsdb:fc9e2804ac8146361a4edf8206daa0643acee3029f84fabea0de5a1e59861bf8": {
+    "blackRank": "四段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/77/",
+      "https://shogititle.nobody.jp/asahi.html",
+      "https://japanesechess.org/gsdb/psn/"
+    ],
+    "blackName": "小林裕士"
+  },
+  "gsdb:b27da08b28a62b910c078175379d86fa5f64147315e4b7b05ac9e10513270397": {
+    "blackRank": "八段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/146/",
+      "https://shougi.win/rating/221/",
+      "https://www.shogi.or.jp/player/akira_shima",
+      "https://www.shogi.or.jp/player/hirotaka_nozuki"
+    ]
+  },
+  "gsdb:9ef2c83a02ec739171f5a9864112478015c0bfbf30315ddc609c0691c2ea735e": {
+    "blackRank": "六段",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/rating/198/",
+      "https://shougi.win/rating/201/",
+      "https://www.shogi.or.jp/player/koichi_fukaura",
+      "https://www.shogi.or.jp/player/takeshi_fujii"
+    ]
+  },
+  "gsdb:6c5bbe56263bc98016931bcd402b388b076d097695b000e19ea0da867dc07e49": {
+    "blackRank": "九段",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/rating/222/",
+      "https://shougi.win/rating/92/",
+      "https://www.shogi.or.jp/player/kazuki_kimura",
+      "https://www.shogi.or.jp/player/makoto_nakahara"
+    ]
+  },
+  "shogidb2:8392717eec2c335e9fa0a58ca5501015818fc8943c800d060ff63f43424300": {
+    "blackRank": "女流二段",
+    "sources": [
+      "https://joshi-shogi.com/34020/"
+    ]
+  },
+  "gsdb:4793d5b28b549e4abcde8dabfdc22a7888d310d440fed1fff729105316d365f9": {
+    "blackName": "堀口一史座",
+    "blackRank": "四段",
+    "sources": [
+      "https://rayraw.net/index.php?isall=0&kisen=NHK%E6%9D%AF%E3%83%86%E3%83%AC%E3%83%93%E5%B0%86%E6%A3%8B%E3%83%88%E3%83%BC%E3%83%8A%E3%83%A1%E3%83%B3%E3%83%88&type=kisen",
+      "https://www.shogi.or.jp/player/kazushiza_horiguchi"
+    ]
+  },
+  "gsdb:6d4f60ce330a974e221f86d7c3bb0f650258e96bc37562a9cfa5b18a0313e306": {
+    "blackName": "中井広恵",
+    "blackRank": "女流五段",
+    "whiteName": "清水市代",
+    "whiteRank": "女流五段",
+    "sources": [
+      "https://shogititle.nobody.jp/table/kurashikitoka/kurashikitoka-005.html",
+      "https://www.shogi.or.jp/player/ichiyo_shimizu"
+    ]
+  },
+  "gsdb:5cf62d38c7b9bb5b6b23d48dad46a22b508808b750ae30b0430aebd3c8c57263": {
+    "whiteRank": "七段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://www.ne.jp/asahi/yaston/shogi/kojin/081_yamaguchi_chimine.htm"
+    ]
+  },
+  "gsdb:7dba16cfd1c862239cf9bc08ffb24c470ae964442e088930f41101503bb101ff": {
+    "blackRank": "九段",
+    "whiteName": "大内延介",
+    "whiteRank": "八段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://www.shogi.or.jp/player/nobuyuki_oouchi",
+      "https://www.shogi.or.jp/player/tatsuya_futakami"
+    ]
+  },
+  "gsdb:5139affe392888228e292ff1c4617a68e790a033cecaffea6d5928c91d4a6711": {
+    "blackName": "小林健二",
+    "blackRank": "八段",
+    "sources": [
+      "https://japanesechess.org/gsdb/?collection=ginga&index=78",
+      "https://www.shogi.or.jp/player/kenji_kobayashi"
+    ]
+  },
+  "gsdb:19d9c965aa13ca1b975da94e65c50f22749bc184250d830ecda4e4dca2fa0f17": {
+    "whiteName": "堀口一史座",
+    "whiteRank": "四段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/junni/55/"
+    ]
+  },
+  "gsdb:852b65c5ed8fbb731a214e6a9d626b8abb180b3b15d66535ae2b8b49b027ab85": {
+    "blackName": "鈴木輝彦",
+    "blackRank": "七段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/junni/55/"
+    ]
+  },
+  "gsdb:a453bc48c9e82367c9cc6880f0d6af87d972eee4badc4fa2d4d1b455cdd7e8ee": {
+    "whiteName": "中田宏樹",
+    "whiteRank": "六段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/junni/55/"
+    ]
+  },
+  "gsdb:5042ad46ada6bdd5d17835795f5527f5f637724364ca9fc1747f4f02e726295b": {
+    "blackName": "藤井猛",
+    "blackRank": "六段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shogititle.nobody.jp/asahi.html"
+    ]
+  },
+  "gsdb:a8b5722943199fa66d8accc6889d22db3729ab2806fc7e83a10ff90f3e369539": {
+    "whiteName": "藤井猛",
+    "whiteRank": "六段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shogititle.nobody.jp/asahi.html"
+    ]
+  },
+  "gsdb:d4c408a55f9cb401362dfe0115da1b136ea8ca0eafcd5ba3c2de4342af46262d": {
+    "whiteName": "佐藤康光",
+    "whiteRank": "七段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/kisen/ryuo/1995/"
+    ]
+  },
+  "gsdb:aa820c5ebd546ca55e3a729e1c95a503d82c70f2e45fb19134511dc34375f59a": {
+    "blackName": "佐藤康光",
+    "blackRank": "七段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/kisen/ryuo/1995/"
+    ]
+  },
+  "gsdb:938ceaa011bae272b5afed71fcc392d80b5e1460d4722c02b1f2f29a286eef6d": {
+    "blackName": "佐藤康光",
+    "blackRank": "七段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/rating/131/"
+    ]
+  },
+  "gsdb:7d3d24c4324a22223d4ae44595e3ef8bdf54f16bedfd9d286ed9264711723e9c": {
+    "whiteName": "森雞二",
+    "whiteRank": "九段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://www.ne.jp/asahi/yaston/shogi/oui/ouisen/30/oui30.htm"
+    ]
+  },
+  "gsdb:73945557838707fc147bbd8a62c378940c786a5f188bb5181b76943f97623aad": {
+    "blackName": "板谷進",
+    "blackRank": "八段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/rating/131/"
+    ]
+  },
+  "gsdb:9779b4e6481927fa03caa31aae644f458dc410ccf6cef9ebf22c48c71d28a5e6": {
+    "whiteName": "山中和正",
+    "whiteRank": "七段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/rating/131/"
+    ]
+  },
+  "gsdb:18a0dff6e17180acc5bbd264fce902f67d7c0b813a8799684a86202c3bbc74cf": {
+    "whiteName": "早咲誠和",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://kishibetsu.com/ama/108.html"
+    ],
+    "blackRank": "五段",
+    "whiteRank": "アマ"
+  },
+  "gsdb:a12ecf7268256c374ae0df0fda46e360d766e66ce3b245e1941aa2c1e25964f4": {
+    "blackName": "嘉野満",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://kishibetsu.com/ama/kisen_shinjin.html",
+      "https://shogidata.info/result_condition/kimurakazuki.html",
+      "https://www.shogi.or.jp/match/shinjin/"
+    ],
+    "whiteRank": "奨励会三段",
+    "blackRank": "アマ"
+  },
+  "gsdb:8e386d22feebe61f42e64e1f353e9897900f621b3e83f987190426d982947cfe": {
+    "blackName": "日浦市郎",
+    "blackRank": "六段",
+    "whiteName": "中田宏樹",
+    "whiteRank": "六段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/",
+      "https://shougi.win/kisen/ryuo/1995/"
+    ]
+  },
+  "gsdb:fac861e7e3d7c18cba5d446f4507c0ae24237bb35d7acc1061a8054b9edff7a4": {
+    "blackRank": "六段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shougi.win/rating/1175/",
+      "https://www.shogi.or.jp/player/takeshi_fujii",
+      "https://www.shogi.or.jp/player/yoshiharu_habu"
+    ]
+  },
+  "gsdb:f9404ceb685eb902b541cd43055c1f0ba2a3ef21581b4ae068610fd5fc65e0ec": {
+    "whiteRank": "女流二段",
+    "sources": [
+      "https://shogititle.nobody.jp/table/joryuoui/joryuoui-007.html"
+    ]
+  },
+  "gsdb:c374229453c65722a61e9da6d2a12117ccbb787dd5af70172dd498d58e291ab9": {
+    "blackRank": "女流二段",
+    "sources": [
+      "https://shogititle.nobody.jp/table/joryuoui/joryuoui-007.html"
+    ]
+  },
+  "gsdb:e5be033b5063cde908f349e827681f8ebb8300d93fc6510e19fb634d2fa2ca28": {
+    "whiteRank": "女流二段",
+    "sources": [
+      "https://shogititle.nobody.jp/table/joryuoui/joryuoui-007.html"
+    ]
+  },
+  "gsdb:581d652bc3ab73cb8328482b0c8cf6fc06785d1f9ba7918ee0f01be02247d479": {
+    "blackRank": "女流二段",
+    "sources": [
+      "https://shogititle.nobody.jp/table/joryuoui/joryuoui-007.html"
+    ]
+  },
+  "gsdb:6c2ef64e3dbf24e3d9edf1a492a2ff3a799cf169a54270d90d9afe1b759537f5": {
+    "blackName": "佐藤康光",
+    "blackRank": "五段",
+    "sources": [
+      "https://shougi.win/kisen/oui/1990/",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:f6315de049bfbf08f01b44b7d456b8bd6603845c17d272634d6a678a57ae3df9": {
+    "blackName": "佐藤康光",
+    "blackRank": "五段",
+    "sources": [
+      "https://shougi.win/kisen/oui/1990/",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:8ba051f9089d6e880537c5ea62144dc501337d59592192ca7ea125efdfdc51d6": {
+    "whiteName": "佐藤康光",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/kisen/oui/1990/",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:882125b875d8c95cf81112e080eea63896bd1041184210e9faf3abe95298061a": {
+    "blackName": "佐藤康光",
+    "blackRank": "五段",
+    "sources": [
+      "https://shougi.win/kisen/oui/1990/",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:6557403dc60facb2c26cfc59325579a0b568352aa62c1d4ff62ea2da62a7547e": {
+    "whiteName": "佐藤康光",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/kisen/oui/1990/",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:667a4298439b182fe61ff4cf8999acf4c9bfeaa85a9bf564815070c5c06e07cc": {
+    "blackName": "佐藤康光",
+    "blackRank": "五段",
+    "sources": [
+      "https://shougi.win/kisen/oui/1990/",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:270af2276ec7158503b8919701d311bc59aba39f49bf2e545234eba1346a58c5": {
+    "whiteName": "佐藤康光",
+    "whiteRank": "五段",
+    "sources": [
+      "https://shougi.win/kisen/oui/1990/",
+      "https://www.shogi.or.jp/player/yasumitsu_satoh"
+    ]
+  },
+  "gsdb:754f34ad900ec6f4bb93c370f165a686ad2e8fcdf7cffa86f672c9672e49dac9": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shogititle.nobody.jp/table/oushou/oushou-026.html",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:2451de8feef4e076b8065611a27318686ef9c55820c52e489fe4e28e823acf7b": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shogititle.nobody.jp/table/oushou/oushou-026.html",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:12d70cf9a4e2478ddb857b376f1c38061f1c65b32908655b6df96f16803b601e": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://shogititle.nobody.jp/table/oushou/oushou-026.html",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:805de2d083434ee47fb2cb4bf75a425ca65f338a968e6c3ce4530ca462b11af2": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://www.ne.jp/asahi/yaston/shogi/meijin/meijin33.htm",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:b0e76970b200a9a31ccf371d0edb16cd26d727c12943750cbdb1a2295a19b884": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://www.ne.jp/asahi/yaston/shogi/meijin/meijin33.htm",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:7d1e89e1c5030fcb73a523091935de93218684351e3ce31dcf022def824b24b6": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://www.ne.jp/asahi/yaston/shogi/meijin/meijin33.htm",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:3e1fc2858c562c6b3b5b739a07ab71d4047f0b7387f097dc8a048b85000e7e1c": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://www.ne.jp/asahi/yaston/shogi/meijin/meijin33.htm",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:a74547e78c46f696e2d0aa12c1e3288aaf338b66ab453e1efa3b637928bf55c4": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://www.ne.jp/asahi/yaston/shogi/meijin/meijin33.htm",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:65872e8d323f48058427a726a2301eb26c71db06b108ef1d8db72f0816a687d4": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://www.ne.jp/asahi/yaston/shogi/meijin/meijin33.htm",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:18a8a98e648aab83a7d085dbe23f7273647df321e25ff1ad4b03de28bd7ec53b": {
+    "blackRank": "九段",
+    "whiteRank": "九段",
+    "sources": [
+      "https://www.ne.jp/asahi/yaston/shogi/meijin/meijin33.htm",
+      "https://www.shogi.or.jp/player/makoto_nakahara",
+      "https://www.shogi.or.jp/player/yasuharu_ooyama"
+    ]
+  },
+  "gsdb:775d56c33c716acac6a3ad9240829b1e61ff3ff4b4b9721def6024214c400fda": {
+    "blackRank": "九段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/"
+    ],
+    "whiteRank": "八段"
+  },
+  "gsdb:5edfaaba00a1347fe813a323e29ad7c813e02530c263eca5807cc0182e543841": {
+    "blackRank": "五段",
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/"
+    ],
+    "whiteRank": "五段"
+  },
+  "gsdb:34bbda9b8289d4b81ed2192c571d031b0ee6cf62c6b6ea65bdcbf271c6191e1c": {
+    "whiteName": "小林裕士",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/junni/56/"
+    ]
+  },
+  "gsdb:11e5658803473d5fb80b199d243d79c6145d0c103ead05b61bc5bca0bcb17cd9": {
+    "whiteName": "小林裕士",
+    "whiteRank": "四段",
+    "sources": [
+      "https://shougi.win/kisen/kisei/1998/"
+    ]
+  },
+  "gsdb:51cf4cf8d219f12f56f4b415a2a86dad51b1b0f059c7611f3ba58365d537ff7f": {
+    "blackName": "小林宏",
+    "blackRank": "六段",
+    "sources": [
+      "https://shougi.win/junni/55/"
+    ]
+  },
+  "gsdb:0c81170471a2d262f6cef9d3135c283c7b6c21d9c5c1577788f2bb4942aaef31": {
+    "whiteName": "小林宏",
+    "whiteRank": "六段",
+    "sources": [
+      "https://shougi.win/kisen/ryuo/1996/"
+    ]
+  },
+  "gsdb:6f206fd2b40d8d2ab4384228b3c525fd60e8e7e0f8ebff84d247fa6d23645b98": {
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/"
+    ],
+    "blackRank": "アマ",
+    "whiteRank": "アマ"
+  },
+  "gsdb:82a273151f53624b4d7e52871c211fbd6be9428f94ff356b97f553e88b79245a": {
+    "sources": [
+      "https://japanesechess.org/gsdb/psn/"
+    ],
+    "blackRank": "アマ",
+    "whiteRank": "アマ"
+  }
+}

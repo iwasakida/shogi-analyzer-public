@@ -1,0 +1,224 @@
+{
+  "from": "2026-11-12T01:43:57.400Z",
+  "through": "2026-11-14T01:00:54.857Z",
+  "events": 10603,
+  "summary": {
+    "1": {
+      "rounds": 105,
+      "saved": 105,
+      "elapsedMs": 1496672,
+      "finalizationAttempts": {},
+      "pending": 0,
+      "notYetRetried": 0,
+      "materials": 0
+    },
+    "3": {
+      "rounds": 0,
+      "saved": 0,
+      "elapsedMs": 0,
+      "finalizationAttempts": {},
+      "pending": 0,
+      "notYetRetried": 0,
+      "materials": 0
+    },
+    "5": {
+      "rounds": 126,
+      "saved": 126,
+      "elapsedMs": 8238587,
+      "finalizationAttempts": {},
+      "pending": 0,
+      "notYetRetried": 0,
+      "materials": 0
+    },
+    "7": {
+      "rounds": 197,
+      "saved": 125,
+      "elapsedMs": 49796527,
+      "finalizationAttempts": {
+        "failed": 184,
+        "checked": 257,
+        "incomplete": 653
+      },
+      "pending": 91,
+      "notYetRetried": 30,
+      "materials": 255
+    },
+    "9": {
+      "rounds": 62,
+      "saved": 10,
+      "elapsedMs": 18587361,
+      "finalizationAttempts": {
+        "failed": 484,
+        "checked": 27,
+        "incomplete": 331
+      },
+      "pending": 663,
+      "notYetRetried": 585,
+      "materials": 27
+    },
+    "11": {
+      "rounds": 62,
+      "saved": 1,
+      "elapsedMs": 9632118,
+      "finalizationAttempts": {
+        "failed": 31,
+        "incomplete": 112,
+        "checked": 5
+      },
+      "pending": 11,
+      "notYetRetried": 0,
+      "materials": 5
+    },
+    "13": {
+      "rounds": 61,
+      "saved": 0,
+      "elapsedMs": 8268347,
+      "finalizationAttempts": {
+        "incomplete": 30
+      },
+      "pending": 1,
+      "notYetRetried": 0,
+      "materials": 0
+    }
+  },
+  "solverExperiment": {
+    "sfen": "5S3/5SSk1/7N1/4B2bl/5S3/9/9/9/K8 b GL2r3g3n2l18p 1",
+    "results": [
+      {
+        "proofOnly": false,
+        "round": 0,
+        "status": "unknown",
+        "reason": "shorter-timeout",
+        "testedPly": 9,
+        "nodes": 149566,
+        "ms": 3001,
+        "memo": 28583
+      },
+      {
+        "proofOnly": false,
+        "round": 1,
+        "status": "unknown",
+        "reason": "shorter-timeout",
+        "testedPly": 9,
+        "nodes": 149872,
+        "ms": 3000,
+        "memo": 58204
+      },
+      {
+        "proofOnly": false,
+        "round": 2,
+        "status": "unknown",
+        "reason": "shorter-timeout",
+        "testedPly": 9,
+        "nodes": 155145,
+        "ms": 3000,
+        "memo": 84672
+      },
+      {
+        "proofOnly": true,
+        "round": 0,
+        "status": "mate",
+        "distance": 13,
+        "testedPly": 13,
+        "nodes": 57734,
+        "ms": 1574,
+        "memo": 18935
+      },
+      {
+        "proofOnly": true,
+        "round": 1,
+        "status": "mate",
+        "distance": 13,
+        "testedPly": 13,
+        "nodes": 7,
+        "ms": 0,
+        "memo": 18935
+      },
+      {
+        "proofOnly": true,
+        "round": 2,
+        "status": "mate",
+        "distance": 13,
+        "testedPly": 13,
+        "nodes": 7,
+        "ms": 0,
+        "memo": 18935
+      }
+    ]
+  },
+  "finalizationExperiment": {
+    "ms": 5972,
+    "success": true,
+    "diagnostics": [
+      {
+        "stage": "solver",
+        "status": "mate",
+        "reason": "mate",
+        "nodes": 57734,
+        "ms": 1683,
+        "testedPly": 13
+      }
+    ],
+    "item": {
+      "key": "3S5/1kSS5/1N7/lb2B4/3S5/9/9/9/9 b GL2r3g3n2l18p",
+      "sfen": "5S3/5SSk1/7N1/4B2bl/5S3/9/9/9/K8 b GL2r3g3n2l18p 1",
+      "solution": [
+        "4b3a",
+        "2b1c",
+        "G*1b",
+        "1c1b",
+        "2c1a+",
+        "1b1a",
+        "L*1b",
+        "1a1b",
+        "3b2c+",
+        "1b2c",
+        "5d3b+",
+        "2c1b",
+        "3b2b"
+      ],
+      "matePly": 13,
+      "method": "backward",
+      "prefix": [
+        "4b3a",
+        "2b1c"
+      ],
+      "backwardKind": "king-escape",
+      "prepared": true,
+      "attackerKing": [
+        9,
+        9
+      ],
+      "labels": [
+        "▲３一銀不成",
+        "△１三玉",
+        "▲１二金打",
+        "△同玉",
+        "▲１一桂成",
+        "△同玉",
+        "▲１二香打",
+        "△同玉",
+        "▲２三銀成",
+        "△同玉",
+        "▲３二角成",
+        "△１二玉",
+        "▲２二馬"
+      ],
+      "condition15Review": false,
+      "condition7Review": false,
+      "score": 9,
+      "points": {
+        "意外性": 6,
+        "紛れ": 1,
+        "盤面の密度": 3,
+        "変化の明快さ": -1
+      },
+      "tags": [
+        "捨て駒",
+        "連続の捨て駒"
+      ],
+      "pieces": 11,
+      "composeVersion": "1.5.0"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+import assert from "node:assert/strict";
+import { mkdtemp, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import {freePort} from "../test/helpers/server.mjs";
+import {passwordHash} from "../lib/user-accounts.mjs";
+const dir = await mkdtemp(join(tmpdir(),"shogi-idle-engine-"));
+Object.assign(process.env,{NODE_ENV:"production",PRO_KIFU_AUTO_UPDATE:"0",TSUME_COMPOSED_FILE:"",HOSTNAME:"127.0.0.1",PORT:String(await freePort()),APP_LOGIN_ID:"owner",APP_LOGIN_PASSWORD_HASH:passwordHash("Owner-secret"),USER_DATA_DIR:dir,APP_USERS_FILE:join(dir,"users.sqlite"),TSUME_DB_FILE:join(dir,"tsume.sqlite"),NEXT_MOVE_PROBLEMS_FILE:join(dir,"problems.json"),KIFU_HISTORY_FILE:join(dir,"history.json"),LEGACY_KIFU_HISTORY_FILE:join(dir,"legacy.json"),SAVED_KIFU_FILE:join(dir,"saved.json"),NEXT_MOVE_PROGRESS_FILE:join(dir,"progress.json"),BACKUP_SETTINGS_FILE:join(dir,"settings.json"),BACKUP_DIR:join(dir,"backups")});
+try {
+  const {analyzeIdlePosition}=await import("../server.mjs");
+  const sfen="lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1";
+  const controller=new AbortController();
+  const interrupted=analyzeIdlePosition("owner",sfen,{durationMs:3000,multiPv:1},controller.signal);
+  setTimeout(()=>controller.abort(),100);
+  await assert.rejects(interrupted,{name:"AbortError"});
+  const result=await analyzeIdlePosition("owner",sfen,{durationMs:1000,multiPv:1},new AbortController().signal);
+  assert.ok(result.bestMove);assert.ok(result.pv.length);assert.ok(Number.isFinite(result.score.value));
+  assert.equal(result.problemAnalysis.durationMs,1000);assert.equal(result.problemAnalysis.multiPv,1);
+  const active = new AbortController();
+  const inFlight = analyzeIdlePosition("owner",sfen,{durationMs:3000,multiPv:1},active.signal);
+  setTimeout(()=>active.abort(),250); await assert.rejects(inFlight,{name:"AbortError"});
+  const again = await analyzeIdlePosition("owner",sfen,{durationMs:1000,multiPv:1},new AbortController().signal);
+  assert.ok(again.bestMove);
+  const three = await analyzeIdlePosition("owner",sfen.replace(" b "," w "),{durationMs:3000,multiPv:3},new AbortController().signal);
+  assert.equal(three.candidates.length,3);
+  assert.equal(new Set(three.candidates.map(line=>line.pv[0])).size,3);
+  assert(three.candidates.every(line=>Number.isFinite(line.score.value)));
+  assert.deepEqual(three.score,three.candidates[0].score);
+  const {Position} = await import("tsshogi");
+  const terminal=Position.newBySFEN("3lkl3/3p1p3/4G4/9/9/9/9/9/4K4 b R 1"); terminal.doMove(terminal.createMoveByUSI("R*5b"));
+  const mated=await analyzeIdlePosition("owner",terminal.sfen,{durationMs:1000,multiPv:1},new AbortController().signal);
+  assert.equal(mated.score.type,"mate");assert.equal(mated.score.value,1);assert.equal(mated.bestMove,"");
+  console.log("PASS: real USI engine cancellation, subsequent analysis, score/PV/settings and three-candidate delivery");
+} finally { await rm(dir,{recursive:true,force:true}); process.kill(process.pid,"SIGINT"); }
