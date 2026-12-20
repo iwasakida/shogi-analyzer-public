@@ -1,48 +1,50 @@
 # Shogi Analyzer
 
-**仲間と使える、ブラウザーの将棋解析ソフトです。**
+English · [日本語](README.ja.md)
 
-対局後の「ここ、どう指せばよかった？」を、AIの読み筋を見ながら盤上で確かめられます。研究を持ち寄り、自動作成の詰将棋を解き、マイページで自分の上達を振り返れます。1台のMacで動かし、仲間はそれぞれのPCやスマホから使えます。
+**A browser-based shogi analysis app to use with friends.**
 
-## 棋譜を開いて、気になった一手をAIと検討
+After a game, review moves on the board with the engine's suggested lines. Share your analysis, solve automatically composed mating puzzles, and track your progress on your profile. Host it on one Mac so friends can connect from their own computers or phones.
 
-棋譜を貼り付けるかファイルを開くと、対局を盤上で再生できます。評価値グラフから形勢が動いたところに戻り、AIの候補手と読み筋を確認。盤上で別の手を指して、その先の変化まで調べられます。
+## Review a move with the engine
 
-![自由検討の画面。中央に盤面、右に候補手と読み筋、下に評価値グラフ](public/guide/normal-board.webp)
+Paste a game record or open a file to replay it on the board. Use the evaluation graph to jump to a turning point and see the engine's candidate moves and lines. Play an alternative move on the board to explore what would have happened next.
 
-## Macが自動で作った詰将棋を、みんなで解く
+![Free analysis screen with the board in the center, candidate moves and lines on the right, and the evaluation graph below](public/guide/normal-board.webp)
 
-自動作成を有効にすると、Macを操作していない時間に詰将棋を作り、品質の条件を満たした作品を出題します。自動作成の作品に加えて、実戦詰将棋や古典詰将棋も選べます。解きたい手数や挑戦状況で絞り込み、詰まったらヒントを使ったり、解答を盤上で再生したりできます。挑戦の記録は一人ずつ残ります。
+## Solve tsume-shogi puzzles composed on your Mac
 
-[詰将棋の自動作成の仕組みと、収録作の解説](docs/tsume-composition.md)
+Enable automatic composition to let your Mac generate mating puzzles while it is idle. The app serves puzzles that meet its quality criteria. You can also choose puzzles from real games or classical compositions. Filter by mating length or attempt status, ask for a hint, or replay the solution on the board. Attempts are tracked separately for each player.
 
-![詰将棋を解く画面。盤面を見ながら王手を指し、ヒントや解答も確認できる](public/guide/tsume-play.webp)
+[How automatic composition works and notes on the included puzzles](docs/tsume-composition.md)
 
-## 読んだ変化を研究ノートに残して、仲間に見せる
+![Tsume-shogi puzzle screen with the board, hints, and solution controls](public/guide/tsume-play.webp)
 
-「本譜はこう進んだけど、ここで角を打ったら？」という変化を、元の手順から枝分かれさせて保存できます。共有したい研究を公開フォルダーに出すと、同じサーバーの仲間も盤面と手順をたどれます。
+## Save variations and share your analysis
 
-![研究モードの画面。盤面、分岐した読み筋、AIの候補手を表示](public/guide/research-board.webp)
+Branch from the original moves to explore a line such as “What if I had dropped my bishop here?” Publish an analysis to the shared folder so friends on the same server can follow the position and moves.
 
-## マイページで、自分の対局と練習を振り返る
+![Study mode showing the board, branching variations, and engine candidate moves](public/guide/research-board.webp)
 
-- **対戦レポート**で、先手・後手や相手の戦法・囲いごとの勝率を見られます。苦手な形が見つかったら、その対局の棋譜を開いて検討できます。
-- **あなたの棋力**では、序盤・中盤・終盤の成績や悪手率など8項目を、最近100局とその前の100局で比較できます。
-- **練習レポート**では、詰将棋などの正解率や解答にかかった時間を確認し、解き直したい問題に戻れます。
+## Review your games and practice
 
-![マイページの対戦レポート。勝率、手番と戦型別の成績、該当する棋譜を表示](public/guide/report.webp)
+- **Game report** shows win rates by side, opponent strategy, or castle. Open the relevant games to review positions you struggle with.
+- **Playing strength** compares eight measures across your latest 100 games and the previous 100, including opening, middlegame, and endgame results, and blunder rate.
+- **Practice report** shows puzzle accuracy and solving times, and lets you return to puzzles you want to try again.
 
-**PCと対戦**では持ち時間を選んで対局でき、**終盤道場**では終盤の途中から指して勝ち切る練習ができます。
+![Game report showing win rates, results by side and opening, and links to relevant games](public/guide/report.webp)
 
-## 始め方
+Play against the computer with a time control of your choice, or practice converting endgame positions in the endgame dojo.
 
-- **仲間がサーバーを立てている** … 管理者から接続先と登録用の合言葉を受け取り、「新規登録」から自分のアカウントを作ります。[使い方](docs/usage.md)
-- **自分のMacに入れる** … Node.js 24系とUSI対応の将棋エンジンを用意し、`.env.local` にエンジンの場所と初期管理者を設定します。[セットアップ手順](docs/setup.md)
+## Getting started
 
-起動後は、ホームの「使い方」からPC版・スマホ版の画面付きガイドを開けます。
+- **Joining a friend's server** — Get the URL and signup passphrase from the administrator, then create an account from the registration screen. [User guide](docs/usage.md)
+- **Hosting on your Mac** — Install Node.js 24 and a USI-compatible shogi engine, then configure the engine path and initial administrator in `.env.local`. [Setup guide](docs/setup.md)
 
-## 同梱物
+Once the app is running, open 「使い方」 on the home screen for illustrated desktop and mobile guides.
 
-この公開版にはサンプルの問題が入っています。将棋エンジンと評価ファイルは、利用するエンジンの配布元から別途入手してください。
+## Included files
 
-同梱素材の出典とライセンスは、それぞれのファイルを参照してください。[ASCII Sharks](lib/vendor/ascii-sharks/UPSTREAM.md) · [Iconoir](public/icons/iconoir/SOURCE.md) · [Geist Mono](public/fonts/home-ocean/OFL.txt)
+This public release includes sample puzzles. Obtain a shogi engine and its evaluation files from the engine's distributor.
+
+See the bundled assets' source and license files. [ASCII Sharks](lib/vendor/ascii-sharks/UPSTREAM.md) · [Iconoir](public/icons/iconoir/SOURCE.md) · [Geist Mono](public/fonts/home-ocean/OFL.txt)
